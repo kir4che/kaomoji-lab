@@ -4,8 +4,8 @@
     "en": "shy",
     "zh-tw": "害羞"
   },
-  "preview": "(⁄ ⁄•⁄ω⁄•⁄ ⁄)⁄ ",
-  "lastUpdated": "2026-07-17",
+  "preview": "(⁄ ⁄•⁄ω⁄•⁄ ⁄)⁄",
+  "lastUpdated": "2026-12-20",
   "items": [
     {
       "id": "shy_004",
@@ -19,6 +19,7 @@
       "id": "shy_005",
       "text": "(⸝⸝•‧̫•⸝⸝)",
       "tags": [
+        "blush",
         "cute",
         "shy"
       ]
@@ -27,6 +28,7 @@
       "id": "shy_006",
       "text": "(〃'▽'〃)",
       "tags": [
+        "blush",
         "happy",
         "shy"
       ]
@@ -62,6 +64,7 @@
       "id": "shy_012",
       "text": "₍ᐢ⸝⸝› ̫ ‹⸝⸝ᐢ₎",
       "tags": [
+        "blush",
         "cute",
         "rabbit",
         "shy"
@@ -79,6 +82,7 @@
       "id": "shy_014",
       "text": "^>⸝⸝⸝⸝<",
       "tags": [
+        "blush",
         "shy"
       ]
     },
@@ -86,6 +90,7 @@
       "id": "shy_015",
       "text": "(〃∀〃)ゞ",
       "tags": [
+        "blush",
         "scratch",
         "shy"
       ]
@@ -142,22 +147,25 @@
       "id": "shy_030",
       "text": "(〃ﾟ3ﾟ〃)",
       "tags": [
-        "shy",
-        "pouting"
+        "blush",
+        "pouting",
+        "shy"
       ]
     },
     {
       "id": "shy_031",
       "text": "(〃бзб`)",
       "tags": [
-        "shy",
-        "pouting"
+        "blush",
+        "pouting",
+        "shy"
       ]
     },
     {
       "id": "shy_032",
       "text": "(｡・//ε//・｡)",
       "tags": [
+        "blush",
         "shy"
       ]
     },
@@ -210,6 +218,7 @@
       "id": "shy_038",
       "text": "（〃・ω・〃）",
       "tags": [
+        "blush",
         "cute",
         "shy"
       ]
@@ -218,9 +227,9 @@
       "id": "shy_039",
       "text": "(*´ｪ｀*)",
       "tags": [
+        "cute",
         "love",
-        "shy",
-        "cute"
+        "shy"
       ]
     },
     {
@@ -234,6 +243,7 @@
       "id": "shy_042",
       "text": "(〃￣ω￣〃)ゞ",
       "tags": [
+        "blush",
         "closed-eyes",
         "scratch",
         "shy"
@@ -243,6 +253,7 @@
       "id": "shy_043",
       "text": "（//･_･//)",
       "tags": [
+        "blush",
         "shy"
       ]
     },
@@ -250,6 +261,7 @@
       "id": "shy_045",
       "text": "(///Σ///)",
       "tags": [
+        "blush",
         "shy",
         "surprised"
       ]
@@ -258,6 +270,7 @@
       "id": "shy_046",
       "text": "(//∇//)",
       "tags": [
+        "blush",
         "cover-face",
         "happy",
         "shy"
@@ -283,6 +296,7 @@
       "id": "shy_051",
       "text": "(⁄ ⁄^⁄ᗨ⁄^⁄ ⁄)",
       "tags": [
+        "blush",
         "happy",
         "shy"
       ]
@@ -291,6 +305,7 @@
       "id": "shy_052",
       "text": "(⸝⸝⸝ ≧ㅿ＼⸝⸝⸝)/",
       "tags": [
+        "blush",
         "cover-face",
         "shy"
       ]
@@ -323,6 +338,7 @@
       "id": "shy_059",
       "text": "⁄(⁄ ⁄•⁄-⁄•⁄ ⁄)⁄",
       "tags": [
+        "blush",
         "neutral",
         "shy"
       ]
@@ -331,6 +347,7 @@
       "id": "shy_061",
       "text": "(⸝⸝•́દ•̀⸝⸝)",
       "tags": [
+        "blush",
         "helpless",
         "sad",
         "shy"
@@ -338,7 +355,7 @@
     },
     {
       "id": "shy_063",
-      "text": "(ृ°͈꒳​°͈ ृ)ु",
+      "text": "(ृ°͈꒳°͈ ृ)ु",
       "tags": [
         "cute",
         "shy"
@@ -348,6 +365,7 @@
       "id": "shy_064",
       "text": "⊂((〃’⊥’〃))⊃",
       "tags": [
+        "blush",
         "hug",
         "shy"
       ]
@@ -363,6 +381,7 @@
       "id": "shy_066",
       "text": "(〃ω〃)",
       "tags": [
+        "blush",
         "happy",
         "shy"
       ]
@@ -371,6 +390,7 @@
       "id": "shy_068",
       "text": "ヾ( 〃ω〃)ｯ",
       "tags": [
+        "blush",
         "cheer-up",
         "shy"
       ]
@@ -379,6 +399,7 @@
       "id": "shy_069",
       "text": "(･ω･`〃)",
       "tags": [
+        "blush",
         "cute",
         "shy"
       ]
@@ -387,6 +408,7 @@
       "id": "shy_070",
       "text": "ヾ(〃ω〃ヾ))",
       "tags": [
+        "blush",
         "hands-up",
         "shy"
       ]
@@ -395,6 +417,7 @@
       "id": "shy_071",
       "text": "((ﾉ〃ω〃)ﾉﾞ",
       "tags": [
+        "blush",
         "hands-up",
         "shy"
       ]
@@ -403,6 +426,7 @@
       "id": "shy_072",
       "text": "ヽ(〃v〃)ﾉ",
       "tags": [
+        "blush",
         "cheer-up",
         "happy",
         "shy"
@@ -412,6 +436,7 @@
       "id": "shy_073",
       "text": "(〃´ﾉω`〃)",
       "tags": [
+        "blush",
         "shy"
       ]
     },
@@ -473,6 +498,7 @@
       "id": "shy_084",
       "text": "(〃∇︎〃)",
       "tags": [
+        "blush",
         "happy",
         "shy"
       ]
@@ -506,6 +532,7 @@
       "id": "shy_089",
       "text": "|▽//)ゝ",
       "tags": [
+        "blush",
         "peeking",
         "scratch",
         "shy"
@@ -540,6 +567,7 @@
       "id": "shy_095",
       "text": "(´///☁///`)",
       "tags": [
+        "blush",
         "shy"
       ]
     },
@@ -547,6 +575,7 @@
       "id": "shy_096",
       "text": "໒꒰ྀི ∩ ⸝⸝ ∩ ꒱ྀིა",
       "tags": [
+        "blush",
         "cute",
         "hands-up",
         "shy"
@@ -556,6 +585,7 @@
       "id": "shy_099",
       "text": "ଘ꒰⸝⸝›ତ ‹⸝⸝꒱",
       "tags": [
+        "blush",
         "cute",
         "shy",
         "wings"
@@ -582,16 +612,8 @@
       "id": "shy_104",
       "text": "٩(〃..〃)ว",
       "tags": [
+        "blush",
         "dancing",
-        "shy"
-      ]
-    },
-    {
-      "id": "shy_105",
-      "text": "꒰ˆ‎꜆‪⸝⸝⸝⸝‎꜀ˆ꒱",
-      "tags": [
-        "cat",
-        "cover-face",
         "shy"
       ]
     },
@@ -599,13 +621,14 @@
       "id": "shy_106",
       "text": "(´-ᴗ-⸝⸝ก)",
       "tags": [
+        "blush",
         "happy",
         "shy"
       ]
     },
     {
       "id": "shy_107",
-      "text": "(՞ ܸ.‪ˬ.ܸ՞)”",
+      "text": "(՞ ܸ.ˬ.ܸ՞)”",
       "tags": [
         "shy"
       ]
@@ -624,6 +647,7 @@
       "id": "shy_113",
       "text": "໒꒰ྀི ^ ⸝⸝ ^ ꒱ྀིა",
       "tags": [
+        "blush",
         "happy",
         "shy",
         "smile"
@@ -674,6 +698,7 @@
       "id": "shy_123",
       "text": "(̨̡ ⸝⸝.ˬ.⸝⸝ )̧̢",
       "tags": [
+        "blush",
         "shy"
       ]
     },
@@ -681,6 +706,7 @@
       "id": "shy_125",
       "text": "ଘ꒰ྀི > ⸝⸝ິ < ྀི꒱",
       "tags": [
+        "blush",
         "shy",
         "wings"
       ]
@@ -696,6 +722,7 @@
       "id": "shy_130",
       "text": "˃̵⸝⸝> ·̫ <⸝⸝˂̵",
       "tags": [
+        "blush",
         "shy"
       ]
     },
@@ -703,6 +730,7 @@
       "id": "shy_131",
       "text": "-//(ǒ.ǒ)//-",
       "tags": [
+        "blush",
         "shy"
       ]
     },
@@ -710,6 +738,7 @@
       "id": "shy_133",
       "text": "₍^⸝⸝> ·̫ <⸝⸝ ^₎",
       "tags": [
+        "blush",
         "shy"
       ]
     },
@@ -765,6 +794,7 @@
       "id": "shy_140",
       "text": "(〃‿〃✿)",
       "tags": [
+        "blush",
         "flower",
         "shy",
         "smile"
@@ -775,6 +805,7 @@
       "text": "( ⸝⸝･̆⤚･̆⸝⸝)",
       "tags": [
         "angry",
+        "blush",
         "shy"
       ]
     },
@@ -784,6 +815,7 @@
       "tags": [
         "animal",
         "bear",
+        "blush",
         "cute",
         "dog",
         "shy"
@@ -794,6 +826,7 @@
       "text": "꒰ᐢ⸝⸝•༝•⸝⸝ᐢ꒱⸒⸒",
       "tags": [
         "animal",
+        "blush",
         "cute",
         "sheep",
         "shy",
@@ -805,6 +838,7 @@
       "text": "໒꒰ྀི⸝⸝´ ˘ `⸝⸝꒱ྀིა",
       "tags": [
         "animal",
+        "blush",
         "cute",
         "sheep",
         "shy"
@@ -815,6 +849,7 @@
       "text": "ʕ ⸝⸝ ﻌ ⸝⸝ʔ",
       "tags": [
         "bear",
+        "blush",
         "shy"
       ]
     },
@@ -822,6 +857,7 @@
       "id": "shy_147",
       "text": "/ᐠ .⸝⸝⸝. ﾏ",
       "tags": [
+        "blush",
         "cat",
         "cute",
         "shy"
@@ -833,6 +869,7 @@
       "tags": [
         "animal",
         "bear",
+        "blush",
         "cute",
         "shy",
         "surprised"
@@ -843,9 +880,10 @@
       "text": "𐔌՞⸝⸝ʚ̴̶̷̷ · ʚ̴̶̷̷⸝⸝ ՞𐦯",
       "tags": [
         "animal",
+        "blush",
         "cute",
-        "shy",
-        "innocent"
+        "innocent",
+        "shy"
       ]
     },
     {
@@ -853,6 +891,7 @@
       "text": "ᐢ⸝⸝•⩊•⸝⸝ᐡ",
       "tags": [
         "animal",
+        "blush",
         "cute",
         "shy"
       ]
@@ -861,6 +900,7 @@
       "id": "shy_152",
       "text": "(⃔ ᴖ ·̫ ᴖ⸝⸝ )⃕",
       "tags": [
+        "blush",
         "cute",
         "devil",
         "happy",
@@ -872,6 +912,7 @@
       "text": "՞⸝⸝'ᜊ'⸝⸝՞",
       "tags": [
         "animal",
+        "blush",
         "cute",
         "shy"
       ]
@@ -881,6 +922,7 @@
       "text": "૮꒰ ⸝⸝´ ˘ ⸝⸝꒱ა",
       "tags": [
         "animal",
+        "blush",
         "happiness",
         "happy",
         "sheep",
@@ -892,6 +934,7 @@
       "id": "shy_155",
       "text": "૮꒰  >⸝⸝⸝< ꒱ა",
       "tags": [
+        "blush",
         "nervous",
         "sheep",
         "shy"
@@ -899,9 +942,10 @@
     },
     {
       "id": "shy_156",
-      "text": "꒰ᐢ๑⸝⸝˙‎‎‎‎ࠔ˙⸝⸝๑ᐢ꒱",
+      "text": "꒰ᐢ๑⸝⸝˙ࠔ˙⸝⸝๑ᐢ꒱",
       "tags": [
         "animal",
+        "blush",
         "confident",
         "rabbit",
         "sheep",
@@ -914,6 +958,7 @@
       "text": "꒰ᐢ⸝⸝•๑•⸝⸝ᐢ꒱",
       "tags": [
         "animal",
+        "blush",
         "cute",
         "rabbit",
         "sheep",
@@ -925,9 +970,11 @@
       "text": "(̨̡ᐢ ⸝⸝o̴̶̷̤ ̫̭ o̴̶̷̤⸝⸝ ᐢ)̧̢",
       "tags": [
         "animal",
+        "blush",
         "crying",
         "rabbit",
-        "shy"
+        "shy",
+        "sparkling-eyes"
       ]
     },
     {
@@ -935,6 +982,7 @@
       "text": "₍ᐢ⸝⸝•ω•⸝⸝ᐢ₎",
       "tags": [
         "animal",
+        "blush",
         "cute",
         "rabbit",
         "shy"
@@ -944,9 +992,11 @@
       "id": "shy_162",
       "text": "/ᐠ⑅⸝⸝⸝⸝⑅ᐟ\\ฅ",
       "tags": [
+        "blush",
         "cat",
         "cute",
         "hands-up",
+        "ribbon",
         "shy"
       ]
     },
@@ -954,6 +1004,7 @@
       "id": "shy_163",
       "text": "꒰˘⸝⸝ Ⅰ ⩊ Ⅰ ⸝⸝ ˘꒱੭",
       "tags": [
+        "blush",
         "confident",
         "serious",
         "shy"
@@ -963,6 +1014,7 @@
       "id": "shy_164",
       "text": "(⸝⸝¯ᵕ¯⸝⸝)",
       "tags": [
+        "blush",
         "confident",
         "happiness",
         "shy"
@@ -972,6 +1024,7 @@
       "id": "shy_165",
       "text": "╰໒(⸝⸝⸝⚆Ĺ̯⚆⸝⸝⸝)७ノ",
       "tags": [
+        "blush",
         "confused",
         "shy"
       ]
@@ -980,6 +1033,7 @@
       "id": "shy_166",
       "text": "⸝⸝> ̫ <⸝⸝՞",
       "tags": [
+        "blush",
         "embarrassed",
         "shy"
       ]
@@ -988,6 +1042,7 @@
       "id": "shy_167",
       "text": "(⸝⸝⸝ ╸▵╺⸝⸝⸝）",
       "tags": [
+        "blush",
         "embarrassed",
         "shy"
       ]
@@ -997,6 +1052,7 @@
       "text": "૮₍ ⸝⸝´ ˘ `⸝⸝ ₎ა",
       "tags": [
         "animal",
+        "blush",
         "cute",
         "happiness",
         "shy",
@@ -1007,9 +1063,11 @@
       "id": "shy_170",
       "text": "૮꒰ྀི⸝⸝ɞ̴̶̷ ·̫ ‹⸝⸝꒱ྀིა",
       "tags": [
+        "blush",
         "cute",
         "happy",
         "shy",
+        "sparkling-eyes",
         "wink"
       ]
     },
@@ -1018,6 +1076,7 @@
       "text": "٩(⸝⸝⸝◕ั ௰ ◕ั⸝⸝⸝ )و",
       "tags": [
         "big-eyes",
+        "blush",
         "cheer-up",
         "cute",
         "shy"
@@ -1027,6 +1086,7 @@
       "id": "shy_173",
       "text": "(⸝⸝⍢⸝⸝) ෆ",
       "tags": [
+        "blush",
         "happy",
         "love",
         "shy",
@@ -1037,8 +1097,10 @@
       "id": "shy_174",
       "text": "՞⸝⸝ᵒ̴̶̷ 𓈞 ᵒ̴̶̷⸝⸝՞",
       "tags": [
+        "blush",
         "happy",
         "shy",
+        "sparkling-eyes",
         "thrilled"
       ]
     },
@@ -1047,6 +1109,7 @@
       "text": "૮₍ ⸝⸝˃̵ ·̫ ˂̵⸝⸝₎ა・͛・͛",
       "tags": [
         "animal",
+        "blush",
         "happy",
         "shy",
         "thrilled"
@@ -1056,6 +1119,7 @@
       "id": "shy_178",
       "text": "( ⸝⸝⸝ᵔᵔ⸝⸝⸝ )",
       "tags": [
+        "blush",
         "happy",
         "shy",
         "smile"
@@ -1065,6 +1129,7 @@
       "id": "shy_179",
       "text": "꒰՞⸝⸝⊃ ·̫ <՞꒱",
       "tags": [
+        "blush",
         "cute",
         "shy",
         "wink"
@@ -1074,6 +1139,7 @@
       "id": "shy_180",
       "text": "(⸝⸝ᵕᴗᵕ⸝⸝)",
       "tags": [
+        "blush",
         "happiness",
         "shy",
         "smile"
@@ -1083,6 +1149,7 @@
       "id": "shy_181",
       "text": "(⸝⸝◜~◝⸝⸝)",
       "tags": [
+        "blush",
         "happiness",
         "happy",
         "shy"
@@ -1092,6 +1159,7 @@
       "id": "shy_182",
       "text": "໒꒰ྀི⸝⸝´ ˘ ⸝⸝꒱ྀིა",
       "tags": [
+        "blush",
         "cute",
         "happiness",
         "happy",
@@ -1103,9 +1171,11 @@
       "id": "shy_183",
       "text": "ʋ ɞ̴̶̷⸝⸝●̫⸝⸝ɞ̴̶̷ ʋ",
       "tags": [
+        "blush",
         "cute",
         "happy",
         "shy",
+        "sparkling-eyes",
         "wings"
       ]
     },
@@ -1113,6 +1183,7 @@
       "id": "shy_184",
       "text": "(⸝⸝◜o◝⸝⸝)",
       "tags": [
+        "blush",
         "happiness",
         "happy",
         "shy"
@@ -1122,6 +1193,7 @@
       "id": "shy_185",
       "text": "(⸝⸝˃ ᵕ ˂⸝⸝)",
       "tags": [
+        "blush",
         "happiness",
         "happy",
         "shy",
@@ -1132,6 +1204,7 @@
       "id": "shy_187",
       "text": "( ⸝⸝⸝˙꒳˙ ⸝⸝⸝ )",
       "tags": [
+        "blush",
         "shy"
       ]
     },
@@ -1139,6 +1212,7 @@
       "id": "shy_188",
       "text": "(⦁⩊⦁⸝⸝)",
       "tags": [
+        "blush",
         "happiness",
         "happy",
         "shy",
@@ -1149,6 +1223,7 @@
       "id": "shy_189",
       "text": "ᐢ⸝⸝⩌˷⩌⸝⸝ᐢ",
       "tags": [
+        "blush",
         "cute",
         "happiness",
         "happy",
@@ -1160,6 +1235,7 @@
       "id": "shy_190",
       "text": "(⸝⸝⸝⁼̴́◡⁼̴̀⸝⸝⸝)",
       "tags": [
+        "blush",
         "happy",
         "shy",
         "smile"
@@ -1169,9 +1245,11 @@
       "id": "shy_192",
       "text": "( ⸝⸝ɞ̴̶̷ ｡ ɞ̴̶̷ ⸝⸝)",
       "tags": [
+        "blush",
         "crying",
         "happy",
         "shy",
+        "sparkling-eyes",
         "wings"
       ]
     },
@@ -1179,6 +1257,7 @@
       "id": "shy_193",
       "text": "❤\\(⸝⸝⸝°⁻̫° ⸝⸝⸝)",
       "tags": [
+        "blush",
         "love",
         "shy"
       ]
@@ -1187,6 +1266,7 @@
       "id": "shy_196",
       "text": "𑙕ྀི ⸝⸝• ༝•⸝⸝ˆຽཾ ♡ྀི",
       "tags": [
+        "blush",
         "cute",
         "shy",
         "x-mouth"
@@ -1196,9 +1276,12 @@
       "id": "shy_197",
       "text": "꒰ঌ❤︎⸝⸝ʚ̴̶̷̷ · ʚ̴̶̷̷⸝⸝໒꒱𓂃🎀𓈒𓏸",
       "tags": [
-        "love",
-        "shy",
+        "angel",
+        "blush",
         "innocent",
+        "love",
+        "ribbon",
+        "shy",
         "wings"
       ]
     },
@@ -1206,6 +1289,7 @@
       "id": "shy_200",
       "text": "♡(͒ ᴖ ·̫ ᴖ⸝⸝ )͒♪♡",
       "tags": [
+        "blush",
         "cute",
         "happy",
         "love",
@@ -1218,6 +1302,7 @@
       "id": "shy_201",
       "text": "꒰ ྀི ∩⸝⸝∩ ꒱♥︎",
       "tags": [
+        "blush",
         "cute",
         "hands-up",
         "love",
@@ -1228,28 +1313,33 @@
       "id": "shy_202",
       "text": "(՞⸝⸝ᵒ̴̶̷᷄꒳ᵒ̴̶̷᷅⸝⸝՞)💕",
       "tags": [
+        "blush",
         "love",
-        "shy"
+        "shy",
+        "sparkling-eyes"
       ]
     },
     {
       "id": "shy_204",
       "text": "(⸝⸝⸝ᵒ̴̶̷̥́ ᵕ ก̀⸝⸝⸝)ෆ",
       "tags": [
+        "blush",
         "cover-face",
         "crying",
         "love",
-        "shy"
+        "shy",
+        "sparkling-eyes"
       ]
     },
     {
       "id": "shy_205",
       "text": "꒰⸝⸝ʚ̴̶̷̷ · ʚ̴̶̷̷⸝⸝꒱♥",
       "tags": [
+        "blush",
         "cute",
+        "innocent",
         "love",
-        "shy",
-        "innocent"
+        "shy"
       ]
     },
     {
@@ -1257,6 +1347,7 @@
       "text": "૮⸝⸝ᴗ͈ ‸ ᴗ͈⸝⸝ა",
       "tags": [
         "animal",
+        "blush",
         "helpless",
         "shy"
       ]
@@ -1265,6 +1356,7 @@
       "id": "shy_207",
       "text": "(⸝⸝º ^ º⸝⸝ )",
       "tags": [
+        "blush",
         "helpless",
         "sad",
         "shy"
@@ -1274,6 +1366,7 @@
       "id": "shy_208",
       "text": "(ᐢ⸝⸝>̶̥̥̥᷄ ·̫ <̶̥̥̥᷅⸝⸝ᐢ)꜆꜄💕",
       "tags": [
+        "blush",
         "crying",
         "hands-up",
         "love",
@@ -1284,6 +1377,7 @@
       "id": "shy_209",
       "text": "(͒ ⸝⸝•̥𖥦•̥⸝⸝)͒♡",
       "tags": [
+        "blush",
         "crying",
         "helpless",
         "love",
@@ -1294,17 +1388,21 @@
       "id": "shy_211",
       "text": "⸝⸝⸝ᵒ̴̶̷̥ ⌓ ᵒ̴̶̷̣̥̀⸝⸝⸝",
       "tags": [
+        "blush",
         "crying",
         "dazed",
-        "shy"
+        "shy",
+        "sparkling-eyes"
       ]
     },
     {
       "id": "shy_212",
       "text": "⸝⸝⸝ᵒ̴̶̷̥́ ⌑ ᵒ̴̶̷̣̥̀⸝⸝⸝",
       "tags": [
+        "blush",
         "crying",
         "shy",
+        "sparkling-eyes",
         "surprised"
       ]
     },
@@ -1312,6 +1410,7 @@
       "id": "shy_215",
       "text": "(՞⸝⸝´₢ω₢⸝⸝՞)",
       "tags": [
+        "blush",
         "crying",
         "helpless",
         "shy"
@@ -1321,6 +1420,7 @@
       "id": "shy_217",
       "text": "⸝⸝ > ⌑ < ⸝⸝",
       "tags": [
+        "blush",
         "scared",
         "shy",
         "surprised"
@@ -1330,6 +1430,7 @@
       "id": "shy_218",
       "text": "ʕ ⸝⸝⸝⁰⃚⃙̴ ༝ ⁰⃚⃙̴ ʔ",
       "tags": [
+        "blush",
         "cute",
         "innocent",
         "shy",
@@ -1377,6 +1478,7 @@
       "id": "shy_229",
       "text": "(〃・ω・〃)ノ~☆",
       "tags": [
+        "blush",
         "shy",
         "star",
         "waving"
@@ -1386,6 +1488,7 @@
       "id": "shy_230",
       "text": "o(〃’▽’〃)o",
       "tags": [
+        "blush",
         "happy",
         "shy",
         "thrilled"
@@ -1415,6 +1518,7 @@
       "id": "shy_240",
       "text": "⁄(⁄ ⁄ ⁄ω⁄ ⁄ ⁄)⁄",
       "tags": [
+        "blush",
         "shy"
       ]
     },
@@ -1429,7 +1533,7 @@
     },
     {
       "id": "shy_242",
-      "text": "ʚ •͈˽•͈ ིྀɞ ‎",
+      "text": "ʚ •͈˽•͈ ིྀɞ",
       "tags": [
         "cute",
         "shy",
@@ -1463,6 +1567,7 @@
       "id": "shy_247",
       "text": "( ⸝⸝⸝- _- ⸝⸝⸝ )♡",
       "tags": [
+        "blush",
         "closed-eyes",
         "love",
         "shy"
@@ -1472,6 +1577,7 @@
       "id": "shy_248",
       "text": "⸝⸝⸝˘◡˘♡",
       "tags": [
+        "blush",
         "happy",
         "love",
         "shy"
@@ -1479,7 +1585,7 @@
     },
     {
       "id": "shy_249",
-      "text": "(̨̡‎՞ ܸ. .ܸ՞)̧̢",
+      "text": "(̨̡՞ ܸ. .ܸ՞)̧̢",
       "tags": [
         "shy"
       ]
@@ -1498,6 +1604,7 @@
       "tags": [
         "cute",
         "love",
+        "ribbon",
         "shy",
         "sparkle"
       ]
@@ -1515,6 +1622,7 @@
       "id": "shy_253",
       "text": "(〃´3′〃)ゞ",
       "tags": [
+        "blush",
         "helpless",
         "pouting",
         "scratch",
@@ -1525,6 +1633,7 @@
       "id": "shy_257",
       "text": "(ʃƪ〃ﾟ3ﾟ〃)",
       "tags": [
+        "blush",
         "please",
         "pouting",
         "shy"
@@ -1560,6 +1669,7 @@
       "id": "shy_261",
       "text": "(⁄ ⁄>⁄ ▽ ⁄<⁄ ⁄)",
       "tags": [
+        "blush",
         "nervous",
         "shy",
         "thrilled"
@@ -1578,6 +1688,7 @@
       "text": "╰(⸝⸝⸝´꒳`⸝⸝⸝)╯",
       "tags": [
         "banzai",
+        "blush",
         "happiness",
         "shy"
       ]
@@ -1586,6 +1697,7 @@
       "id": "shy_264",
       "text": "(⸝⸝⸝´꒳`⸝⸝⸝)ﾃﾚｯ",
       "tags": [
+        "blush",
         "happiness",
         "shy",
         "text"
@@ -1596,6 +1708,7 @@
       "text": "❣╰(⸝⸝⸝´꒳`⸝⸝⸝)╯❣",
       "tags": [
         "banzai",
+        "blush",
         "happiness",
         "love",
         "shy"
@@ -1605,6 +1718,7 @@
       "id": "shy_266",
       "text": "₍₍ (̨̡⸝⸝´꒳`⸝⸝)̧̢ ₎₎",
       "tags": [
+        "blush",
         "happiness",
         "nervous",
         "shy"
@@ -1615,6 +1729,7 @@
       "text": "٩(//̀Д/́/)۶",
       "tags": [
         "angry",
+        "blush",
         "cheer-up",
         "shout",
         "shy"
@@ -1642,6 +1757,7 @@
       "id": "shy_270",
       "text": "Σ>―(〃°ω°〃)♡→",
       "tags": [
+        "blush",
         "love",
         "shy"
       ]
@@ -1650,6 +1766,7 @@
       "id": "shy_271",
       "text": "ヾ(〃ﾟーﾟ〃)ノ",
       "tags": [
+        "blush",
         "dazed",
         "shy",
         "waving"
@@ -1659,6 +1776,7 @@
       "id": "shy_272",
       "text": "・:*(〃∇〃人)*:・",
       "tags": [
+        "blush",
         "grateful",
         "please",
         "shy"
@@ -1669,6 +1787,7 @@
       "text": "・:*(〃・ｪ・〃人)*:・",
       "tags": [
         "animal",
+        "blush",
         "grateful",
         "please",
         "shy"
@@ -1678,6 +1797,7 @@
       "id": "shy_274",
       "text": "…..φ(〃∇〃 ）",
       "tags": [
+        "blush",
         "shy",
         "writing"
       ]
@@ -1686,6 +1806,7 @@
       "id": "shy_275",
       "text": "φ(ﾟ ωﾟ//）♡",
       "tags": [
+        "blush",
         "dazed",
         "love",
         "shy",
@@ -1726,6 +1847,7 @@
       "id": "shy_279",
       "text": "(⸝⸝⸝>﹏<⸝⸝⸝)",
       "tags": [
+        "blush",
         "nervous",
         "shy",
         "trembling"
@@ -1768,6 +1890,7 @@
       "id": "shy_284",
       "text": "|▽//)",
       "tags": [
+        "blush",
         "peeking",
         "shy"
       ]
@@ -1841,111 +1964,104 @@
     },
     {
       "id": "shy_295",
-      "text": "ゝ。∂）",
-      "tags": [
-        "wink",
-        "shy"
-      ]
-    },
-    {
-      "id": "shy_296",
-      "text": "(՞៸៸›⩊‹៸៸՞)🩷",
+      "text": "(ゝ。∂)",
       "tags": [
         "shy",
-        "cute"
+        "wink"
       ]
     },
     {
       "id": "shy_298",
       "text": "ﾁﾗｯ|´-`)",
       "tags": [
-        "shy",
-        "peeking"
+        "peeking",
+        "shy"
       ]
     },
     {
       "id": "shy_301",
       "text": "|ω)っ）",
       "tags": [
-        "shy",
-        "peeking"
+        "peeking",
+        "shy"
       ]
     },
     {
       "id": "shy_302",
       "text": "(´ฅω•ฅ｀)ﾁﾗｯ",
       "tags": [
-        "shy",
+        "cute",
         "peeking",
-        "cute"
+        "shy"
       ]
     },
     {
       "id": "shy_303",
       "text": "|ू•ω•)ﾁﾗｯ",
       "tags": [
-        "shy",
-        "peeking"
+        "peeking",
+        "shy"
       ]
     },
     {
       "id": "shy_304",
       "text": "|´-)(´-`)ﾁﾗ",
       "tags": [
-        "shy",
-        "peeking"
+        "peeking",
+        "shy"
       ]
     },
     {
       "id": "shy_305",
       "text": "( •︠ˍ•︡ )ﾁﾗｯ",
       "tags": [
-        "shy",
+        "confused",
         "peeking",
-        "confused"
+        "shy"
       ]
     },
     {
       "id": "shy_306",
       "text": "ι| |ヽ-ﾟ)ﾁﾗｯ",
       "tags": [
-        "shy",
-        "peeking"
+        "peeking",
+        "shy"
       ]
     },
     {
       "id": "shy_307",
       "text": "|ӯ･ᴗ･`⸝⸝)ﾁﾗﾘ",
       "tags": [
-        "shy",
+        "blush",
+        "cute",
         "peeking",
-        "cute"
+        "shy"
       ]
     },
     {
       "id": "shy_308",
       "text": "(*ﾉωﾉ)ﾁﾗｯ",
       "tags": [
-        "shy",
+        "embarrassed",
         "peeking",
-        "embarrassed"
+        "shy"
       ]
     },
     {
       "id": "shy_309",
       "text": "|ΦωΦ)ﾁﾗﾘ",
       "tags": [
-        "shy",
+        "cat",
         "peeking",
-        "cat"
+        "shy"
       ]
     },
     {
       "id": "shy_310",
       "text": "…|ｮﾟдﾟ*)ﾁﾗﾘ",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "surprised"
       ]
     },
@@ -1953,8 +2069,8 @@
       "id": "shy_311",
       "text": "|･`ω･´)ﾁﾗﾘｯ‼",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "surprised"
       ]
     },
@@ -1962,94 +2078,96 @@
       "id": "shy_312",
       "text": "(〃ﾟ3ﾟ〃)チラッ",
       "tags": [
-        "shy",
+        "blush",
+        "embarrassed",
         "peeking",
-        "embarrassed"
+        "shy"
       ]
     },
     {
       "id": "shy_313",
       "text": "ちらり(艸дﾟ*)",
       "tags": [
-        "shy",
+        "embarrassed",
         "peeking",
-        "embarrassed"
+        "shy"
       ]
     },
     {
       "id": "shy_314",
       "text": "(o´〰`o)ﾁﾗｯ…",
       "tags": [
-        "shy",
-        "peeking"
+        "peeking",
+        "shy"
       ]
     },
     {
       "id": "shy_315",
       "text": "|ૂ•ㅿ•̀ )ﾁﾗ",
       "tags": [
-        "shy",
-        "peeking"
+        "peeking",
+        "shy"
       ]
     },
     {
       "id": "shy_316",
       "text": "(⌒_⌒;)ﾁﾗｯ",
       "tags": [
-        "shy",
+        "confused",
         "peeking",
-        "confused"
+        "shy"
       ]
     },
     {
       "id": "shy_317",
-      "text": "|ू° °‎˶)ﾁﾗｯ",
+      "text": "|ू° °˶)ﾁﾗｯ",
       "tags": [
-        "shy",
-        "peeking"
+        "peeking",
+        "shy"
       ]
     },
     {
       "id": "shy_318",
       "text": "(∩∀`＊)ﾁﾗｯ",
       "tags": [
-        "shy",
+        "happy",
         "peeking",
-        "happy"
+        "shy"
       ]
     },
     {
       "id": "shy_319",
       "text": "(´｡• ᵕ •｡`)ﾁﾗ",
       "tags": [
-        "shy",
+        "happy",
         "peeking",
-        "happy"
+        "shy"
       ]
     },
     {
       "id": "shy_320",
       "text": "|ω･`)ωﾟ*) ﾁﾗｯ",
       "tags": [
-        "shy",
-        "peeking"
+        "peeking",
+        "shy"
       ]
     },
     {
       "id": "shy_321",
       "text": "(´>///<｀)ﾁﾗｯ",
       "tags": [
-        "shy",
+        "blush",
+        "embarrassed",
         "peeking",
-        "embarrassed"
+        "shy"
       ]
     },
     {
       "id": "shy_322",
       "text": "|´-`)ﾁﾗｯ（ ˘ω˘ ）",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "sleepy"
       ]
     },
@@ -2057,43 +2175,43 @@
       "id": "shy_323",
       "text": "(๑•́ ₃ •̀๑)チラ",
       "tags": [
-        "shy",
+        "happy",
         "peeking",
-        "happy"
+        "shy"
       ]
     },
     {
       "id": "shy_324",
       "text": "(･ω･و|",
       "tags": [
-        "shy",
-        "peeking"
+        "peeking",
+        "shy"
       ]
     },
     {
       "id": "shy_326",
       "text": "(/・。＼）",
       "tags": [
-        "shy",
+        "confused",
         "peeking",
-        "confused"
+        "shy"
       ]
     },
     {
       "id": "shy_327",
-      "text": "•ω•)",
+      "text": "|•ω•)",
       "tags": [
-        "shy",
+        "neutral",
         "peeking",
-        "neutral"
+        "shy"
       ]
     },
     {
       "id": "shy_328",
       "text": "|°―°٥)",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "surprised"
       ]
     },
@@ -2101,26 +2219,26 @@
       "id": "shy_330",
       "text": "|ω`)♥️",
       "tags": [
-        "shy",
+        "love",
         "peeking",
-        "love"
+        "shy"
       ]
     },
     {
       "id": "shy_331",
       "text": "|• •๑)”",
       "tags": [
-        "shy",
+        "cute",
         "peeking",
-        "cute"
+        "shy"
       ]
     },
     {
       "id": "shy_332",
       "text": "|дº๑)",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "surprised"
       ]
     },
@@ -2128,33 +2246,33 @@
       "id": "shy_333",
       "text": "│・m・)",
       "tags": [
-        "shy",
-        "peeking"
+        "peeking",
+        "shy"
       ]
     },
     {
       "id": "shy_334",
       "text": "｜｀*)",
       "tags": [
-        "shy",
-        "peeking"
+        "peeking",
+        "shy"
       ]
     },
     {
       "id": "shy_335",
       "text": "|･`ω･´)",
       "tags": [
-        "shy",
         "peeking",
-        "serious"
+        "serious",
+        "shy"
       ]
     },
     {
       "id": "shy_336",
       "text": "|_･)",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "speechless"
       ]
     },
@@ -2162,76 +2280,68 @@
       "id": "shy_337",
       "text": "( ´•ω⊂ )",
       "tags": [
-        "shy",
-        "peeking",
-        "holding-hand"
+        "cover-face",
+        "shy"
       ]
     },
     {
       "id": "shy_338",
       "text": "||.-*)",
       "tags": [
-        "shy",
-        "peeking"
+        "peeking",
+        "shy"
       ]
     },
     {
       "id": "shy_339",
       "text": "|_･｡)ﾉ",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "waving"
       ]
     },
     {
       "id": "shy_340",
-      "text": "･//･)",
+      "text": "|･//･)",
       "tags": [
-        "shy",
+        "blush",
+        "embarrassed",
         "peeking",
-        "embarrassed"
+        "shy"
       ]
     },
     {
       "id": "shy_342",
       "text": "（・＿┃",
       "tags": [
-        "shy",
         "peeking",
-        "serious"
-      ]
-    },
-    {
-      "id": "shy_343",
-      "text": "ω)…",
-      "tags": [
-        "shy",
-        "peeking"
+        "serious",
+        "shy"
       ]
     },
     {
       "id": "shy_344",
       "text": "|ω･)ﾁﾗ",
       "tags": [
-        "shy",
-        "peeking"
+        "peeking",
+        "shy"
       ]
     },
     {
       "id": "shy_345",
       "text": "|´-`)ﾁﾗｯ",
       "tags": [
-        "shy",
-        "peeking"
+        "peeking",
+        "shy"
       ]
     },
     {
       "id": "shy_346",
       "text": "[壁]дﾟ)ﾁﾗｯ",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "wall"
       ]
     },
@@ -2239,18 +2349,18 @@
       "id": "shy_347",
       "text": "壁|•ω•｡)ﾁﾗｯ",
       "tags": [
-        "shy",
+        "cute",
         "peeking",
-        "wall",
-        "cute"
+        "shy",
+        "wall"
       ]
     },
     {
       "id": "shy_348",
       "text": "［壁］‥) チラッ",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "wall"
       ]
     },
@@ -2258,8 +2368,8 @@
       "id": "shy_349",
       "text": "|・´)ﾁﾗﾘ",
       "tags": [
-        "shy",
-        "peeking"
+        "peeking",
+        "shy"
       ]
     },
     {
@@ -2277,18 +2387,18 @@
       "tags": [
         "action",
         "peeking",
-        "wall",
-        "running"
+        "running",
+        "wall"
       ]
     },
     {
       "id": "shy_352",
       "text": "壁チラッ】∀･）（･∀【壁チラッ",
       "tags": [
-        "shy",
         "peeking",
-        "wall",
-        "repetition"
+        "repetition",
+        "shy",
+        "wall"
       ]
     },
     {
@@ -2297,9 +2407,9 @@
       "tags": [
         "action",
         "peeking",
-        "wall",
+        "repetition",
         "running",
-        "repetition"
+        "wall"
       ]
     },
     {
@@ -2315,70 +2425,61 @@
       "id": "shy_355",
       "text": "ε:)ﾁﾗﾘﾝﾁｮ♥",
       "tags": [
-        "shy",
-        "peeking",
         "cute",
-        "love"
+        "love",
+        "peeking",
+        "shy"
       ]
     },
     {
       "id": "shy_356",
       "text": "|ᐕ) ⁾⁾",
       "tags": [
-        "shy",
+        "cute",
         "peeking",
-        "cute"
+        "shy"
       ]
     },
     {
       "id": "shy_357",
       "text": "|˙꒳˙)",
       "tags": [
-        "shy",
+        "cute",
         "peeking",
-        "cute"
-      ]
-    },
-    {
-      "id": "shy_359",
-      "text": "͒•·̫|",
-      "tags": [
-        "shy",
-        "peeking",
-        "cute"
+        "shy"
       ]
     },
     {
       "id": "shy_360",
       "text": "|∀・)",
       "tags": [
-        "shy",
-        "peeking"
+        "peeking",
+        "shy"
       ]
     },
     {
       "id": "shy_362",
       "text": "|ﾟーﾟ)",
       "tags": [
-        "shy",
-        "peeking"
+        "peeking",
+        "shy"
       ]
     },
     {
       "id": "shy_364",
       "text": "│∀￣）",
       "tags": [
-        "shy",
+        "cool",
         "peeking",
-        "cool"
+        "shy"
       ]
     },
     {
       "id": "shy_367",
       "text": "┃Д^)",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "surprised"
       ]
     },
@@ -2386,8 +2487,8 @@
       "id": "shy_368",
       "text": "|дﾟ;)",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "surprised"
       ]
     },
@@ -2395,17 +2496,17 @@
       "id": "shy_369",
       "text": "|ω•^ฅ",
       "tags": [
-        "shy",
+        "cute",
         "peeking",
-        "cute"
+        "shy"
       ]
     },
     {
       "id": "shy_370",
       "text": "|ω･)وﾞ ㌦㌦",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "waving"
       ]
     },
@@ -2413,71 +2514,71 @@
       "id": "shy_371",
       "text": "|◞౪◟◉)",
       "tags": [
-        "shy",
+        "displeased",
         "peeking",
-        "displeased"
+        "shy"
       ]
     },
     {
       "id": "shy_372",
       "text": "|д･) ｿｫｰｯ…",
       "tags": [
-        "shy",
         "peeking",
-        "secret"
+        "secret",
+        "shy"
       ]
     },
     {
       "id": "shy_373",
       "text": "(◕દ◕)",
       "tags": [
-        "shy",
+        "cute",
         "peeking",
-        "cute"
+        "shy"
       ]
     },
     {
       "id": "shy_374",
       "text": "| ͡° ͜ʖ ͡°",
       "tags": [
-        "shy",
+        "lenny-face",
         "peeking",
-        "lenny-face"
+        "shy"
       ]
     },
     {
       "id": "shy_375",
       "text": "|ωΦ)ｺｿｰﾘ",
       "tags": [
-        "shy",
+        "cat",
         "peeking",
         "secret",
-        "cat"
+        "shy"
       ]
     },
     {
       "id": "shy_376",
       "text": "|←´◔◞౪◟◔",
       "tags": [
-        "shy",
+        "displeased",
         "peeking",
-        "displeased"
+        "shy"
       ]
     },
     {
       "id": "shy_377",
       "text": "|ω･)ﾁﾗｯ",
       "tags": [
-        "shy",
-        "peeking"
+        "peeking",
+        "shy"
       ]
     },
     {
       "id": "shy_378",
       "text": "|ω･)و",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "waving"
       ]
     },
@@ -2485,8 +2586,8 @@
       "id": "shy_379",
       "text": "||ωΘ)..",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "suspicious"
       ]
     },
@@ -2494,53 +2595,53 @@
       "id": "shy_380",
       "text": "|ὤ•᷅)",
       "tags": [
-        "shy",
+        "displeased",
         "peeking",
-        "displeased"
+        "shy"
       ]
     },
     {
       "id": "shy_381",
       "text": "|艸ω<)",
       "tags": [
-        "shy",
+        "cute",
         "peeking",
-        "cute"
+        "shy"
       ]
     },
     {
       "id": "shy_382",
       "text": "|ΦωΦ)",
       "tags": [
-        "shy",
+        "cat",
         "peeking",
-        "cat"
+        "shy"
       ]
     },
     {
       "id": "shy_383",
       "text": "(°ᴗƪ)",
       "tags": [
-        "shy",
+        "happy",
         "peeking",
-        "happy"
+        "shy"
       ]
     },
     {
       "id": "shy_384",
-      "text": "]กｰ̀ωｰ́ )",
+      "text": "[壁]กｰ̀ωｰ́ )",
       "tags": [
-        "shy",
+        "angry",
         "peeking",
-        "angry"
+        "shy"
       ]
     },
     {
       "id": "shy_385",
       "text": "|’◇’*).｡oO",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "thinking"
       ]
     },
@@ -2548,9 +2649,9 @@
       "id": "shy_387",
       "text": "(´ฅω•ฅ`)",
       "tags": [
-        "shy",
-        "peeking",
         "cute",
+        "peeking",
+        "shy",
         "surprised"
       ]
     },
@@ -2558,50 +2659,50 @@
       "id": "shy_388",
       "text": "|•’-‘•)੭ ੈ",
       "tags": [
-        "shy",
+        "cute",
         "peeking",
-        "cute"
+        "shy"
       ]
     },
     {
       "id": "shy_389",
       "text": "|*´。ゝ`)",
       "tags": [
-        "shy",
-        "peeking"
+        "peeking",
+        "shy"
       ]
     },
     {
       "id": "shy_390",
       "text": "|ω･ิ)",
       "tags": [
-        "shy",
-        "peeking"
+        "peeking",
+        "shy"
       ]
     },
     {
       "id": "shy_391",
       "text": "（༲ι  |",
       "tags": [
-        "shy",
-        "peeking"
+        "peeking",
+        "shy"
       ]
     },
     {
       "id": "shy_392",
       "text": "(艸дﾟ*)",
       "tags": [
-        "shy",
+        "embarrassed",
         "peeking",
-        "embarrassed"
+        "shy"
       ]
     },
     {
       "id": "shy_393",
       "text": "｜⌓•́๑)✧",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "sparkle"
       ]
     },
@@ -2617,8 +2718,8 @@
       "id": "shy_395",
       "text": "|壁|д´)",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "wall"
       ]
     },
@@ -2626,8 +2727,8 @@
       "id": "shy_396",
       "text": "|壁|qω・´)",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "wall"
       ]
     },
@@ -2635,69 +2736,69 @@
       "id": "shy_397",
       "text": "壁|’◇’*).｡oO",
       "tags": [
-        "shy",
         "peeking",
-        "wall",
-        "thinking"
+        "shy",
+        "thinking",
+        "wall"
       ]
     },
     {
       "id": "shy_398",
       "text": "[壁]･ω･*) ｿｰｯｯ♪",
       "tags": [
-        "shy",
         "peeking",
-        "wall",
-        "secret"
+        "secret",
+        "shy",
+        "wall"
       ]
     },
     {
       "id": "shy_399",
       "text": "[壁]ロ゜）！",
       "tags": [
-        "shy",
         "peeking",
-        "wall",
+        "shout",
+        "shy",
         "surprised",
-        "shout"
+        "wall"
       ]
     },
     {
       "id": "shy_400",
       "text": "[壁]ө ⊙)…",
       "tags": [
-        "shy",
         "peeking",
-        "wall",
-        "surprised"
+        "shy",
+        "surprised",
+        "wall"
       ]
     },
     {
       "id": "shy_401",
       "text": "壁||o’ㅁ’///)",
       "tags": [
-        "shy",
+        "blush",
+        "embarrassed",
         "peeking",
-        "wall",
-        "embarrassed"
+        "shy",
+        "wall"
       ]
     },
     {
       "id": "shy_402",
       "text": "| 壁 |;´ ꒫`)੭",
       "tags": [
-        "shy",
         "peeking",
-        "wall",
-        "holding-hand"
+        "shy",
+        "wall"
       ]
     },
     {
       "id": "shy_403",
       "text": "│ν・`*)",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "wall"
       ]
     },
@@ -2705,18 +2806,18 @@
       "id": "shy_405",
       "text": "|||ω`)<",
       "tags": [
-        "shy",
         "peeking",
-        "wall",
-        "secret"
+        "secret",
+        "shy",
+        "wall"
       ]
     },
     {
       "id": "shy_406",
       "text": "│ω-)",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "wall"
       ]
     },
@@ -2724,8 +2825,8 @@
       "id": "shy_407",
       "text": "｜∀゜`)",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "wall"
       ]
     },
@@ -2733,8 +2834,8 @@
       "id": "shy_408",
       "text": "|´꒳`)",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "wall"
       ]
     },
@@ -2742,18 +2843,18 @@
       "id": "shy_409",
       "text": "(ﾟ-|",
       "tags": [
-        "shy",
         "peeking",
-        "wall",
-        "serious"
+        "serious",
+        "shy",
+        "wall"
       ]
     },
     {
       "id": "shy_410",
       "text": "|ω¯๑)",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "wall"
       ]
     },
@@ -2761,18 +2862,18 @@
       "id": "shy_411",
       "text": "|oﾟдﾟ）",
       "tags": [
-        "shy",
         "peeking",
-        "wall",
-        "surprised"
+        "shy",
+        "surprised",
+        "wall"
       ]
     },
     {
       "id": "shy_412",
       "text": "|ω゜○）",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "wall"
       ]
     },
@@ -2780,18 +2881,18 @@
       "id": "shy_414",
       "text": "│дﾟ)",
       "tags": [
-        "shy",
         "peeking",
-        "wall",
-        "surprised"
+        "shy",
+        "surprised",
+        "wall"
       ]
     },
     {
       "id": "shy_415",
       "text": "|∀・)ﾉ|",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "wall",
         "waving"
       ]
@@ -2800,8 +2901,8 @@
       "id": "shy_416",
       "text": "| ◇ *)",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "wall"
       ]
     },
@@ -2809,18 +2910,18 @@
       "id": "shy_417",
       "text": "|ू•ω•)",
       "tags": [
-        "shy",
+        "cute",
         "peeking",
-        "wall",
-        "cute"
+        "shy",
+        "wall"
       ]
     },
     {
       "id": "shy_418",
       "text": "|꒳˙*)",
       "tags": [
-        "shy",
         "peeking",
+        "shy",
         "wall"
       ]
     },
@@ -2829,8 +2930,8 @@
       "text": "│˶˙ᵕ˙˶)꜆♡",
       "tags": [
         "cute",
-        "peeking",
-        "love"
+        "love",
+        "peeking"
       ]
     },
     {
@@ -2838,18 +2939,19 @@
       "text": "|ू˃̶᷄ ⁻̫)♡",
       "tags": [
         "cute",
-        "peeking",
-        "love"
+        "love",
+        "peeking"
       ]
     },
     {
       "id": "shy_421",
       "text": "|ૂ•ᴗ•⸝⸝)”ｯ♥",
       "tags": [
+        "action",
+        "blush",
         "cute",
-        "peeking",
         "love",
-        "action"
+        "peeking"
       ]
     },
     {
@@ -2863,11 +2965,11 @@
     },
     {
       "id": "shy_423",
-      "text": "ू- ᴗ- ू❁)",
+      "text": "|ू- ᴗ- ू❁)",
       "tags": [
         "cute",
-        "peeking",
-        "flower"
+        "flower",
+        "peeking"
       ]
     },
     {
@@ -2876,6 +2978,868 @@
       "tags": [
         "cute",
         "peeking"
+      ]
+    },
+    {
+      "id": "shy_425",
+      "text": "໒꒰ྀི⁄ ⁄>⁄ ⁄<⁄ ⁄꒱ྀི১",
+      "tags": [
+        "blush",
+        "cute",
+        "shy",
+        "wings"
+      ]
+    },
+    {
+      "id": "shy_426",
+      "text": "꒰ྀིσ̴̶̷̤ . σ̴̶̷̤꒱ྀི",
+      "tags": [
+        "cute",
+        "innocent",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_427",
+      "text": "(＾〃＾)",
+      "tags": [
+        "blush",
+        "shy",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "shy_428",
+      "text": "꒰ঌ՞ ̳o̴̶̷̤ ̫ o̴̶̷̤ ̳՞໒꒱",
+      "tags": [
+        "angel",
+        "cute",
+        "innocent",
+        "shy",
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "shy_429",
+      "text": "(˵•́ ◡(̿▨-▨¬)̄",
+      "tags": [
+        "group",
+        "peeking",
+        "shy",
+        "smile",
+        "sunglasses"
+      ]
+    },
+    {
+      "id": "shy_430",
+      "text": "*⋆꒰ঌ(⁎ᴗ͈ˬᴗ͈⁎)໒꒱⋆*",
+      "tags": [
+        "angel",
+        "cute",
+        "shy",
+        "star",
+        "wings"
+      ]
+    },
+    {
+      "id": "shy_431",
+      "text": "(⸝⸝. .⸝⸝ )",
+      "tags": [
+        "blush",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_432",
+      "text": "( l|‾᷄ᵕ‾᷅|I)",
+      "tags": [
+        "peeking",
+        "shy",
+        "wall"
+      ]
+    },
+    {
+      "id": "shy_433",
+      "text": "( ̧⸝⸝⍢⸝⸝)ི",
+      "tags": [
+        "blush",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_434",
+      "text": "( ⸝⸝•ᴗ•⸝⸝ )੭˒˒",
+      "tags": [
+        "blush",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_435",
+      "text": "( ⸝⸝⸝ʚ̴̶̷̆ωʚ̴̶̷̆⸝⸝)",
+      "tags": [
+        "blush",
+        "shy",
+        "wings"
+      ]
+    },
+    {
+      "id": "shy_436",
+      "text": "(⸝⸝ᓀ◡ᓂ)",
+      "tags": [
+        "blush",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_437",
+      "text": "(⸝⸝◜𖥦◝⸝⸝)",
+      "tags": [
+        "blush",
+        "flower",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_438",
+      "text": "\\\\\\٩(•́⌄•́๑)و////",
+      "tags": [
+        "blush",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_439",
+      "text": "|n＾ω＾|η",
+      "tags": [
+        "peeking",
+        "shy",
+        "wall"
+      ]
+    },
+    {
+      "id": "shy_440",
+      "text": "՞ ⸝⸝>  ̫ <⸝⸝ ՞",
+      "tags": [
+        "blush",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_441",
+      "text": "ჱ̒⸝⸝•̀֊•́⸝⸝) ̖́–",
+      "tags": [
+        "blush",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_442",
+      "text": "ჱ⸝⸝•֊•⸝⸝)",
+      "tags": [
+        "blush",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_443",
+      "text": "٩(⸝⸝ᵕᴗᵕ⸝⸝)و*̣̩⋆̩*",
+      "tags": [
+        "blush",
+        "shy",
+        "star"
+      ]
+    },
+    {
+      "id": "shy_444",
+      "text": "₍ᐡ⸝⸝ට  ̫ ට⸝⸝ ᐡ₎",
+      "tags": [
+        "blush",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_445",
+      "text": "⸝⸝ ᷇࿀ ᷆⸝⸝",
+      "tags": [
+        "blush",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_446",
+      "text": "꒰ ⸝⸝ɞ̴̶̷ ·̮ ɞ̴̶̷⸝⸝꒱",
+      "tags": [
+        "blush",
+        "shy",
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "shy_447",
+      "text": "꙳⋆⊂( ⸝⸝⸝°𖥦°)⊃⋆꙳",
+      "tags": [
+        "blush",
+        "flower",
+        "hug",
+        "shy",
+        "star"
+      ]
+    },
+    {
+      "id": "shy_448",
+      "text": "（っ⸝⸝>⤚<⸝⸝)",
+      "tags": [
+        "blush",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_449",
+      "text": "( ⸝⸝˘𖥦˘⸝⸝)",
+      "tags": [
+        "blush",
+        "flower",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_450",
+      "text": "( ⸝⸝⸝ᓀ .̫ᓂ⸝⸝⸝ )",
+      "tags": [
+        "blush",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_451",
+      "text": "(⸝⸝⸝ ¯ ♥ ¯ ⸝⸝⸝)",
+      "tags": [
+        "blush",
+        "love",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_452",
+      "text": "(⸝⸝⸝º⁻̫º⸝⸝⸝)",
+      "tags": [
+        "blush",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_453",
+      "text": "*ଘ(♡̷⸝⸝•༝•⸝⸝)੭̸✩‧",
+      "tags": [
+        "blush",
+        "love",
+        "shy",
+        "star",
+        "wings"
+      ]
+    },
+    {
+      "id": "shy_454",
+      "text": "\\\\\\٩( 'ω' )و //／／",
+      "tags": [
+        "blush",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_455",
+      "text": "\\\\٩(๑`ȏ´๑)۶//",
+      "tags": [
+        "blush",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_456",
+      "text": "|•'-'•)و✧",
+      "tags": [
+        "peeking",
+        "shy",
+        "star",
+        "wall"
+      ]
+    },
+    {
+      "id": "shy_457",
+      "text": "˚ ଘ⸝⸝. .⸝⸝ଓ ˚",
+      "tags": [
+        "blush",
+        "shy",
+        "wings"
+      ]
+    },
+    {
+      "id": "shy_458",
+      "text": "ଘ(|lI.ࡇ.)",
+      "tags": [
+        "peeking",
+        "shy",
+        "wall",
+        "wings"
+      ]
+    },
+    {
+      "id": "shy_459",
+      "text": "⁄(⁄ ⁄•⁄ω⁄•⁄ ⁄)⁄",
+      "tags": [
+        "blush",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_460",
+      "text": "₍ ⸝⸝· ᴥ ·⸝⸝ ₎",
+      "tags": [
+        "blush",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_461",
+      "text": "⸝⸝ᵕ ᵕ⸝⸝",
+      "tags": [
+        "blush",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_462",
+      "text": "⸝⸝● ̫●⸝⸝",
+      "tags": [
+        "blush",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_463",
+      "text": "⸝⸝⸝¯ ¯⸝⸝⸝",
+      "tags": [
+        "blush",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_464",
+      "text": "⸝⸝⸝ᵒ̴̶̷ 3 ᵒ̴̶̷⸝⸝⸝",
+      "tags": [
+        "blush",
+        "shy",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "shy_465",
+      "text": "꒰(⸝⸝𖦹ࡇ𖦹⸝⸝)",
+      "tags": [
+        "blush",
+        "flower",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_466",
+      "text": "꒰՞⸝⸝ ⭐︎ ·̫ ⭐︎ ՞꒱",
+      "tags": [
+        "blush",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_467",
+      "text": "꒰⸝⸝•｡•⸝⸝꒱",
+      "tags": [
+        "blush",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_468",
+      "text": "𐔌՞⸝⸝ʚ̴̶̷̷ · ʚ̴̶̷̷⸝⸝ ՞𐦯◝❤︎ ͛",
+      "tags": [
+        "blush",
+        "love",
+        "shy",
+        "wings"
+      ]
+    },
+    {
+      "id": "shy_469",
+      "text": "＼＼٩(ō_Ō )۶//／／",
+      "tags": [
+        "blush",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_470",
+      "text": "꒰ঌ( ⸝⸝-̽-⸝⸝ )໒꒱",
+      "tags": [
+        "angel",
+        "blush",
+        "devil",
+        "shy",
+        "wings"
+      ]
+    },
+    {
+      "id": "shy_471",
+      "text": "꒰ ⸝⸝- -⸝⸝ ꒱",
+      "tags": [
+        "blush",
+        "closed-eyes",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_472",
+      "text": "(づ♡ど)",
+      "tags": [
+        "cute",
+        "hug",
+        "love",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_473",
+      "text": "(ᐡ ෆ ̫ ෆ ᐡ)",
+      "tags": [
+        "cute",
+        "love",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_474",
+      "text": "˙˚ʚ👤ɞ˚˙",
+      "tags": [
+        "angel",
+        "other",
+        "wings"
+      ]
+    },
+    {
+      "id": "shy_475",
+      "text": "| ᐕ)",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_476",
+      "text": "ᐕ)ﾉ ⁾⁾⭐",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_477",
+      "text": "|  ε: )",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_478",
+      "text": "| ‹:)⁾⁾",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_479",
+      "text": "|･-･｀)",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_480",
+      "text": "|･ω･`)",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_481",
+      "text": "|･д･｡)",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_482",
+      "text": "|·͡ω·ཻ)",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_483",
+      "text": "|*･θ･)ﾉ",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_484",
+      "text": "│ 冫､)",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_485",
+      "text": "│❛ᴗ❛ )",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_486",
+      "text": "┬┴┬┴┤•ᴥ•ʔ├┬┴┬┴",
+      "tags": [
+        "animal",
+        "bear",
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_487",
+      "text": "(≖⑉≖├┬┴┬┴",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_488",
+      "text": "┬┴┬┴┤(•̀д├┬┴┬┴",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_489",
+      "text": "┬┴┤•̀ᴥ•́˵ʔฅ",
+      "tags": [
+        "animal",
+        "bear",
+        "cat",
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_490",
+      "text": "┬┴┬┴┤˘〰️˘▪)",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_491",
+      "text": "(⎚‸▓▓▓▓▓",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_492",
+      "text": "|•̀益•́˵)",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_493",
+      "text": "|_・)",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_494",
+      "text": "｜−・;）",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_495",
+      "text": "|д꒪ͧ)…",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_496",
+      "text": "|₋ॢọ̶̶̷̥᷅๑)‧˚⁺",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_497",
+      "text": "( ͒•·̫|",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_498",
+      "text": "|ω`)",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_499",
+      "text": "| ू･᷄ω･᷅)｡oOஇo｡",
+      "tags": [
+        "crying",
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_500",
+      "text": "|ｮдﾟ)",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_501",
+      "text": "｜ｏ゜）",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_502",
+      "text": "|´ε ｀ゞ)*.。oO( )",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_503",
+      "text": "|ｮз☆)",
+      "tags": [
+        "peeking",
+        "shy",
+        "star"
+      ]
+    },
+    {
+      "id": "shy_504",
+      "text": "|ω´･;)",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_505",
+      "text": "|Д｀|┛",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_506",
+      "text": "| ू´ᆺ`●)",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_507",
+      "text": "|˄·͈༝·͈˄₎.｡oO",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_508",
+      "text": "|ｴ)･)⊃",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_509",
+      "text": "|*▼皿▼)",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_510",
+      "text": "|ﾉｪ･)ﾉ (((●~*",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_511",
+      "text": "|ﾉ_-)ﾉ (((●~",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_512",
+      "text": "｜。・）",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_513",
+      "text": "ヽ(｀Д´||",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_514",
+      "text": "||｀Д´)ﾉ",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_515",
+      "text": "|ω-o)ﾟ",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_516",
+      "text": "|´Ｕ｀●)r”",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_517",
+      "text": "|〃´⊇｀)-3",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_518",
+      "text": "|｡･益･)ﾉ",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_519",
+      "text": "|⁰⊖⁰)",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_520",
+      "text": "|⁰⊖⁰) |⊖⁰) |)",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_521",
+      "text": "|･x･`)",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_522",
+      "text": "三⊂( っ⌒◡|",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_523",
+      "text": "|๑˃ ॢ‧̫˂ॢ๑ ).*˚‧♡",
+      "tags": [
+        "love",
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_524",
+      "text": "| ू•ૅω•́)ᵎᵎᵎ",
+      "tags": [
+        "peeking",
+        "shy"
+      ]
+    },
+    {
+      "id": "shy_525",
+      "text": "| 冫､)ｼﾞｰ",
+      "tags": [
+        "peeking",
+        "shy"
       ]
     }
   ]

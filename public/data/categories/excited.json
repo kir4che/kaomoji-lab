@@ -5,7 +5,7 @@
     "zh-tw": "興奮"
   },
   "preview": "(ﾉ≧∀≦)ﾉ",
-  "lastUpdated": "2026-07-17",
+  "lastUpdated": "2026-12-20",
   "items": [
     {
       "id": "excited_001",
@@ -281,6 +281,7 @@
       "text": "꒰*⑅˃̶͈ ৺˂̶͈⑅꒱੭ु⁾⁾·°",
       "tags": [
         "cute",
+        "ribbon",
         "thrilled"
       ]
     },
@@ -756,8 +757,8 @@
       "id": "excited_178",
       "text": "♬«٩(*^∀^*)۶»♬",
       "tags": [
+        "dancing",
         "happy",
-        "dance",
         "music"
       ]
     },
@@ -780,40 +781,40 @@
       "id": "excited_182",
       "text": "ヾ(o´∀｀o)ﾉ",
       "tags": [
-        "excited",
-        "cheers"
+        "cheers",
+        "excited"
       ]
     },
     {
       "id": "excited_183",
       "text": "*｡٩(ˊᗜˋ*)و*｡",
       "tags": [
-        "excited",
-        "cheers"
+        "cheers",
+        "excited"
       ]
     },
     {
       "id": "excited_184",
       "text": "(ﾉ^∇^)ﾉ",
       "tags": [
-        "excited",
-        "cheers"
+        "cheers",
+        "excited"
       ]
     },
     {
       "id": "excited_185",
       "text": "ヽ( ⌒∇⌒ )ﾉ",
       "tags": [
-        "excited",
-        "cheers"
+        "cheers",
+        "excited"
       ]
     },
     {
       "id": "excited_186",
       "text": "(ﾉ´ヮ`)ﾉ*: ･ﾟ",
       "tags": [
-        "excited",
-        "cheers"
+        "cheers",
+        "excited"
       ]
     },
     {
@@ -828,8 +829,8 @@
       "id": "excited_188",
       "text": "☆\\( °∀° )/☆",
       "tags": [
-        "excited",
-        "cheers"
+        "cheers",
+        "excited"
       ]
     },
     {
@@ -844,38 +845,40 @@
       "id": "excited_190",
       "text": "٩(๑ᵒ̴̶̷͈᷄ᗨᵒ̴̶̷͈᷅)و",
       "tags": [
+        "cheers",
         "excited",
-        "cheers"
+        "sparkling-eyes"
       ]
     },
     {
       "id": "excited_191",
       "text": "Ｏ(≧∇≦)Ｏ",
       "tags": [
-        "excited",
-        "cheers"
+        "cheers",
+        "excited"
       ]
     },
     {
       "id": "excited_192",
       "text": "＼(☆∇☆)／",
       "tags": [
-        "excited",
-        "cheers"
+        "cheers",
+        "excited"
       ]
     },
     {
       "id": "excited_193",
       "text": "+｡:.ﾟ((*ﾉﾉ∀`))ﾟ.:｡+",
       "tags": [
-        "excited",
-        "cheers"
+        "cheers",
+        "excited"
       ]
     },
     {
       "id": "excited_194",
       "text": "━━━\\(//ﾛ//)/━━━",
       "tags": [
+        "blush",
         "excited",
         "shout"
       ]
@@ -884,32 +887,32 @@
       "id": "excited_195",
       "text": "ヾ(*>∀<)",
       "tags": [
-        "excited",
-        "cheers"
+        "cheers",
+        "excited"
       ]
     },
     {
       "id": "excited_196",
       "text": "٩(๑>∀<๑)۶",
       "tags": [
-        "excited",
-        "cheers"
+        "cheers",
+        "excited"
       ]
     },
     {
       "id": "excited_197",
       "text": "ヽ(*>□<*)ﾉ",
       "tags": [
-        "excited",
-        "cheers"
+        "cheers",
+        "excited"
       ]
     },
     {
       "id": "excited_198",
       "text": "⁽⁽٩(◍˃ᗜ˂◍)۶⁾⁾",
       "tags": [
-        "excited",
-        "cheers"
+        "cheers",
+        "excited"
       ]
     },
     {
@@ -924,16 +927,16 @@
       "id": "excited_200",
       "text": "(╯✧▽✧)╯",
       "tags": [
-        "excited",
-        "cheers"
+        "cheers",
+        "excited"
       ]
     },
     {
       "id": "excited_201",
       "text": "☆ヾ(*´∇`)ﾉ",
       "tags": [
-        "excited",
-        "cheers"
+        "cheers",
+        "excited"
       ]
     },
     {
@@ -948,64 +951,64 @@
       "id": "excited_203",
       "text": "٩(๑❛ᴗ❛๑)۶",
       "tags": [
-        "excited",
-        "cheers"
+        "cheers",
+        "excited"
       ]
     },
     {
       "id": "excited_204",
       "text": "٩(๑＞◡＜๑)۶",
       "tags": [
-        "excited",
-        "cheers"
+        "cheers",
+        "excited"
       ]
     },
     {
       "id": "excited_205",
       "text": "ヾ(｡˃ ᵕ ˂ )ﾉﾞ",
       "tags": [
-        "excited",
-        "cheers"
+        "cheers",
+        "excited"
       ]
     },
     {
       "id": "excited_207",
       "text": "(๑•̀∀•́)و✧",
       "tags": [
-        "excited",
-        "cheers"
+        "cheers",
+        "excited"
       ]
     },
     {
       "id": "excited_208",
       "text": "\\( º∀º )/♪",
       "tags": [
-        "excited",
-        "cheers"
+        "cheers",
+        "excited"
       ]
     },
     {
       "id": "excited_209",
       "text": "(╯>∀<)╯",
       "tags": [
-        "excited",
-        "cheers"
+        "cheers",
+        "excited"
       ]
     },
     {
       "id": "excited_210",
       "text": "☆⌒ヾ(*ﾟ∀ﾟ)ﾉ",
       "tags": [
-        "excited",
-        "cheers"
+        "cheers",
+        "excited"
       ]
     },
     {
       "id": "excited_211",
       "text": "＼＼\\٩(๑❛ᴗ❛๑)۶／／",
       "tags": [
-        "excited",
-        "cheers"
+        "cheers",
+        "excited"
       ]
     },
     {
@@ -1013,8 +1016,8 @@
       "text": "ヽ(ﾟ▽、ﾟ)ﾉ",
       "tags": [
         "excited",
-        "shout",
-        "lol"
+        "lol",
+        "shout"
       ]
     },
     {
@@ -1030,16 +1033,16 @@
       "text": "ꉂꉂ◟(˃᷄ꇴ˂᷅ ૂ๑)༡л",
       "tags": [
         "excited",
-        "shout",
-        "lol"
+        "lol",
+        "shout"
       ]
     },
     {
       "id": "excited_215",
       "text": "<(❛ヮ❛✿)>",
       "tags": [
-        "excited",
-        "cheers"
+        "cheers",
+        "excited"
       ]
     },
     {
@@ -1054,8 +1057,8 @@
       "id": "excited_217",
       "text": "ヽ(●｀∀´)乂(○`∀´)ﾉﾟ+.ﾟ",
       "tags": [
-        "excited",
         "cheers",
+        "excited",
         "group"
       ]
     },
@@ -1080,8 +1083,9 @@
       "id": "excited_221",
       "text": "ヾ(⌒( >ω<) ﾊﾞﾝﾊﾞﾝｯ！",
       "tags": [
-        "excited",
         "attack",
+        "bang-table",
+        "excited",
         "shout"
       ]
     },
@@ -1089,8 +1093,9 @@
       "id": "excited_222",
       "text": "(_△_)ノ彡☆バンバン",
       "tags": [
-        "excited",
         "attack",
+        "bang-table",
+        "excited",
         "shout"
       ]
     },
@@ -1098,8 +1103,9 @@
       "id": "excited_223",
       "text": "(ﾉｼ＾ω＾)ﾉｼ☆ﾊﾞﾝﾊﾞﾝ",
       "tags": [
-        "excited",
         "attack",
+        "bang-table",
+        "excited",
         "shout"
       ]
     },
@@ -1107,8 +1113,9 @@
       "id": "excited_224",
       "text": "(*＿＿)ﾉｼﾊﾞﾝﾊﾞﾝ",
       "tags": [
-        "excited",
         "attack",
+        "bang-table",
+        "excited",
         "shout"
       ]
     },
@@ -1116,8 +1123,9 @@
       "id": "excited_225",
       "text": "[壁]ω≦）ノ彡☆ばんばん!!!!",
       "tags": [
-        "excited",
         "attack",
+        "bang-table",
+        "excited",
         "shout"
       ]
     },
@@ -1125,8 +1133,9 @@
       "id": "excited_226",
       "text": "(*￣ｍ￣)ノ彡ﾊﾞﾝﾊﾞﾝ",
       "tags": [
-        "excited",
         "attack",
+        "bang-table",
+        "excited",
         "shout"
       ]
     },
@@ -1134,8 +1143,9 @@
       "id": "excited_227",
       "text": "ヾ(≧▽≦)ﾉ彡☆ﾊﾞﾝﾊﾞﾝ!!",
       "tags": [
-        "excited",
         "attack",
+        "bang-table",
+        "excited",
         "shout"
       ]
     },
@@ -1143,8 +1153,9 @@
       "id": "excited_228",
       "text": "o_ _）ノ彡☆ばんばん",
       "tags": [
-        "excited",
         "attack",
+        "bang-table",
+        "excited",
         "shout"
       ]
     },
@@ -1152,8 +1163,10 @@
       "id": "excited_229",
       "text": "ヾ(∇≦((ヾ(≧∇≦)〃))≧∇)ノ彡☆バンバン!!",
       "tags": [
-        "excited",
         "attack",
+        "bang-table",
+        "blush",
+        "excited",
         "shout"
       ]
     },
@@ -1161,8 +1174,9 @@
       "id": "excited_230",
       "text": "(｡･｀∀´･｡)ﾉ彡★ﾊﾞﾝﾊﾞﾝ!!!",
       "tags": [
-        "excited",
         "attack",
+        "bang-table",
+        "excited",
         "shout"
       ]
     },
@@ -1170,8 +1184,9 @@
       "id": "excited_231",
       "text": "(>ω<｡`)ﾉ彡☆ ﾊﾞﾝﾊﾞﾝ",
       "tags": [
-        "excited",
         "attack",
+        "bang-table",
+        "excited",
         "shout"
       ]
     },
@@ -1187,8 +1202,8 @@
       "id": "excited_234",
       "text": "m9ﾟ(ﾟ`∀´ﾟ)ﾟ9m",
       "tags": [
-        "excited",
         "cool",
+        "excited",
         "lol"
       ]
     },
@@ -1213,13 +1228,7 @@
       "text": "(*ﾟ_ゝﾟ)ﾌﾟ",
       "tags": [
         "excited",
-        "lol"
-      ]
-    },
-    {
-      "id": "excited_238",
-      "text": "(ゝc_",
-      "tags": [
+        "giggle",
         "lol"
       ]
     },
@@ -1228,6 +1237,7 @@
       "text": "(＾艸＾)ﾌﾞﾌｫ",
       "tags": [
         "excited",
+        "giggle",
         "lol"
       ]
     },
@@ -1244,7 +1254,2636 @@
       "text": "ﾌﾞﾊｯ!!ꉂꉂ◟(˃᷄ꇴ˂᷅ ૂ๑)",
       "tags": [
         "excited",
+        "giggle",
         "lol"
+      ]
+    },
+    {
+      "id": "excited_242",
+      "text": "ヽ(°∀｡)人(｡∀°)ノ",
+      "tags": [
+        "excited",
+        "group",
+        "happy",
+        "lol"
+      ]
+    },
+    {
+      "id": "excited_243",
+      "text": "(* Ŏ∀Ŏ)･",
+      "tags": [
+        "excited",
+        "surprised"
+      ]
+    },
+    {
+      "id": "excited_244",
+      "text": "(*￣ii￣)",
+      "tags": [
+        "closed-eyes",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_245",
+      "text": "(￣ ¨ヽ￣)",
+      "tags": [
+        "closed-eyes",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_246",
+      "text": "(￣ﾊ￣*)",
+      "tags": [
+        "closed-eyes",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_247",
+      "text": "(\\(￣ﾊ￣))",
+      "tags": [
+        "closed-eyes",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_248",
+      "text": "*⸜(‘ᵕ’˶ )✰",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_249",
+      "text": "^>𐋣<^",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_250",
+      "text": "ˊᵒ̴̶̷̤ꇴᵒ̴̶̷̤ˋಣ",
+      "tags": [
+        "excited",
+        "sparkling-eyes",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_251",
+      "text": "⁽⁽┌(▀̿ ◡ ▀̿ )┐⁾⁾",
+      "tags": [
+        "dancing",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_252",
+      "text": "‧₊˚ ( ´ ꒳ ` ) ˚₊‧",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_253",
+      "text": "( ˶ ✧ ⩊ ✧ ˶ )",
+      "tags": [
+        "excited",
+        "star",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_254",
+      "text": "(˶˘▿˘˶)",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_255",
+      "text": "₍₍(ง`ᗜ´)ง⁾⁾",
+      "tags": [
+        "dancing",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_256",
+      "text": "/(˃ᆺ˂)\\",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_257",
+      "text": "ꉂ૮ o̴̶̷·̫ᕳᕲა",
+      "tags": [
+        "animal",
+        "dog",
+        "excited",
+        "sparkling-eyes",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_258",
+      "text": "( ◞ ˃ ᗜ ˂ ◟ )",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_259",
+      "text": "꒰ ˃ ᗜ ˂ ꒱",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_260",
+      "text": "(⸝⸝⸝°̀ᗜ°́⸝⸝⸝)",
+      "tags": [
+        "blush",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_261",
+      "text": "(*˃ᴗ˂*)",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_262",
+      "text": "ヾ(˙❥˙)ﾉ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_263",
+      "text": "( ﹒ ˃ ᗜ ˂ ﹒ )",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_264",
+      "text": "(˃̶͈̀ロ˂̶͈́)੭ꠥ⁾⁾",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_265",
+      "text": "ꉂꉂ(˃▿˂๑)",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_266",
+      "text": "✩‧₊˚⸜(  ╹꒳ ╹♡)ଓ ༘˚˖",
+      "tags": [
+        "excited",
+        "love",
+        "star",
+        "thrilled",
+        "wings"
+      ]
+    },
+    {
+      "id": "excited_267",
+      "text": "(◍˃̶ᗜ˂̶◍)۶",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_268",
+      "text": "ก(⁎⁍̴̛ᴗ⁍̴̛⁎)ก",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_269",
+      "text": "𖤐\\( ¨̮ ( ¨̮ ( ¨̮ )/ ᵞᵉᵃᑋᵎᵎᵎ",
+      "tags": [
+        "excited",
+        "flower",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_270",
+      "text": "✌︎(°͈ꆚ°͈)ว",
+      "tags": [
+        "excited",
+        "peace-sign",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_271",
+      "text": "( ✌🏻︎`◟ 、) ✌🏻︎",
+      "tags": [
+        "excited",
+        "flower",
+        "music",
+        "peace-sign",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_272",
+      "text": "✌︎︎︎⸜(๑˃̶͈̀◡︎˂̶͈́๑)⸝✌︎",
+      "tags": [
+        "excited",
+        "peace-sign",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_273",
+      "text": "(  ˙ˡ̼̮˙ و(و\"♪",
+      "tags": [
+        "excited",
+        "music",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_274",
+      "text": "⸜( ◜◝ )⸝",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_275",
+      "text": "(՞ ᴗ ᴗ՞)”",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_276",
+      "text": "∠(　˙-˙ )／",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_277",
+      "text": "( ^¯꒳¯^  )ﾉﾉ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_278",
+      "text": "ﾍ（＾ω＾ﾍ）",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_279",
+      "text": "|•'▽'•)੭",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_280",
+      "text": "ฅ(`ꈊ´ฅ)",
+      "tags": [
+        "animal",
+        "cat",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_281",
+      "text": "(ง `▽´)╯'`~ ｯ '`ｯ '`ｯ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_282",
+      "text": "٩(⌯˃ ▾ ˂⌯)و",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_283",
+      "text": "ฅ(៸៸ˆ>⩊<ˆ៸៸)ฅ",
+      "tags": [
+        "animal",
+        "cat",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_284",
+      "text": "ᐠ( ᐢ ⩊ ᐢ )ᐟ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_285",
+      "text": "(>̯͡.̮<̯͡) ♥",
+      "tags": [
+        "excited",
+        "love",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_286",
+      "text": "ʕ๑ᗒꄃᗕฅʔ",
+      "tags": [
+        "animal",
+        "bear",
+        "cat",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_287",
+      "text": "`⁽˙ᵕ˙⁾´",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_288",
+      "text": "ヾ(＾。^*)♪～",
+      "tags": [
+        "excited",
+        "music",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_289",
+      "text": "(≥ω≤)",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_290",
+      "text": "₍ ᵔ ᆺ ᵔ ₎ !!",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_291",
+      "text": "米＾－＾米",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_292",
+      "text": "(∩˃o˂∩)",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_293",
+      "text": "ᐠ( ᐛ )ᐟᐠ( ᐖ )ᐟ♡",
+      "tags": [
+        "excited",
+        "love",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_294",
+      "text": "٩( ᐢᗜᐢ)ㅅ(ᐢᗜᐢ )و",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_295",
+      "text": "( ˊ꒳ˋ )◞⋆͛◟( ˊ꒳ˋ )",
+      "tags": [
+        "excited",
+        "star",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_296",
+      "text": "＼(︶ω︶)／",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_297",
+      "text": "\\( ^°^ )/",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_298",
+      "text": "\\( ˆoˆ)/\\(ˆoˆ )/",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_299",
+      "text": "૮₍ ˃̶ ꇴ ˂̶ ₎ა",
+      "tags": [
+        "animal",
+        "dog",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_300",
+      "text": "‧₊˚૮( ᵔ ๑ ᵔ )ა˚₊‧",
+      "tags": [
+        "animal",
+        "dog",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_301",
+      "text": "(⸝⸝˃ ་། ˂⸝）",
+      "tags": [
+        "blush",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_302",
+      "text": "┌(.-.┌ )┐",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_303",
+      "text": "┏( .-. ┏ ) ┓三",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_304",
+      "text": "╭( ╭ .◁.)╮",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_305",
+      "text": "┏ ( ┓ .-. )┓┏( .-. ┏ ) ┓",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_306",
+      "text": "┏(_Д_┏ )┓",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_307",
+      "text": "┏( ┓ .◁.) ┓",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_308",
+      "text": "┌(｡Д｡┌ )┐",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_309",
+      "text": "┌(･￣･┌ )┐",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_310",
+      "text": "(   ᷇ᢦ ᷆ )",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_311",
+      "text": "*(*ᵒ̴̶̷͈̀ ᗜ ᵒ̴̶̷͈́)و ̑̑",
+      "tags": [
+        "excited",
+        "sparkling-eyes",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_312",
+      "text": "ヾ( 〃∇〃)ﾂ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_313",
+      "text": "( ⩌⩊⩌)✧",
+      "tags": [
+        "excited",
+        "star",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_314",
+      "text": "(ฅ★ࠏ★ฅ)",
+      "tags": [
+        "animal",
+        "cat",
+        "excited",
+        "star",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_315",
+      "text": "(ง ˙˘˙ )ว",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_316",
+      "text": "\\c(  ॑꒳ ॑ \\c) (っ/ ॑꒳ ॑ )っ/",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_317",
+      "text": "(ꉂ𐤔˶ᐢ∇ᐢ˶)'`,、",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_318",
+      "text": "ι(˙◁˙ )/",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_319",
+      "text": "ꉂ(˵˃ ᗜ ˂˵)",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_320",
+      "text": "₍₍⚞(˶˃ ꒳ ˂˶)⚟⁾⁾",
+      "tags": [
+        "dancing",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_321",
+      "text": "- ̗̀(⌯ˊᗜˋ⌯)  ̖́-",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_322",
+      "text": "૮( ៸៸ › ˕ ‹ ៸៸ )ა",
+      "tags": [
+        "animal",
+        "dog",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_323",
+      "text": "૮꒰ ៸៸ › ˕ ‹ ៸៸ ꒱ა",
+      "tags": [
+        "animal",
+        "dog",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_324",
+      "text": "໒꒰ྀིᵔ ᵕ ᵔ ꒱ྀི১",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_325",
+      "text": "૮₍ ˃ ⤙ ˂   ᷒ ᷭ₎ა",
+      "tags": [
+        "animal",
+        "dog",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_326",
+      "text": "ʅ( ․ ⤙ ․)ʃ",
+      "tags": [
+        "excited",
+        "shrug",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_327",
+      "text": "（≩∇≨）",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_328",
+      "text": "ꉂꉂ.º·˚.(｡ﾟ°＞∀＜°ﾟ｡)‧º·˚ʬʬʬ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_329",
+      "text": "ヾ(•̀ ヮ <)و",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_330",
+      "text": "ദ്ദി ˉ͈̀꒳ˉ͈́ )✧(ˊᵒ̴̶̷̤ ꇴ ᵒ̴̶̷̤ˋ)",
+      "tags": [
+        "excited",
+        "like",
+        "sparkling-eyes",
+        "star",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_331",
+      "text": "(๑✪ᆺ✪๑)",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_332",
+      "text": "*⁂((✪⥎✪))⁂*",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_333",
+      "text": "◦°˚\\😃/˚°◦",
+      "tags": [
+        "excited",
+        "flower",
+        "love",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_334",
+      "text": "⸜(๑⃙⃘'ᗜ'๑⃙⃘)⸝",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_335",
+      "text": "⩌   ̫ ⩌",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_336",
+      "text": "٩(៸៸᳐>𖥦<៸៸᳐ )੭ﾞ",
+      "tags": [
+        "excited",
+        "flower",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_337",
+      "text": "ι(｀･-･´)/",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_338",
+      "text": "ˆ> ₃ <ˆ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_339",
+      "text": "( ⸝⸝ɞ̴̶̷ࡇɞ̴̶̷⸝⸝)",
+      "tags": [
+        "blush",
+        "excited",
+        "sparkling-eyes",
+        "thrilled",
+        "wings"
+      ]
+    },
+    {
+      "id": "excited_340",
+      "text": "( ›＿‹ )♡",
+      "tags": [
+        "excited",
+        "love",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_341",
+      "text": "(*>∇<)ﾉ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_342",
+      "text": "վ'ᴗ' ի･:* .♬",
+      "tags": [
+        "excited",
+        "music",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_343",
+      "text": "･*･:≡( ᐡᗡ:)⊃'`",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_344",
+      "text": "( ⸝⸝⸝˃֊˂)",
+      "tags": [
+        "blush",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_345",
+      "text": "✧(¤̴̶̀ω(¤̴̶̀ω(¤̴̶̀ω¤̴̶́)ω¤̴̶́)ω¤̴̶́)✧",
+      "tags": [
+        "excited",
+        "star",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_346",
+      "text": "໒꒰ྀི   ｡˃ ▿ ˂｡꒱ྀི",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_347",
+      "text": "໒꒰ྀི >ヮ<꒱ྀི১",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_348",
+      "text": "ᕑᗢᓫ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_349",
+      "text": "ˈ∗( >𐃷< )∗ˈ‧",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_350",
+      "text": "( ˃̶͈ ▿ ˂̶͈ )♡",
+      "tags": [
+        "excited",
+        "love",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_351",
+      "text": "( ໊੭˃̶͈ꀧ˂̶͈)੭✩.*",
+      "tags": [
+        "excited",
+        "star",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_352",
+      "text": "(♡˘▿˘)*.¸.¸¸.",
+      "tags": [
+        "excited",
+        "love",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_353",
+      "text": "ヾ(・᎖・)",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_354",
+      "text": "v(◝▽◜)v",
+      "tags": [
+        "excited",
+        "peace-sign",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_355",
+      "text": "c=(ᐛｃ)つ彡",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_356",
+      "text": "弌弌弌弌弌弌弌弌≡(　ε:)",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_357",
+      "text": "ใ(^▽^ )ว",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_358",
+      "text": "𖠇ຼ.⸜(* ॑  ॑* )⸝𖠇ຼ.",
+      "tags": [
+        "excited",
+        "flower",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_359",
+      "text": "٩(* ॑° ॑* )ง",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_360",
+      "text": "໒꒰ྀི ˊᗜˋ* ꒱ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_361",
+      "text": "ヽ(◍˃ᗜ˂◍)ﾉ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_362",
+      "text": "( ◜ω◝و(و \"",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_363",
+      "text": "( ˶ᵔᵕᵔ˶و)و ”",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_364",
+      "text": "(ง *´▽`* )ว",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_365",
+      "text": "( ⑅˃̵o˂̵⑅ )",
+      "tags": [
+        "excited",
+        "ribbon",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_366",
+      "text": "꒰ ⑅˃̵o˂̵⑅ ꒱",
+      "tags": [
+        "excited",
+        "ribbon",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_367",
+      "text": "ง🍙ว ٩🍙۶ง🍙ว",
+      "tags": [
+        "excited",
+        "flower",
+        "music",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_368",
+      "text": "٩(⸝⸝・༥ ・⸝⸝)و",
+      "tags": [
+        "blush",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_369",
+      "text": "⸜(⠀  ᐢ ᵕ ᐢ  )⸝‍⸜(  ᐢ ᵕ ᐢ    )⸝‍",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_370",
+      "text": "(ᗒᗜᗕ)՛̵̖",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_371",
+      "text": "✧(*,,ÒㅅÓ,,)✧",
+      "tags": [
+        "excited",
+        "star",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_372",
+      "text": "- ̗̀ෆ⎛˶’ᵕ‘˶ ⎞ෆ ̖́-",
+      "tags": [
+        "excited",
+        "love",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_373",
+      "text": "૮꒰ྀི ᵔ ๑ ᵔ ꒱ა",
+      "tags": [
+        "animal",
+        "dog",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_374",
+      "text": "( ᐙ )",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_375",
+      "text": "୧(՞o̴̶̷̤  ̫ o̴̶̷̤ ՞)و",
+      "tags": [
+        "excited",
+        "sparkling-eyes",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_376",
+      "text": "⟡.·ᐠ(ᯣᜋᯣ)ᐟ∗*ﾟ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_377",
+      "text": "(ง*`˘´*)ว",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_378",
+      "text": "(」˙◁˙)」=͟͟͞͞💩=͟͟͞͞💩=͟͟͞͞💩=͟",
+      "tags": [
+        "excited",
+        "flower",
+        "love",
+        "running",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_379",
+      "text": "〃'ᴗ'〃",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_380",
+      "text": "⸜(⌯'▾'⌯)⸜",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_381",
+      "text": "(ฅ ᐙ )ฅ",
+      "tags": [
+        "animal",
+        "cat",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_382",
+      "text": "(˙⩐˙ )",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_383",
+      "text": "ૡ(・ꈊ・ૡ)˚*ʸᵉᵃʰᵎᵎ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_384",
+      "text": ".｡.:*ෆվ'ᴗ' ի･:* .♬",
+      "tags": [
+        "excited",
+        "love",
+        "music",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_385",
+      "text": "( ᐢࡇᐢ )",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_386",
+      "text": "٩(ꏿ᷅॓৺ꏿ᷄॔ )ฺ⁺˚",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_387",
+      "text": "ᐠ( ¨̮ )ᐟ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_388",
+      "text": "✪̼o✪̼",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_389",
+      "text": "٩(  ˙༥˙  )و",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_390",
+      "text": "(ᐢ ̫ᐢ)",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_391",
+      "text": "٩(๑ᵒ̴̶̷͈̀ ᗜ ᵒ̴̶̷͈́)و ̑̑ ✧",
+      "tags": [
+        "excited",
+        "sparkling-eyes",
+        "star",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_392",
+      "text": "(*ᵔᢦᵔ*)",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_393",
+      "text": "(  ≧ᗜ≦)",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_394",
+      "text": "ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧",
+      "tags": [
+        "excited",
+        "like",
+        "star",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_395",
+      "text": "♡⸜(˶˃ ᵕ ˂˶)⸝♡",
+      "tags": [
+        "excited",
+        "love",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_396",
+      "text": "٩(^ᗜ^ )و ´-",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_397",
+      "text": "•̤᷆ ₃ •̤᷇ ฅ",
+      "tags": [
+        "animal",
+        "cat",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_398",
+      "text": "(✌ -͈᷅ ⌄ -͈᷄)",
+      "tags": [
+        "excited",
+        "peace-sign",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_399",
+      "text": "(꜆ ˙ᗜ˙ )꜆",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_400",
+      "text": "(*Ü*)ﾉ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_401",
+      "text": "♡⸜(ˆᗜˆ˵ )⸝♡",
+      "tags": [
+        "excited",
+        "love",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_402",
+      "text": "ƪ(˘˛˘)ʃ",
+      "tags": [
+        "excited",
+        "shrug",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_403",
+      "text": "༼๑◕ ◞◟ ◕๑༽",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_404",
+      "text": "(  ›⤙‹  )",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_405",
+      "text": ".·˖*𖠌*˖·.",
+      "tags": [
+        "excited",
+        "flower",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_406",
+      "text": "( ˙◞˙ )",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_407",
+      "text": "(ʚ̴̶̷̆ˬʚ̴̶̷̆)",
+      "tags": [
+        "excited",
+        "thrilled",
+        "wings"
+      ]
+    },
+    {
+      "id": "excited_408",
+      "text": "໒꒰ྀི ˃ ᵕ ˂ ꒱ྀི১",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_409",
+      "text": "૮˃֊ ˂ ა",
+      "tags": [
+        "animal",
+        "dog",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_410",
+      "text": "ヾ꒰ྀི *ˊᵕˋ ꒱ྀིﾉ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_411",
+      "text": "૮꒰ྀི⸝⸝› o ‹⸝⸝ ꒱ྀི১",
+      "tags": [
+        "animal",
+        "blush",
+        "dog",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_412",
+      "text": "૮꒰ ིྀ ⍝ ⍝ ꒱ა",
+      "tags": [
+        "animal",
+        "dog",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_413",
+      "text": "໒꒰ྀི ｡˃ ▿ ˂｡꒱ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_414",
+      "text": "૮꒰ ˶> ༝ <˶꒱ა",
+      "tags": [
+        "animal",
+        "dog",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_415",
+      "text": "૮꒰ྀི ∩˃o˂∩ ꒱ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_416",
+      "text": "૮ ˃̶͈ 𐃷 ˂̶͈ ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_417",
+      "text": "ʅ(´・ᴗ・` )ʃ",
+      "tags": [
+        "excited",
+        "shrug",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_418",
+      "text": "( ◉ ᴗ ◉ʃƪ)❤",
+      "tags": [
+        "excited",
+        "love",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_419",
+      "text": "٩( ๑╹ ꇴ╹)۶",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_420",
+      "text": "ς(๑⃙⃘'~'๑⃙⃘) ໒꒱",
+      "tags": [
+        "angel",
+        "excited",
+        "thrilled",
+        "wings"
+      ]
+    },
+    {
+      "id": "excited_421",
+      "text": "⸜(๑⃙⃘'꒳'๑⃙⃘)⸝⋆*",
+      "tags": [
+        "excited",
+        "star",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_422",
+      "text": "٩₍ᐢ. ◞ . ᐢ₎۶ ⁼³₌₃",
+      "tags": [
+        "animal",
+        "excited",
+        "rabbit",
+        "running",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_423",
+      "text": "✧⁺⸜₍ᐢ.𓂂.ᐢ₎⸝⁺✧",
+      "tags": [
+        "animal",
+        "excited",
+        "rabbit",
+        "star",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_424",
+      "text": "⸝⁺✧₍ᐢ..ᐢ₎♡̷ ₌₃",
+      "tags": [
+        "animal",
+        "excited",
+        "love",
+        "rabbit",
+        "star",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_425",
+      "text": "꙳꒰ ੭ ˃̶̀·̮˂̶́꒱੭ ⊹",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_426",
+      "text": "ꊞ ʕ⁰̈ʕ⁰̈ʔ ⁼³",
+      "tags": [
+        "animal",
+        "bear",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_427",
+      "text": "𓂂 ꒰ ᐧ༚̮ᐧ ꒱ᐧ༚̮ᐧ ꒱ ꙳",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_428",
+      "text": "☀︎ ꒰◡̈ ꒱◡̈ ꒱◡̈ ꒱◞ ̑̑",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_429",
+      "text": "(*◡̎*)⁼³₌₃",
+      "tags": [
+        "excited",
+        "running",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_430",
+      "text": "⊹꒰𓂂•͈ ·̮ •͈𓂂 ꒱⑅⁼³",
+      "tags": [
+        "excited",
+        "ribbon",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_431",
+      "text": "✿ ꒰ㅇ̆̈꒱ 𓈒꙳",
+      "tags": [
+        "excited",
+        "flower",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_432",
+      "text": "꙳ʕㅇ̆̈ʔ ⁼³",
+      "tags": [
+        "animal",
+        "bear",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_433",
+      "text": "✿ㅡ̆̈ ͟͟͞͞♡",
+      "tags": [
+        "excited",
+        "flower",
+        "love",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_434",
+      "text": "(ू˃o˂ू)",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_435",
+      "text": "𐂐( ˆoˆ )𐂐",
+      "tags": [
+        "excited",
+        "flower",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_436",
+      "text": "╮ (. ❛ ᴗ ❛.) ╭",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_437",
+      "text": "໒꒰ྀི ੭ ˃̵ᴗ˂̵ ꒱ྀི੭",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_438",
+      "text": "(・ัᗜ・ั)و",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_439",
+      "text": "٩༼๑･ิﻌ･ิ༽۶٩༼･ิﻌ･ิ๑༽۶",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_440",
+      "text": "(๑˃̶͈̀∇˂̶͈́)و⁾⁾˚*",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_441",
+      "text": "♡⁺◟(●˙▾˙●)◞⁺♡",
+      "tags": [
+        "excited",
+        "love",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_442",
+      "text": "(•'ٮ'•)৴",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_443",
+      "text": "(ﾉ›_‹)ﾉ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_444",
+      "text": "٩(*'へ'*)و",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_445",
+      "text": "ʸᵉᵃʰ( ᐛ✌️)",
+      "tags": [
+        "excited",
+        "peace-sign",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_446",
+      "text": "٩( °ꇴ °)۶",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_447",
+      "text": "(੭•̀ᴗ•̀)੭",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_448",
+      "text": "٩( ͡◉ ̯ ͡◉)۶",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_449",
+      "text": "⸜(*'꒳'* )⸝",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_450",
+      "text": "(￣∠ ￣ )ﾉ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_451",
+      "text": "ー( ´ ▽ ` )ﾉ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_452",
+      "text": "ヾ(-_-;)",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_453",
+      "text": "ヾ(｡´･_●･`｡)☆",
+      "tags": [
+        "excited",
+        "star",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_454",
+      "text": "ヽ(๏∀๏ )ﾉ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_455",
+      "text": "ヾ(´(ｴ)｀ﾉﾞ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_456",
+      "text": "ヘ(‘◇’、)/",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_457",
+      "text": "ヘ(゜Д、゜)ノ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_458",
+      "text": "ヘ(°￢°)ノ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_459",
+      "text": "ヘ(°◇、°)ノ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_460",
+      "text": "ﾍ(ﾟ∀ﾟ*)ﾉ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_461",
+      "text": "(｀･ω･´)ﾉ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_462",
+      "text": "( ✪ワ✪)ノʸᵉᵃʰᵎ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_463",
+      "text": "(✧∇✧)╯",
+      "tags": [
+        "excited",
+        "star",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_464",
+      "text": "╰(✧∇✧)",
+      "tags": [
+        "excited",
+        "star",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_465",
+      "text": "(；ﾞﾟ’ωﾟ’):⁾",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_466",
+      "text": "˛(ˊʙˋ)੭˒˒",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_467",
+      "text": "⌒(o＾▽＾o)ノﾟ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_468",
+      "text": "ヽ(｡･c_，･｡)ﾉﾞ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_469",
+      "text": "φ(*⌒▽⌒)ﾉ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_470",
+      "text": "ヾ(ﾟдﾟ)ﾉ゛",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_471",
+      "text": "ヾ(>ω<○)",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_472",
+      "text": "(●＞д＜)ノ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_473",
+      "text": "(ﾉﾟ∇ﾟ)",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_474",
+      "text": "ヾ(・◇・)ﾉ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_475",
+      "text": "╰(❛∀❛ )╰(❛∀❛ )",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_476",
+      "text": "ᕦ( ᐛ )ᕡ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_477",
+      "text": "♪♪(oᐛ)o～♪♪",
+      "tags": [
+        "excited",
+        "music",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_478",
+      "text": "|┐∵|┘",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_479",
+      "text": "♪~ ᕕ( ᐛ )ᕗ",
+      "tags": [
+        "excited",
+        "music",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_480",
+      "text": "٩(ට˓˳̮ට๑)و",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_481",
+      "text": "٩(๑>ꇴ< ๑)و",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_482",
+      "text": "٩̋(ˊᵒ̴̶̷̤ ꇴ ᵒ̴̶̷̤ˋ)و",
+      "tags": [
+        "excited",
+        "sparkling-eyes",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_483",
+      "text": "ƪ(ړײ)ƪ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_484",
+      "text": "ಥﭛಥ",
+      "tags": [
+        "crying",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_485",
+      "text": "٩(˘◡˘)۶",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_486",
+      "text": "(☆•ヮ•)八(•ヮ•)",
+      "tags": [
+        "excited",
+        "star",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_487",
+      "text": "ꉂꉂ ( ˆoˆ  )",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_488",
+      "text": "⸜(๑'ᵕ'๑)⸝",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_489",
+      "text": "(´•⌔•`)",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_490",
+      "text": "(◍ ´꒳` ◍ )",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_491",
+      "text": "✩゜*⸜(ू ◜࿁◝ )",
+      "tags": [
+        "excited",
+        "star",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_492",
+      "text": "(⸝⸝´❛ᴗ❛`⸝⸝)",
+      "tags": [
+        "blush",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_493",
+      "text": "(っ* ॑˘ ॑*c)",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_494",
+      "text": "⸂⸂⸜(രᴗര๑)⸝⸃⸃",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_495",
+      "text": "ꉂꉂ (*ˊᗜˋ*)",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_496",
+      "text": "( ･ᴗ･ )♡",
+      "tags": [
+        "excited",
+        "love",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_497",
+      "text": "(*˙˘˙*)ஐ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_498",
+      "text": "ᙚᵐⁱᒻᵉ¨̮♡",
+      "tags": [
+        "excited",
+        "love",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_499",
+      "text": "٩( Ꙭ)و",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_500",
+      "text": "٩(¨ )ว",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_501",
+      "text": "٩₍ ᐢ. ̫ .ᐢ ₎و",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_502",
+      "text": "∵( ' ▿ ' )∵",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_503",
+      "text": "⸜( ˶'ᵕ'˶)⸝",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_504",
+      "text": "*ˊᵕˋ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_505",
+      "text": "( ˶˙ᵕ˙˶ )",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_506",
+      "text": "( ⍨ )",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_507",
+      "text": "(ᴗ͈ ̫ ᴗ͈⸝⸝)",
+      "tags": [
+        "blush",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_508",
+      "text": "=͟͟͞͞( ✌°౪° ✌)=͟͟͞͞( ✌°౪° ✌)=͟͟͞͞( ✌°౪° ✌)",
+      "tags": [
+        "excited",
+        "peace-sign",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_509",
+      "text": "＼(≡˘·̫˘≡)／",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_510",
+      "text": "(*•̀ᴗ•́*)و ̑̑˂ᵒ͜͡ᵏᵎ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_511",
+      "text": "ᕦ(ơలơ)ᕡ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_512",
+      "text": "٩(๑˃̵ᴗ˂̵๑)۶",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_513",
+      "text": "٩( ✿ƠలƠ)۶",
+      "tags": [
+        "excited",
+        "flower",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_514",
+      "text": "୧| ” •̀ ل͜ •́ ” |୨",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_515",
+      "text": "۹(˒௰˓)۶",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_516",
+      "text": "๑´ ³`)ﾉ",
+      "tags": [
+        "excited",
+        "kiss",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_517",
+      "text": "(๑˃̵ᴗ˂̵)و ̑̑ ˂ᵒ͜͡ᵏᵎ⁾✩",
+      "tags": [
+        "excited",
+        "star",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_518",
+      "text": "( و˃̵ᴗ˂̵)و ˂ᵒ͜͡ᵏᵎ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_519",
+      "text": "ヾ(≧▽≦*)",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_520",
+      "text": "ヾ(˘⌣˘)〴",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_521",
+      "text": "೭੧(❛▿❛✿)੭೨💨",
+      "tags": [
+        "excited",
+        "flower",
+        "love",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_522",
+      "text": "ε۹(⚈U⚈)۶з",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_523",
+      "text": "ヽ(℃°)ﾉ",
+      "tags": [
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_524",
+      "text": "⁽⁽٩(๑˃ᗨ˂)۶⁾⁾",
+      "tags": [
+        "dancing",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_525",
+      "text": "( ´͈ ᗨ `͈ )◞♡⃛",
+      "tags": [
+        "excited",
+        "love",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_526",
+      "text": "⁽⁽٩( ´͈ ᗨ `͈ )۶⁾⁾",
+      "tags": [
+        "dancing",
+        "excited",
+        "thrilled"
+      ]
+    },
+    {
+      "id": "excited_527",
+      "text": "(°³ﾟ)و",
+      "tags": [
+        "breakdown",
+        "excited",
+        "kiss"
+      ]
+    },
+    {
+      "id": "excited_528",
+      "text": "৲( °৺° )৴",
+      "tags": [
+        "breakdown",
+        "excited"
+      ]
+    },
+    {
+      "id": "excited_529",
+      "text": "( º｡๐ )",
+      "tags": [
+        "breakdown",
+        "excited"
+      ]
+    },
+    {
+      "id": "excited_530",
+      "text": "( ͜💩 ･ω･) ͜💩",
+      "tags": [
+        "breakdown",
+        "excited",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "excited_531",
+      "text": "ヾ (✿＞﹏ ⊙〃)ノ",
+      "tags": [
+        "breakdown",
+        "excited",
+        "flower"
+      ]
+    },
+    {
+      "id": "excited_532",
+      "text": "ヽ(‘ ∇‘ )ノ",
+      "tags": [
+        "breakdown",
+        "excited"
+      ]
+    },
+    {
+      "id": "excited_533",
+      "text": "ヾ(@゜∇゜@)ノ",
+      "tags": [
+        "breakdown",
+        "excited"
+      ]
+    },
+    {
+      "id": "excited_534",
+      "text": "ヾ(@°▽°@)ノ",
+      "tags": [
+        "breakdown",
+        "excited"
+      ]
+    },
+    {
+      "id": "excited_535",
+      "text": "ヘ（゜◇、゜）ノ",
+      "tags": [
+        "breakdown",
+        "excited"
+      ]
+    },
+    {
+      "id": "excited_536",
+      "text": "ヽ(°▽、°)ﾉ",
+      "tags": [
+        "breakdown",
+        "excited"
+      ]
+    },
+    {
+      "id": "excited_537",
+      "text": "(ლ ۞ิ ჴ ۞ิ)ლ",
+      "tags": [
+        "breakdown",
+        "excited"
+      ]
+    },
+    {
+      "id": "excited_538",
+      "text": "ヾ|`･､●･|ﾉ",
+      "tags": [
+        "breakdown",
+        "excited"
+      ]
+    },
+    {
+      "id": "excited_539",
+      "text": "੧| ⊗ ▾ ⊗ |୨",
+      "tags": [
+        "breakdown",
+        "excited"
+      ]
+    },
+    {
+      "id": "excited_540",
+      "text": "⊂(©෴©)つ",
+      "tags": [
+        "breakdown",
+        "excited"
+      ]
+    },
+    {
+      "id": "excited_541",
+      "text": "ゞ(ↂ ω ↂ)ゞ",
+      "tags": [
+        "breakdown",
+        "excited"
+      ]
+    },
+    {
+      "id": "excited_542",
+      "text": "( ख़ืིڞ◟྄ख़ืི)",
+      "tags": [
+        "breakdown",
+        "excited"
+      ]
+    },
+    {
+      "id": "excited_543",
+      "text": "(｡☉౪ ⊙｡)",
+      "tags": [
+        "breakdown",
+        "excited"
+      ]
+    },
+    {
+      "id": "excited_544",
+      "text": "(ʺʘੂ๔̈ੁʘੂ)",
+      "tags": [
+        "breakdown",
+        "excited"
+      ]
+    },
+    {
+      "id": "excited_545",
+      "text": "( ◎⃝⃘∀◎⃝⃘",
+      "tags": [
+        "breakdown",
+        "excited"
+      ]
+    },
+    {
+      "id": "excited_546",
+      "text": "⊆◍益◍⊇",
+      "tags": [
+        "breakdown",
+        "excited"
+      ]
+    },
+    {
+      "id": "excited_547",
+      "text": "（͡°͜ʖ͡°）",
+      "tags": [
+        "breakdown",
+        "excited",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "excited_548",
+      "text": "༼;´༎ຶ ۝༎ຶ`༽",
+      "tags": [
+        "breakdown",
+        "crying",
+        "excited"
       ]
     }
   ]

@@ -4,8 +4,8 @@
     "en": "other",
     "zh-tw": "其他"
   },
-  "preview": "ʚ ɞ",
-  "lastUpdated": "2026-07-17",
+  "preview": "ㅇㅅㅇ",
+  "lastUpdated": "2026-12-20",
   "items": [
     {
       "id": "other_001",
@@ -17,116 +17,43 @@
     {
       "id": "other_002",
       "text": "⚗︎·̫⚗︎",
-      "tags": []
+      "tags": [
+        "cute",
+        "other"
+      ]
     },
     {
       "id": "other_004",
       "text": "ㅇㅅㅇ",
-      "tags": []
-    },
-    {
-      "id": "other_005",
-      "text": "ʚ ɞ",
       "tags": [
-        "decoration",
-        "wings"
-      ]
-    },
-    {
-      "id": "other_006",
-      "text": "⚚",
-      "tags": [
-        "decoration"
-      ]
-    },
-    {
-      "id": "other_007",
-      "text": "ଲ",
-      "tags": [
+        "cat",
         "cute",
-        "decoration"
-      ]
-    },
-    {
-      "id": "other_009",
-      "text": "g˙Ꙫ˙d",
-      "tags": [
-        "surprised"
+        "neutral"
       ]
     },
     {
       "id": "other_011",
       "text": "੧ᐛ੭",
-      "tags": []
-    },
-    {
-      "id": "other_012",
-      "text": "✿ യ ꕤ",
       "tags": [
-        "decoration",
-        "flower"
-      ]
-    },
-    {
-      "id": "other_013",
-      "text": "𖠚ᐝ",
-      "tags": [
-        "decoration"
-      ]
-    },
-    {
-      "id": "other_014",
-      "text": "ᯤ",
-      "tags": [
-        "decoration"
-      ]
-    },
-    {
-      "id": "other_015",
-      "text": "𓌉◯𓇋",
-      "tags": [
-        "decoration",
-        "eating"
-      ]
-    },
-    {
-      "id": "other_016",
-      "text": "𖥧𓇣",
-      "tags": [
-        "decoration"
-      ]
-    },
-    {
-      "id": "other_017",
-      "text": "𖢔꙳𐂂𖥧𖥧",
-      "tags": [
-        "decoration"
-      ]
-    },
-    {
-      "id": "other_018",
-      "text": "±",
-      "tags": [
-        "decoration"
-      ]
-    },
-    {
-      "id": "other_019",
-      "text": ".ᐟ.ᐟ",
-      "tags": [
-        "decoration",
-        "surprised"
+        "cute",
+        "happy"
       ]
     },
     {
       "id": "other_020",
       "text": "( ˙-˙ )",
-      "tags": []
+      "tags": [
+        "neutral",
+        "speechless"
+      ]
     },
     {
       "id": "other_022",
       "text": "(°༣°)༇༇",
-      "tags": []
+      "tags": [
+        "other",
+        "sigh"
+      ]
     },
     {
       "id": "other_024",
@@ -138,17 +65,26 @@
     {
       "id": "other_026",
       "text": "(〠_〠)",
-      "tags": []
+      "tags": [
+        "neutral",
+        "other"
+      ]
     },
     {
       "id": "other_027",
       "text": "(ꆤ⍸ꆤ)",
-      "tags": []
+      "tags": [
+        "dazed",
+        "other"
+      ]
     },
     {
       "id": "other_031",
       "text": "(。ⓥдⓥ)ノ",
-      "tags": []
+      "tags": [
+        "other",
+        "waving"
+      ]
     },
     {
       "id": "other_033",
@@ -160,7 +96,10 @@
     {
       "id": "other_035",
       "text": "(•Ṵ•)",
-      "tags": []
+      "tags": [
+        "cute",
+        "other"
+      ]
     },
     {
       "id": "other_036",
@@ -172,21 +111,16 @@
     {
       "id": "other_038",
       "text": "(⍬⍸⍬)",
-      "tags": []
+      "tags": [
+        "dazed",
+        "other"
+      ]
     },
     {
       "id": "other_040",
       "text": "(♦亝д 亝)ﾉ",
       "tags": [
         "hands-up"
-      ]
-    },
-    {
-      "id": "other_041",
-      "text": "(⋆ʾ ꆚ ʿ⋆)۶⁾⁾⿻",
-      "tags": [
-        "dancing",
-        "happy"
       ]
     },
     {
@@ -200,7 +134,10 @@
     {
       "id": "other_047",
       "text": "〜(꒪꒳꒪)〜",
-      "tags": []
+      "tags": [
+        "dancing",
+        "dazed"
+      ]
     },
     {
       "id": "other_048",
@@ -214,13 +151,6 @@
       "text": "⌌⌈╹드╹⌉⌏",
       "tags": [
         "dazed"
-      ]
-    },
-    {
-      "id": "other_050",
-      "text": "⌌⌈╹므╹⌉⌏",
-      "tags": [
-        "angry"
       ]
     },
     {
@@ -269,7 +199,11 @@
     {
       "id": "other_058",
       "text": "ヾ(´ρ｀)〃",
-      "tags": []
+      "tags": [
+        "blush",
+        "dazed",
+        "drooling"
+      ]
     },
     {
       "id": "other_059",
@@ -304,7 +238,10 @@
     {
       "id": "other_064",
       "text": "( ⓥωⓥ)",
-      "tags": []
+      "tags": [
+        "big-eyes",
+        "other"
+      ]
     },
     {
       "id": "other_065",
@@ -324,12 +261,18 @@
     {
       "id": "other_067",
       "text": "(*＇◎＇)",
-      "tags": []
+      "tags": [
+        "other",
+        "surprised"
+      ]
     },
     {
       "id": "other_070",
       "text": "℃ↂ_ↂ",
-      "tags": []
+      "tags": [
+        "dazed",
+        "other"
+      ]
     },
     {
       "id": "other_071",
@@ -349,54 +292,41 @@
     {
       "id": "other_077",
       "text": "◴_◶",
-      "tags": []
+      "tags": [
+        "dizzy",
+        "other"
+      ]
     },
     {
       "id": "other_079",
       "text": "(✽´ཫ`✽)",
-      "tags": []
-    },
-    {
-      "id": "other_080",
-      "text": "ے( Ö )ص",
       "tags": [
-        "surprised"
-      ]
-    },
-    {
-      "id": "other_083",
-      "text": "y( ꒪◊꒪)y",
-      "tags": [
-        "surprised"
+        "flower",
+        "vomiting-blood"
       ]
     },
     {
       "id": "other_084",
       "text": "ꐑ(*ꐌ﹋ꐌꐐ*)",
-      "tags": []
+      "tags": [
+        "nervous",
+        "other"
+      ]
     },
     {
       "id": "other_085",
       "text": "໒𖦹𖦹 ͛১",
-      "tags": []
-    },
-    {
-      "id": "other_086",
-      "text": "𖦹‎.𖦹‎",
-      "tags": []
-    },
-    {
-      "id": "other_090",
-      "text": "(∴´⌒`∴)",
       "tags": [
-        "happiness"
+        "dizzy",
+        "wings"
       ]
     },
     {
-      "id": "other_092",
-      "text": "(::^ω^::)",
+      "id": "other_086",
+      "text": "𖦹.𖦹",
       "tags": [
-        "happy"
+        "dizzy",
+        "other"
       ]
     },
     {
@@ -407,16 +337,12 @@
       ]
     },
     {
-      "id": "other_095",
-      "text": "（∴・∀・∴）",
-      "tags": [
-        "happy"
-      ]
-    },
-    {
       "id": "other_098",
       "text": "⋉(● ∸ ●)⋊",
-      "tags": []
+      "tags": [
+        "cute",
+        "other"
+      ]
     },
     {
       "id": "other_099",
@@ -442,23 +368,35 @@
     },
     {
       "id": "other_106",
-      "text": "(  ૢ ⦁ ‪.ꔷ  ૢ)",
-      "tags": []
+      "text": "(  ૢ ⦁ .ꔷ  ૢ)",
+      "tags": [
+        "cute",
+        "other"
+      ]
     },
     {
       "id": "other_107",
       "text": "⚗︎·̫⚗︎ಣ",
-      "tags": []
+      "tags": [
+        "cute",
+        "other"
+      ]
     },
     {
       "id": "other_108",
       "text": "⌯･˕･⌯ಣ",
-      "tags": []
+      "tags": [
+        "cat",
+        "cute"
+      ]
     },
     {
       "id": "other_109",
       "text": "( *˙˙*)",
-      "tags": []
+      "tags": [
+        "cute",
+        "neutral"
+      ]
     },
     {
       "id": "other_110",
@@ -470,54 +408,67 @@
     {
       "id": "other_111",
       "text": "⸌ ͔〠 ̖⸍⌕⁔͡⸌ ̗〠 ͕⸍⌕",
-      "tags": []
+      "tags": [
+        "group",
+        "other"
+      ]
     },
     {
       "id": "other_113",
       "text": "´⚰︎˵ಣ",
-      "tags": []
+      "tags": [
+        "fainted",
+        "other",
+        "tired"
+      ]
     },
     {
       "id": "other_114",
       "text": "✌︎ ʘ̅͜ʘ̅",
       "tags": [
         "big-eyes",
+        "peace-sign",
         "smile"
       ]
     },
     {
       "id": "other_115",
       "text": "๛ก（ーωーก）",
-      "tags": []
+      "tags": [
+        "magic",
+        "other"
+      ]
     },
     {
       "id": "other_116",
       "text": "(σ回ω・)σ←↑→↓←↑",
-      "tags": []
+      "tags": [
+        "play",
+        "pointing"
+      ]
     },
     {
       "id": "other_118",
       "text": "どこ━━━━(゜∀゜三゜∀゜)━━━━!!??",
-      "tags": []
+      "tags": [
+        "confused",
+        "question",
+        "surprised"
+      ]
     },
     {
       "id": "other_119",
       "text": "(・∀・)ノ三G[__]ｺ",
-      "tags": []
+      "tags": [
+        "action",
+        "other"
+      ]
     },
     {
       "id": "other_122",
       "text": "ก₍⸍⸌̣ʷ̣̫⸍̣⸌₎ค",
       "tags": [
         "dancing"
-      ]
-    },
-    {
-      "id": "other_126",
-      "text": "(＾〃＾)",
-      "tags": [
-        "shy",
-        "thrilled"
       ]
     },
     {
@@ -528,17 +479,12 @@
       ]
     },
     {
-      "id": "other_132",
-      "text": "(＾་།＾)",
-      "tags": [
-        "happy",
-        "vomiting-blood"
-      ]
-    },
-    {
       "id": "other_133",
       "text": "(ノ ˘_˘)ノ　ζ|||ζ　ζ|||ζ　ζ|||ζ",
-      "tags": []
+      "tags": [
+        "action",
+        "other"
+      ]
     },
     {
       "id": "other_136",
@@ -550,41 +496,58 @@
     {
       "id": "other_143",
       "text": "( ^^)p_____|_o____q(^^ )",
-      "tags": []
+      "tags": [
+        "group",
+        "play"
+      ]
     },
     {
       "id": "other_144",
       "text": "(／o^)/ °⊥ ＼(^o＼)",
-      "tags": []
+      "tags": [
+        "group",
+        "play"
+      ]
     },
     {
       "id": "other_148",
       "text": "( (≡|≡))_／ ＼_((≡|≡) )",
-      "tags": []
+      "tags": [
+        "group",
+        "other"
+      ]
     },
     {
       "id": "other_149",
       "text": "( ノ-_-)ノﾞ_□ VS □_ヾ(^-^ヽ)",
-      "tags": []
+      "tags": [
+        "fighting",
+        "group"
+      ]
     },
     {
       "id": "other_151",
       "text": "(=O*_*)=O Q(*_*Q)",
-      "tags": []
+      "tags": [
+        "fighting",
+        "group"
+      ]
     },
     {
       "id": "other_160",
       "text": "ʚ(╹ڡ╹)ɞ",
       "tags": [
         "cute",
-        "wings",
-        "舔"
+        "lick",
+        "tongue-out",
+        "wings"
       ]
     },
     {
       "id": "other_162",
       "text": "†_(ﾟｰﾟ*)β",
       "tags": [
+        "angel",
         "wings"
       ]
     },
@@ -607,15 +570,6 @@
       ]
     },
     {
-      "id": "other_165",
-      "text": "(๑˘ᵕ˘)",
-      "tags": [
-        "happiness",
-        "smile",
-        "wings"
-      ]
-    },
-    {
       "id": "other_167",
       "text": "｡+.｡☆ﾟ:;｡+ﾟ ☆*ﾟ¨ﾟﾟ･*:..ﾞ((ε(*⌒▽⌒)†",
       "tags": [
@@ -626,20 +580,10 @@
       ]
     },
     {
-      "id": "other_171",
-      "text": "₊⁺꒰ঌ˶ᵒᵕ˂˶໒꒱⁺₊",
-      "tags": [
-        "happy",
-        "shy",
-        "sparkle",
-        "wings",
-        "wink"
-      ]
-    },
-    {
       "id": "other_172",
       "text": "꒰ঌ^･֊･^໒꒱",
       "tags": [
+        "angel",
         "cat",
         "cute",
         "smile",
@@ -650,6 +594,7 @@
       "id": "other_174",
       "text": "꒰ঌ⁎⁍̴̛ᴗ⁍̴̛⁎໒꒱",
       "tags": [
+        "angel",
         "cute",
         "smile",
         "wings"
@@ -659,17 +604,10 @@
       "id": "other_175",
       "text": "꒰ঌ՞o̴̶̷̤ᾥo̴̶̷̤՞໒꒱",
       "tags": [
+        "angel",
         "cute",
         "innocent",
-        "wings"
-      ]
-    },
-    {
-      "id": "other_177",
-      "text": "꒰ঌ˶ᵔᗜᵔ˶໒꒱",
-      "tags": [
-        "happy",
-        "shy",
+        "sparkling-eyes",
         "wings"
       ]
     },
@@ -677,6 +615,7 @@
       "id": "other_178",
       "text": "꒰ঌ ˃ ᵕ ˂ ໒꒱",
       "tags": [
+        "angel",
         "smile",
         "wings"
       ]
@@ -685,24 +624,9 @@
       "id": "other_179",
       "text": "꒰ঌ◍˃̶ᗜ˂̶◍໒꒱",
       "tags": [
+        "angel",
         "lol",
         "thrilled",
-        "wings"
-      ]
-    },
-    {
-      "id": "other_180",
-      "text": "꒰ঌ=>ω<=໒꒱",
-      "tags": [
-        "happy",
-        "wings"
-      ]
-    },
-    {
-      "id": "other_181",
-      "text": "꒰ঌo･∞︎･o໒꒱",
-      "tags": [
-        "animal",
         "wings"
       ]
     },
@@ -710,69 +634,19 @@
       "id": "other_182",
       "text": "꒰ঌ>ᴗO໒꒱",
       "tags": [
+        "angel",
         "smile",
         "wings",
         "wink"
       ]
     },
     {
-      "id": "other_183",
-      "text": "꒰ঌ`ᝫ´໒꒱",
-      "tags": [
-        "angry",
-        "wings"
-      ]
-    },
-    {
-      "id": "other_184",
-      "text": "꒰ঌ⌯‘ㅅ’⌯ ໒꒱",
-      "tags": [
-        "animal",
-        "wings"
-      ]
-    },
-    {
-      "id": "other_185",
-      "text": "꒰ঌ⬮𖧉⬮໒꒱",
-      "tags": [
-        "animal",
-        "big-eyes",
-        "wings"
-      ]
-    },
-    {
       "id": "other_186",
       "text": "꒰ঌ✪ω✪໒꒱",
       "tags": [
+        "angel",
         "star",
         "thrilled",
-        "wings"
-      ]
-    },
-    {
-      "id": "other_188",
-      "text": "꒰ঌ๑º꒳º๑໒꒱",
-      "tags": [
-        "happy",
-        "wings"
-      ]
-    },
-    {
-      "id": "other_189",
-      "text": "꒰ঌꈍ𖥦ꈍ໒꒱",
-      "tags": [
-        "happy",
-        "shy",
-        "wings"
-      ]
-    },
-    {
-      "id": "other_190",
-      "text": "꒰ঌ՞ ̳o̴̶̷̤ ̫ o̴̶̷̤ ̳՞໒꒱",
-      "tags": [
-        "cute",
-        "innocent",
-        "shy",
         "wings"
       ]
     },
@@ -780,6 +654,7 @@
       "id": "other_191",
       "text": "꒰ঌ‧‧໒꒱",
       "tags": [
+        "angel",
         "neutral",
         "wings"
       ]
@@ -790,14 +665,6 @@
       "tags": [
         "cute",
         "flower"
-      ]
-    },
-    {
-      "id": "other_195",
-      "text": "｡･ﾟ｡+ﾟ*｡ﾟ･ｻｸｰﾗ(*ﾟ∀)*´∀)*`∀)ｷﾚｰｲ｡･ﾟ｡+ﾟ*｡ﾟ･",
-      "tags": [
-        "happy",
-        "mock"
       ]
     },
     {
@@ -816,23 +683,18 @@
       ]
     },
     {
-      "id": "other_205",
-      "text": "[̲̅$̲̅(̲̅ ͡° ͜ʖ ͡°̲̅)̲̅$̲̅]",
-      "tags": [
-        "confident",
-        "lenny-face",
-        "smile"
-      ]
-    },
-    {
       "id": "other_207",
       "text": "౦０o ｡ (‾́。‾́ )y~~",
-      "tags": []
+      "tags": [
+        "cool",
+        "other"
+      ]
     },
     {
       "id": "other_209",
       "text": "(x(x_(x_x(O_o)x_x)_x)x)",
       "tags": [
+        "fainted",
         "scared"
       ]
     },
@@ -849,33 +711,24 @@
     {
       "id": "other_213",
       "text": "(　￣.)o-　　【　TV　】",
-      "tags": []
+      "tags": [
+        "other",
+        "watching"
+      ]
     },
     {
       "id": "other_214",
       "text": "｀、ヽ｀ヽ｀、ヽ(ノ＞＜)ノ ｀、ヽ｀☂ヽ｀、ヽ",
-      "tags": []
+      "tags": [
+        "hands-up",
+        "other"
+      ]
     },
     {
       "id": "other_215",
       "text": "‿︵‿︵‿︵‿ヽ(°□° )ノ︵‿︵‿︵‿︵",
       "tags": [
         "smile"
-      ]
-    },
-    {
-      "id": "other_218",
-      "text": "〜〜(／￣▽)／　〜ф",
-      "tags": [
-        "happy"
-      ]
-    },
-    {
-      "id": "other_221",
-      "text": "_(:3 」∠)_",
-      "tags": [
-        "action",
-        "lying-down"
       ]
     },
     {
@@ -888,8 +741,11 @@
     },
     {
       "id": "other_224",
-      "text": "⧸⎩⎠⎞͏(・∀・)⎛͏⎝⎭⧹",
-      "tags": []
+      "text": "⧸⎩⎠⎞(・∀・)⎛⎝⎭⧹",
+      "tags": [
+        "happy",
+        "other"
+      ]
     },
     {
       "id": "other_227",
@@ -899,31 +755,37 @@
       ]
     },
     {
-      "id": "other_256",
-      "text": "( o˘◡˘o) ┌iii┐",
-      "tags": [
-        "happy"
-      ]
-    },
-    {
       "id": "other_260",
       "text": "( ・ω・)o-{{[〃]}}",
-      "tags": []
+      "tags": [
+        "blush",
+        "eating",
+        "other"
+      ]
     },
     {
       "id": "other_261",
       "text": "(　・ω・)⊃-[二二]",
-      "tags": []
+      "tags": [
+        "eating",
+        "other"
+      ]
     },
     {
       "id": "other_262",
       "text": "( ・・)つ―{}@{}@{}-",
-      "tags": []
+      "tags": [
+        "eating",
+        "other"
+      ]
     },
     {
       "id": "other_263",
       "text": "( ・・)つ-●●●",
-      "tags": []
+      "tags": [
+        "eating",
+        "other"
+      ]
     },
     {
       "id": "other_271",
@@ -977,7 +839,10 @@
     {
       "id": "other_286",
       "text": "(^ρ^)/",
-      "tags": []
+      "tags": [
+        "drooling",
+        "waving"
+      ]
     },
     {
       "id": "other_287",
@@ -997,6 +862,7 @@
       "id": "other_291",
       "text": "˙³˙",
       "tags": [
+        "kiss",
         "pouting"
       ]
     },
@@ -1008,14 +874,6 @@
         "cute",
         "dog",
         "hug"
-      ]
-    },
-    {
-      "id": "other_297",
-      "text": "(･ิω･ิ)",
-      "tags": [
-        "confused",
-        "thinking"
       ]
     },
     {
@@ -1035,77 +893,10 @@
       ]
     },
     {
-      "text": "ʕ•̫͡•ʕ•̫͡•ʔ•̫͡•ʔ•̫͡•ʕ•̫͡•ʔ•̫͡•ʕ•̫͡•ʕ•̫͡•ʔ•̫͡•ʔ•̫͡•ʕ•̫͡•ʔ•̫͡•ʔ",
-      "tags": [
-        "cute",
-        "shiver"
-      ],
-      "id": "other_307"
-    },
-    {
-      "id": "other_308",
-      "text": "=͟͟͞͞ʕ•̫͡•ʔ=͟͟͞͞ʕ•̫͡•ʔ",
-      "tags": [
-        "cute",
-        "running",
-        "shiver"
-      ]
-    },
-    {
-      "id": "other_309",
-      "text": "ʕ•̫͡• ʔ•̫͡•ཻʕ•̫͡•ʔ•͓͡•ʔ",
-      "tags": [
-        "cute",
-        "shiver",
-        "x-mouth"
-      ]
-    },
-    {
-      "id": "other_310",
-      "text": "ʕ•̫͡•ʕ*̫͡*ʔ",
-      "tags": [
-        "cute",
-        "shiver"
-      ]
-    },
-    {
-      "id": "other_311",
-      "text": "ʕ•͓͡•ʔ-̫͡-ʔ",
-      "tags": [
-        "cute",
-        "shiver",
-        "x-mouth"
-      ]
-    },
-    {
-      "id": "other_312",
-      "text": "ʕ•̫͡•ʔ*̫͡*ʔ-̫͡-ʔ",
-      "tags": [
-        "cute",
-        "shiver"
-      ]
-    },
-    {
-      "id": "other_313",
-      "text": "ʕ̢·͡˔·Ɂ̡̣  ʕ̢·͡˔·Ɂ̡̣  ʕ̢·͡˔·Ɂ̡̣",
-      "tags": [
-        "bear",
-        "cute",
-        "shiver"
-      ]
-    },
-    {
-      "id": "other_314",
-      "text": "ʕ•̫͡•ʔʕ-̫͡-ʔʕ⁎̯͡⁎ʔ༄",
-      "tags": [
-        "cute",
-        "shiver"
-      ]
-    },
-    {
       "id": "other_315",
       "text": "˚ʚ｡･-･｡ɞ˚",
       "tags": [
+        "angel",
         "wings"
       ]
     },
@@ -1160,16 +951,8 @@
       "id": "other_326",
       "text": "(　³ω³ )",
       "tags": [
+        "kiss",
         "pouting"
-      ]
-    },
-    {
-      "id": "other_327",
-      "text": "(๑¯︻¯)口からケチャップ♥",
-      "tags": [
-        "closed-eyes",
-        "love",
-        "vomiting-blood"
       ]
     },
     {
@@ -1220,14 +1003,6 @@
       ]
     },
     {
-      "id": "other_335",
-      "text": "☀(▀U ▀-͠)",
-      "tags": [
-        "happy",
-        "sunglasses"
-      ]
-    },
-    {
       "id": "other_336",
       "text": "(̿▀̿ ̿Ĺ̯̿̿▀̿ ̿)̄",
       "tags": [
@@ -1243,14 +1018,6 @@
         "dancing",
         "displeased",
         "serious",
-        "sunglasses"
-      ]
-    },
-    {
-      "id": "other_338",
-      "text": "(⌐▨_▨)",
-      "tags": [
-        "speechless",
         "sunglasses"
       ]
     },
@@ -1322,16 +1089,6 @@
         "magic",
         "smile",
         "star"
-      ]
-    },
-    {
-      "id": "other_349",
-      "text": "( ° ͜ʖ͡°)╭∩╮",
-      "tags": [
-        "angry",
-        "lenny-face",
-        "scheming",
-        "smile"
       ]
     },
     {
@@ -1417,36 +1174,9 @@
       ]
     },
     {
-      "id": "other_362",
-      "text": "͠° ͟ʖ ͡°",
-      "tags": [
-        "confused",
-        "lenny-face",
-        "serious"
-      ]
-    },
-    {
-      "id": "other_363",
-      "text": "ゞ( ͡°⍛ ͡°)ゞ",
-      "tags": [
-        "confused",
-        "lenny-face",
-        "scratch"
-      ]
-    },
-    {
       "id": "other_364",
       "text": "( ͡° ʖ̯ ͡°)",
       "tags": [
-        "displeased",
-        "lenny-face"
-      ]
-    },
-    {
-      "id": "other_365",
-      "text": "( ͠° ͟ʖ ͡°)",
-      "tags": [
-        "confused",
         "displeased",
         "lenny-face"
       ]
@@ -1465,16 +1195,6 @@
         "closed-eyes",
         "music",
         "pouting"
-      ]
-    },
-    {
-      "id": "other_368",
-      "text": "♡ (ʘ ꒳ ʘ✿)",
-      "tags": [
-        "big-eyes",
-        "cute",
-        "flower",
-        "love"
       ]
     },
     {
@@ -1504,16 +1224,8 @@
       "id": "other_372",
       "text": "( 〃．．)",
       "tags": [
+        "blush",
         "neutral"
-      ]
-    },
-    {
-      "id": "other_373",
-      "text": ".｡Oᐡ(⁎°ᴗ°⁎ᐡ )",
-      "tags": [
-        "animal",
-        "cute",
-        "smile"
       ]
     },
     {
@@ -1528,8 +1240,8 @@
       "id": "other_375",
       "text": "（○゜ε＾○）",
       "tags": [
-        "wink",
-        "pouting"
+        "pouting",
+        "wink"
       ]
     },
     {
@@ -1546,6 +1258,7 @@
       "text": "⁽˙³˙⁾",
       "tags": [
         "cute",
+        "kiss",
         "pouting"
       ]
     },
@@ -1580,88 +1293,11 @@
       ]
     },
     {
-      "id": "other_400",
-      "text": "(._.) ƪ(‘-‘ ƪ)(ʃ ‘-‘)ʃ (/._.)/",
-      "tags": [
-        "dancing",
-        "group",
-        "hands-up",
-        "helpless"
-      ]
-    },
-    {
       "id": "other_402",
       "text": "((／*~▽)乂(▽~*＼))",
       "tags": [
         "group",
         "holding-hands"
-      ]
-    },
-    {
-      "id": "other_403",
-      "text": "(ﾉ^^)乂(^^ )ﾉ",
-      "tags": [
-        "group",
-        "happy",
-        "holding-hands"
-      ]
-    },
-    {
-      "id": "other_404",
-      "text": "(p´･∀･)乂(･∀･｀q)",
-      "tags": [
-        "group",
-        "happy",
-        "holding-hands"
-      ]
-    },
-    {
-      "id": "other_407",
-      "text": "(／_^)／ ● ＼(^_＼)",
-      "tags": [
-        "play",
-        "group",
-        "hands-up",
-        "happy"
-      ]
-    },
-    {
-      "id": "other_408",
-      "text": "(ﾉ･ｪ･)ﾉ ● ＼(ﾟｰﾟ＼)",
-      "tags": [
-        "animal",
-        "dazed",
-        "play",
-        "group",
-        "hands-up"
-      ]
-    },
-    {
-      "id": "other_409",
-      "text": "✽-(ˆ▽ˆ)/✽",
-      "tags": [
-        "flower",
-        "happy",
-        "waving"
-      ]
-    },
-    {
-      "id": "other_463",
-      "text": "(*^ω^)八(⌒▽⌒)八(-‿‿- )ヽ",
-      "tags": [
-        "closed-eyes",
-        "group",
-        "happy",
-        "smile"
-      ]
-    },
-    {
-      "id": "other_467",
-      "text": "o(^^o)(o^^o)(o^^o)(o^^)o",
-      "tags": [
-        "dancing",
-        "group",
-        "happy"
       ]
     },
     {
@@ -1691,93 +1327,15 @@
       ]
     },
     {
-      "id": "other_481",
-      "text": "(´･д･｀)ﾊ(･д･｀*)",
-      "tags": [
-        "group",
-        "helpless",
-        "holding-hands"
-      ]
-    },
-    {
-      "id": "other_483",
-      "text": "(*´з`)口ﾟ｡ﾟ口(・∀・ )",
-      "tags": [
-        "cheers",
-        "group",
-        "helpless"
-      ]
-    },
-    {
-      "id": "other_485",
-      "text": "( *^^)o∀*∀o(^^* )",
-      "tags": [
-        "cheers",
-        "group",
-        "happy"
-      ]
-    },
-    {
-      "id": "other_488",
-      "text": "(˵•́ ◡(̿▨-▨¬)̄",
-      "tags": [
-        "group",
-        "peeking",
-        "shy",
-        "smile",
-        "sunglasses"
-      ]
-    },
-    {
       "id": "other_489",
       "text": "(̿▨-▨¬˵)(˘ε˘˶๑ )",
       "tags": [
         "closed-eyes",
         "cool",
         "group",
+        "kiss",
         "pouting",
         "sunglasses"
-      ]
-    },
-    {
-      "id": "other_490",
-      "text": "ヽ( ⌒ω⌒)人(=^‥^= )ﾉ",
-      "tags": [
-        "cat",
-        "group",
-        "happy",
-        "holding-hands",
-        "neutral"
-      ]
-    },
-    {
-      "id": "other_493",
-      "text": "ヽ(○｀･v･)人(･v･´●)ﾉ",
-      "tags": [
-        "group",
-        "happy",
-        "holding-hands"
-      ]
-    },
-    {
-      "id": "other_497",
-      "text": "ヽ(´Д｀)人(´Д｀)人(´Д｀)ノ",
-      "tags": [
-        "group",
-        "helpless",
-        "holding-hands",
-        "sad",
-        "sigh"
-      ]
-    },
-    {
-      "id": "other_498",
-      "text": "(●゜□゜)人(゜□゜○)",
-      "tags": [
-        "dazed",
-        "group",
-        "holding-hands",
-        "surprised"
       ]
     },
     {
@@ -1790,18 +1348,6 @@
       ]
     },
     {
-      "id": "other_504",
-      "text": "(((*°▽°*)八(*°▽°*)))♪",
-      "tags": [
-        "dancing",
-        "dazed",
-        "group",
-        "happy",
-        "holding-hands",
-        "music"
-      ]
-    },
-    {
       "id": "other_505",
       "text": "ଘ(🌸o▿o)(≧U≦❁)β",
       "tags": [
@@ -1809,55 +1355,6 @@
         "group",
         "thrilled",
         "wings"
-      ]
-    },
-    {
-      "id": "other_508",
-      "text": "♪(((#^-^)八(^_^*)))♪",
-      "tags": [
-        "dancing",
-        "group",
-        "happy",
-        "music"
-      ]
-    },
-    {
-      "id": "other_509",
-      "text": "♪♪＼(^ω^＼)( /^ω^)/♪♪",
-      "tags": [
-        "dancing",
-        "group",
-        "happy",
-        "music"
-      ]
-    },
-    {
-      "id": "other_512",
-      "text": "꒰๑*´ᗜ`*꒱*›◡‹꒱꒱",
-      "tags": [
-        "animal",
-        "happiness",
-        "happy",
-        "thrilled"
-      ]
-    },
-    {
-      "id": "other_513",
-      "text": "(~˘▾˘)~ ~(˘▾˘~)",
-      "tags": [
-        "closed-eyes",
-        "dancing",
-        "group",
-        "happy"
-      ]
-    },
-    {
-      "id": "other_523",
-      "text": "（ノ´д｀ノ。・・。＼´д｀＼）",
-      "tags": [
-        "group",
-        "hands-up",
-        "helpless"
       ]
     },
     {
@@ -1959,48 +1456,10 @@
       ]
     },
     {
-      "id": "other_540",
-      "text": "♡(㋭ ਊ ㋲)♡",
-      "tags": [
-        "love",
-        "mock"
-      ]
-    },
-    {
       "id": "other_541",
       "text": "🚰·̫🚰",
       "tags": [
         "crying"
-      ]
-    },
-    {
-      "id": "other_543",
-      "text": "( ´∀`);y=ｰ(ﾟдﾟ)･∵. ﾀｰﾝ",
-      "tags": [
-        "dazed",
-        "group",
-        "happiness",
-        "happy",
-        "nervous",
-        "shout",
-        "surprised",
-        "sweat-drop",
-        "text"
-      ]
-    },
-    {
-      "id": "other_544",
-      "text": "!!Σ(ﾟДﾟ;≡≡≡≡≡ヾ(;ﾟдﾟ)/",
-      "tags": [
-        "dazed",
-        "excited",
-        "group",
-        "hands-up",
-        "nervous",
-        "running",
-        "shout",
-        "surprised",
-        "sweat-drop"
       ]
     },
     {
@@ -2019,39 +1478,11 @@
       ]
     },
     {
-      "id": "other_548",
-      "text": "(＾ω＾ ≡ °д°)",
-      "tags": [
-        "dazed",
-        "group",
-        "happy",
-        "surprised"
-      ]
-    },
-    {
       "id": "other_550",
       "text": "♫.(◕∠◕).♫",
       "tags": [
         "big-eyes",
         "music"
-      ]
-    },
-    {
-      "id": "other_551",
-      "text": "( o^ ^o)且 且(´ω`*)",
-      "tags": [
-        "cheers",
-        "group",
-        "happy"
-      ]
-    },
-    {
-      "id": "other_552",
-      "text": "(*´ω`)人(´ω`*)",
-      "tags": [
-        "group",
-        "happiness",
-        "holding-hands"
       ]
     },
     {
@@ -2138,19 +1569,10 @@
       ]
     },
     {
-      "id": "other_564",
-      "text": "(￣▽￣)/♫•*¨*•.¸¸♪",
-      "tags": [
-        "closed-eyes",
-        "happy",
-        "music",
-        "waving"
-      ]
-    },
-    {
       "id": "other_565",
       "text": "꒰ঌ₍ᐢ. .ᐢ₎ᐝ໒꒱",
       "tags": [
+        "angel",
         "cute",
         "neutral",
         "rabbit",
@@ -2161,6 +1583,7 @@
       "id": "other_566",
       "text": "꒰ঌᐢ. ֑ .ᐢ໒꒱",
       "tags": [
+        "angel",
         "cute",
         "displeased",
         "rabbit",
@@ -2171,28 +1594,10 @@
       "id": "other_567",
       "text": "꒰ঌᐢ.ˬ.ᐢ໒꒱",
       "tags": [
+        "angel",
         "cute",
         "rabbit",
         "smile",
-        "wings"
-      ]
-    },
-    {
-      "id": "other_568",
-      "text": "꒰ঌ૮ o̴̶̷ ࿁ o̴̶̷ ა໒꒱",
-      "tags": [
-        "animal",
-        "innocent",
-        "wings"
-      ]
-    },
-    {
-      "id": "other_569",
-      "text": "*⋆꒰ঌ(⁎ᴗ͈ˬᴗ͈⁎)໒꒱⋆*",
-      "tags": [
-        "cute",
-        "shy",
-        "star",
         "wings"
       ]
     },
@@ -2203,16 +1608,6 @@
         "big-eyes",
         "flower",
         "smile"
-      ]
-    },
-    {
-      "id": "other_571",
-      "text": "(◕ㅅ◕✿)",
-      "tags": [
-        "animal",
-        "big-eyes",
-        "cute",
-        "flower"
       ]
     },
     {
@@ -2251,16 +1646,6 @@
       ]
     },
     {
-      "id": "other_576",
-      "text": "♡(◕ᗜ◕✿)",
-      "tags": [
-        "big-eyes",
-        "flower",
-        "happy",
-        "love"
-      ]
-    },
-    {
       "id": "other_577",
       "text": "(◕︿◕✿)",
       "tags": [
@@ -2289,67 +1674,10 @@
       ]
     },
     {
-      "id": "other_580",
-      "text": "(◕ㅁ◕✿)",
-      "tags": [
-        "big-eyes",
-        "flower",
-        "surprised"
-      ]
-    },
-    {
-      "id": "other_581",
-      "text": "(◕д◕✿)",
-      "tags": [
-        "big-eyes",
-        "flower",
-        "surprised"
-      ]
-    },
-    {
-      "id": "other_593",
-      "text": "༼◥▶ل͜◀◤༽",
-      "tags": [
-        "confident",
-        "smile",
-        "sunglasses"
-      ]
-    },
-    {
-      "id": "other_594",
-      "text": "ヽ༼◥▶ل͜◀◤༽ﾉ",
-      "tags": [
-        "confident",
-        "hands-up",
-        "smile",
-        "sunglasses"
-      ]
-    },
-    {
-      "id": "other_595",
-      "text": "(•‾⌣‾•)و ̑̑♡",
-      "tags": [
-        "closed-eyes",
-        "love",
-        "smile"
-      ]
-    },
-    {
       "id": "other_596",
       "text": "⸜( •⌄• )⸝",
       "tags": [
         "cute"
-      ]
-    },
-    {
-      "id": "other_597",
-      "text": "ෆ.･ﾟ✌( ᐢ⸝⸝ɞ̴̶̷ ̫ ɞ̴̶̷⸝⸝ᐢ ✌)໒꒱",
-      "tags": [
-        "innocent",
-        "love",
-        "rabbit",
-        "shy",
-        "wings"
       ]
     },
     {
@@ -2362,7 +1690,7 @@
     },
     {
       "id": "other_599",
-      "text": "(*＾-‘) ",
+      "text": "(*＾-‘)",
       "tags": [
         "cute",
         "wink"
@@ -2373,14 +1701,6 @@
       "text": "o|∵o|",
       "tags": [
         "neutral"
-      ]
-    },
-    {
-      "id": "other_602",
-      "text": "(｡•ᴗ-)_",
-      "tags": [
-        "smile",
-        "wink"
       ]
     },
     {
@@ -2425,16 +1745,6 @@
       "tags": [
         "dazed",
         "serious"
-      ]
-    },
-    {
-      "id": "other_608",
-      "text": "(￣ー￣(｡-_-｡*)ゝ",
-      "tags": [
-        "closed-eyes",
-        "group",
-        "scratch",
-        "speechless"
       ]
     },
     {
@@ -2494,14 +1804,6 @@
       ]
     },
     {
-      "id": "other_616",
-      "text": ";´༎ຶਊ ༎ຶ`;",
-      "tags": [
-        "crying",
-        "sad"
-      ]
-    },
-    {
       "id": "other_617",
       "text": "~(^∇^〜）",
       "tags": [
@@ -2509,25 +1811,19 @@
       ]
     },
     {
-      "id": "other_618",
-      "text": "( ˘•灬•˘ )",
-      "tags": [
-        "tired"
-      ]
-    },
-    {
       "id": "other_619",
       "text": "◝(⑅•ᴗ•⑅)◜",
       "tags": [
-        "other"
+        "other",
+        "ribbon"
       ]
     },
     {
       "id": "other_620",
       "text": "(𓂂꜆◕⩊◕✀𓂂)",
       "tags": [
-        "other",
-        "cute"
+        "cute",
+        "other"
       ]
     },
     {
@@ -2538,216 +1834,5908 @@
       ]
     },
     {
-      "id": "other_622",
-      "text": "(⸝⸝. .⸝⸝ )",
-      "tags": [
-        "other",
-        "shy"
-      ]
-    },
-    {
       "id": "other_623",
       "text": "(⸝⸝◜▿◝⸝⸝)",
       "tags": [
-        "other",
-        "cute"
+        "blush",
+        "cute",
+        "other"
       ]
     },
     {
       "id": "other_624",
-      "text": "( ꜆ ︲꒳​︲ ꜀ )",
+      "text": "( ꜆ ︲꒳︲ ꜀ )",
       "tags": [
-        "other",
-        "cute"
+        "cute",
+        "other"
       ]
     },
     {
       "id": "other_625",
       "text": "(.› ₃ ‹.)",
       "tags": [
-        "other",
-        "cute"
+        "cute",
+        "other"
       ]
     },
     {
       "id": "other_626",
-      "text": "‎૮^ྀིᱹ ᱹ♡১",
+      "text": "૮^ྀིᱹ ᱹ♡১",
       "tags": [
-        "other",
-        "cute"
+        "cute",
+        "other"
       ]
     },
     {
       "id": "other_627",
       "text": "∑  (༝ ♡⩊♡༝)～",
       "tags": [
-        "other",
-        "cute"
+        "cute",
+        "other"
       ]
     },
     {
       "id": "other_628",
       "text": "◝꒰´꒳`∗꒱◟",
       "tags": [
-        "other",
-        "cute"
+        "cute",
+        "other"
       ]
     },
     {
       "id": "other_629",
       "text": "◝꒰´꒳`꒱◟",
       "tags": [
-        "other",
-        "cute"
+        "cute",
+        "other"
       ]
     },
     {
       "id": "other_630",
       "text": "◝꒰∗´꒳`꒱◟",
       "tags": [
-        "other",
-        "cute"
-      ]
-    },
-    {
-      "id": "other_631",
-      "text": "_(*'ω'* _ )_",
-      "tags": [
-        "other",
-        "tired"
-      ]
-    },
-    {
-      "id": "other_632",
-      "text": "_( ’ϖ’ _ )_",
-      "tags": [
-        "other",
-        "tired"
-      ]
-    },
-    {
-      "id": "other_633",
-      "text": "_( 'v'* _ )_",
-      "tags": [
-        "other",
-        "tired"
+        "cute",
+        "other"
       ]
     },
     {
       "id": "other_634",
       "text": "〜(^∇^〜）",
       "tags": [
-        "other",
-        "dancing"
+        "dancing",
+        "other"
       ]
     },
     {
       "id": "other_635",
       "text": "( -_•)╦̵̵̿╤─",
       "tags": [
-        "other",
         "attack",
-        "gun"
-      ]
-    },
-    {
-      "id": "other_636",
-      "text": "( ꜆ ︓꒳​︓ ꜀ )",
-      "tags": [
-        "other",
-        "confused"
-      ]
-    },
-    {
-      "id": "other_637",
-      "text": "( ꜆ ︲꒳​︡ ︲ ꜀ )",
-      "tags": [
-        "other",
-        "cute"
-      ]
-    },
-    {
-      "id": "other_638",
-      "text": "<3",
-      "tags": [
-        "other",
-        "love"
-      ]
-    },
-    {
-      "id": "other_639",
-      "text": ":* <3",
-      "tags": [
-        "other",
-        "love"
-      ]
-    },
-    {
-      "id": "other_640",
-      "text": ":-* <3",
-      "tags": [
-        "other",
-        "love"
-      ]
-    },
-    {
-      "id": "other_641",
-      "text": "😉 <3",
-      "tags": [
-        "other",
-        "love",
-        "wink"
-      ]
-    },
-    {
-      "id": "other_642",
-      "text": "😀 <3",
-      "tags": [
-        "other",
-        "love",
-        "happy"
-      ]
-    },
-    {
-      "id": "other_643",
-      "text": "😛 <3",
-      "tags": [
-        "love",
+        "gun",
         "other"
       ]
     },
     {
-      "id": "other_644",
-      "text": "😎 <3",
+      "id": "other_637",
+      "text": "( ꜆ ︲꒳︡ ︲ ꜀ )",
       "tags": [
-        "other",
-        "love",
-        "cool"
-      ]
-    },
-    {
-      "id": "other_645",
-      "text": "😮 <3",
-      "tags": [
-        "other",
-        "love",
-        "surprised"
+        "cute",
+        "other"
       ]
     },
     {
       "id": "other_646",
       "text": ":p",
       "tags": [
-        "other",
-        "lol"
+        "lol",
+        "other"
       ]
     },
     {
       "id": "other_647",
       "text": "xD",
       "tags": [
+        "lol",
+        "other"
+      ]
+    },
+    {
+      "id": "other_648",
+      "text": "( ་ེིω་ེིཽ)",
+      "tags": [
+        "cute",
+        "mock",
+        "naughty"
+      ]
+    },
+    {
+      "id": "other_649",
+      "text": "ヽ(˵͠°ლ°˵)ﾉ",
+      "tags": [
+        "lenny-face",
+        "naughty"
+      ]
+    },
+    {
+      "id": "other_651",
+      "text": "( ఠ‿ఠ )",
+      "tags": [
+        "mock",
+        "smile"
+      ]
+    },
+    {
+      "id": "other_652",
+      "text": "!!( ๑>ω•́ )۶",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_653",
+      "text": "( -_・)σ - - - - - ・",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_654",
+      "text": "( :3) ×)〆 ～～～",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_655",
+      "text": "( °𓂍° )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_656",
+      "text": "( ´=ิ◞౪◟=ิ｀)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_657",
+      "text": "( ´བ` )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_658",
+      "text": "( ´•౪•`)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_659",
+      "text": "( ƅ°ਉ°)ƅ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_660",
+      "text": "( ˃᷄˶˶̫˶˂᷅ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_661",
+      "text": "( ˊℴ⃚⃙⃘ _ℴ⃙⃚⃘ ˋ)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_662",
+      "text": "( ˘༥˘  )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_663",
+      "text": "( ˘･з･˘)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_664",
+      "text": "( ˙ὢ˙ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_665",
+      "text": "( ˶¯ 灬¯˵)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_666",
+      "text": "( ͒_̆ ͒ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_667",
+      "text": "( ͒˃⌂˂ ͒)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_668",
+      "text": "( ͡•. •͡)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_669",
+      "text": "( ՞ټ՞)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_670",
+      "text": "( ؔ⚈̫ ε ؔ⚈̫ ⁎)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_671",
+      "text": "( ๑ㆆ ㆆ) Ⴑﾞ~",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_672",
+      "text": "( ິ◕ ˕ ◕ )ິ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_673",
+      "text": "( ᐡ ɞ̴̶̷ ̫ ɞ̴̶̷ ᐡ)",
+      "tags": [
         "other",
-        "lol"
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "other_674",
+      "text": "( ᖛ ̫ ᖛ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_675",
+      "text": "( ᵒ̴̶̷̤໐ᵒ̴̶̷̤ )",
+      "tags": [
+        "other",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "other_676",
+      "text": "( ᵒ̴̶̷᷄ д ᵒ̴̶̷᷅ )",
+      "tags": [
+        "other",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "other_677",
+      "text": "( •˓◞•̀ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_678",
+      "text": "( •̅_•̅ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_679",
+      "text": "( › ´ -｀‹ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_680",
+      "text": "( ‾ ʖ̫ ‾)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_681",
+      "text": "( ⓛ ﻌ ⓛ *)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_682",
+      "text": "( ┐΄✹ਊ✹)┐",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_683",
+      "text": "( 　‘-‘ )ノ)`-‘ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_684",
+      "text": "( ꂧ᷆ ◞ ˑ̼̬ ◟ ꂧ᷇ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_685",
+      "text": "( ꇐ₃ꇐ )ﾉ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_686",
+      "text": "( ｡ớ ₃ờ)ھ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_687",
+      "text": "( ｡• ༝ •｡ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_688",
+      "text": "( ･҄_･҄)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_689",
+      "text": "(# >o<)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_690",
+      "text": "('ω')三( ε: )三(.ω.)三( :3 )三('ω')",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_691",
+      "text": "((((꒪꒫꒪ ))))",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_692",
+      "text": "(((༼•̫͡•༽)))",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_693",
+      "text": "((o(*>ω<*)o))",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_694",
+      "text": "((꜆꜄•௰•)꜆꜄꜆",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_695",
+      "text": "(*,,ÒㅅÓ,,)و",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_696",
+      "text": "(*`･ω･´*)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_697",
+      "text": "(*´σｰ｀)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_698",
+      "text": "(*´□`)ゞ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_699",
+      "text": "(*′☉.̫☉)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_700",
+      "text": "(*☻-☻*)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_701",
+      "text": "(*ꆤ.̫ꆤ*)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_702",
+      "text": "(,,-`_●-)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_703",
+      "text": "(,,Ծ‸Ծ,, )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_704",
+      "text": "(,,•́ . •̀,,）",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_705",
+      "text": "(,,•﹏•,,)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_706",
+      "text": "(,,꒪ᐞ꒪,,)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_707",
+      "text": "(,,꒪꒫꒪,,)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_708",
+      "text": "(,Ծ_Ծ,)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_709",
+      "text": "(;•͈́༚•͈̀)(•͈́༚•͈̀;)՞༘՞༘՞",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_710",
+      "text": "(_ _).｡o○",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_711",
+      "text": "(_･ิω･ิ)_",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_712",
+      "text": "(`` )( ``)(.. )( ..)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_713",
+      "text": "(c\" ತ,_ತ)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_714",
+      "text": "(ll๐ ₃ ๐)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_715",
+      "text": "(o'ч'o)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_716",
+      "text": "(o´･_･)っ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_717",
+      "text": "(~’.’)~",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_718",
+      "text": "( °ټ°)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_719",
+      "text": "( ≖ଳ≖)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_720",
+      "text": "( ◍•㉦•◍ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_721",
+      "text": "( ✘_✘ )↯",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_722",
+      "text": "(°o°)(°o。)(。o。)(。o°)(°o°)(°o。)(。o。)(。o°)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_723",
+      "text": "(°ﾛ°(°ﾛ°(°ﾛ°(°ﾛ° )!!!",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_724",
+      "text": "(´ . .̫ . `)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_725",
+      "text": "(´,,>ω<,,`)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_726",
+      "text": "(´,,•﹃•,,｀)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_727",
+      "text": "(´._.`)\\(‘́⌣’̀ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_728",
+      "text": "(´⊂_｀人)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_729",
+      "text": "(´◉ ω ◉｀)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_730",
+      "text": "(´◔౪◔)✂╰⋃╯",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_731",
+      "text": "(´・᎖・`)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_732",
+      "text": "(´･(´･(´･(´･(´･(´･д･`) ･`)･`)･`)･`)･`)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_733",
+      "text": "(´･ʖ̫･`)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_734",
+      "text": "(·¸.˛·)ｯ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_735",
+      "text": "(·•︠_•︡ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_736",
+      "text": "(º ﾛ º๑)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_737",
+      "text": "(ɵ̷᷄⤙ɵ̷᷅)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_738",
+      "text": "(ʻ͈ჲ̫ʻ͈)◞",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_739",
+      "text": "(˃̴̀ᄇॢ˂̴́ ∗)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_740",
+      "text": "(˃̶᷄‧̫ ˂̶᷅๑ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_741",
+      "text": "(˘❥˘)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_742",
+      "text": "(˵¯͒࿄¯͒˵)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_743",
+      "text": "(˵¯͒⤙¯͒˵)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_744",
+      "text": "(˵¯͒〰¯͒˵)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_745",
+      "text": "(˵◕⤙◕˵)𑜸",
+      "tags": [
+        "flower",
+        "other"
+      ]
+    },
+    {
+      "id": "other_746",
+      "text": "(̂•͈Ꙫ•͈)̂",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_747",
+      "text": "(̂•͈Ꙫ•͈⑅)̂ ୭",
+      "tags": [
+        "other",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "other_748",
+      "text": "(̨̡ ‾᷄⌂‾᷅)̧̢",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_749",
+      "text": "(͒ °꒫° )͒",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_750",
+      "text": "(͒ °꒫ᑦﾞ )͒",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_751",
+      "text": "(͒ˊ(❢)ˋ)͒",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_752",
+      "text": "(ͼ ̥̆ ͽ)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_753",
+      "text": "(΄◞ิ౪◟ิ‵ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_754",
+      "text": "(سˇཀˇ)س",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_755",
+      "text": "(ٛ⁎꒪̕ॢ ˙̫ ꒪ٛ̕ॢ⁎)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_756",
+      "text": "(٥  ҇―  ҇)՞ ՞ ՞",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_757",
+      "text": "(٥-́﹏-)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_758",
+      "text": "(۳˚Д˚)۳",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_759",
+      "text": "(ะ`・ω・´ะ)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_760",
+      "text": "(๐•ω•๐)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_761",
+      "text": "(๑ - ⩊ - )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_762",
+      "text": "(๑ ˭̴̵̶᷄൧̑ ˭̴̵̶᷅๑)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_763",
+      "text": "(๑ ั็็ั ั็•็ั ั็็ั ั็็ั﹏ ั็็ั ั็•็ั ั็็ั ั็๑)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_764",
+      "text": "(๑ ิټ ิ)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_765",
+      "text": "(๑'-ωก̀๑)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_766",
+      "text": "(๑><๑)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_767",
+      "text": "(๑><๑)۶",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_768",
+      "text": "(๑>•̀๑)✌",
+      "tags": [
+        "other",
+        "peace-sign"
+      ]
+    },
+    {
+      "id": "other_769",
+      "text": "(๑´Д`ก)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_770",
+      "text": "(๑´ސު｀๑)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_771",
+      "text": "(๑×﹏×๑)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_772",
+      "text": "(๑˃̶͈̀o˂̶͈́๑)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_773",
+      "text": "(๑˃˂๑)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_774",
+      "text": "(๑ˇ ῁̫ ˇ)˒˒",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_775",
+      "text": "(๑ˇ3ˇ๑)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_776",
+      "text": "(๑˘̴͈́꒵˘̴͈̀)۶ˮ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_777",
+      "text": "(๑˘･з･˘)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_778",
+      "text": "(๑•̌.•̑๑)ˀ̣ˀ̣",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_779",
+      "text": "(๑•॒̀ ູ॒•́๑)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_780",
+      "text": "(๑•ั็ω•็ั๑)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_781",
+      "text": "(๑•Ⱉ•๑)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_782",
+      "text": "(๑•﹏•)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_783",
+      "text": "(๑≖ิټ≖ิ)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_784",
+      "text": "(๑╹ω╹๑ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_785",
+      "text": "(๑╹ڡ╹๑)",
+      "tags": [
+        "other",
+        "tongue-out"
+      ]
+    },
+    {
+      "id": "other_786",
+      "text": "(๑・ . ・๑)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_787",
+      "text": "(ᐡ-ܫ•ᐡ)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_788",
+      "text": "(ᐡ◕ . ◕ ᐡ)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_789",
+      "text": "(ᯣ _ ᯣ)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_790",
+      "text": "(•⤚•)۶",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_791",
+      "text": "(′ꈍωꈍ‵)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_792",
+      "text": "(⁎′ꃪ‵)˞ᵋᵌ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_793",
+      "text": "(⁎ꆤ ̵ູ̫ꆤ)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_794",
+      "text": "(⃔*`ᐜ´*)⃕↝",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_795",
+      "text": "(⃔｡•༝•｡ )⃕↝",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_796",
+      "text": "(∗⁍̆Ɛ⁍̆∗)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_797",
+      "text": "(∗❛ั॒ ູ॒❛ั∗)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_798",
+      "text": "(∞ ❛ั ⊝❛ั )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_799",
+      "text": "(∿ ՞ਉ ՞)∿",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_800",
+      "text": "(∿°○°)∿ ︵ ǝʌol",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_801",
+      "text": "(≖_≖ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_802",
+      "text": "(⌬̀⌄⌬́)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_803",
+      "text": "(⌯˃̶᷄ ⁻̫ ˂̶᷄⌯)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_804",
+      "text": "(⌯⚈ै೧̇⚈ै)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_805",
+      "text": "(⌯꒪꒫꒪)੭ु⁾⁾",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_806",
+      "text": "(⑉´•˶˶̫˶ •`⑉)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_807",
+      "text": "(⑉• ༝ •⑉)*:･｡",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_808",
+      "text": "(╹-╹｡)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_809",
+      "text": "(◍´ω`◍)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_810",
+      "text": "(● ˃̶͈̀ロ˂̶͈́)੭ꠥ⁾⁾",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_811",
+      "text": "(◔‸◔ )っ✄╰⋃╯",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_812",
+      "text": "(◕_◕)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_813",
+      "text": "(◦ˇ _̆ ˇ◦)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_814",
+      "text": "(☞ﾟヮﾟ)☞ ☜(ﾟヮﾟ☜)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_815",
+      "text": "(❛̌˴˷❛̌⁎)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_816",
+      "text": "(❛ॕ௰❛ॕૢ๑)˚º꒰꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_817",
+      "text": "(❝᷁ॕᄌ❝᷁ॕ)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_818",
+      "text": "(⟢_⟣)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_819",
+      "text": "(⬮꜆⬮)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_820",
+      "text": "(⬯⩊⬯)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_821",
+      "text": "(　-᷄ ω -᷅ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_822",
+      "text": "(っ`•ω•´c)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_823",
+      "text": "(っ⊂•⊃_ᴥ_⊂•⊃)っ",
+      "tags": [
+        "hug",
+        "other"
+      ]
+    },
+    {
+      "id": "other_824",
+      "text": "(ノд・。)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_825",
+      "text": "(ノ‥)ノ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_826",
+      "text": "(ㆁωㆁ)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_827",
+      "text": "(㇏(•̀ᵥᵥ•́)ノ)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_828",
+      "text": "(ꀄꀾꀄ)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_829",
+      "text": "(ꀹʚ ꀹ)",
+      "tags": [
+        "other",
+        "wings"
+      ]
+    },
+    {
+      "id": "other_830",
+      "text": "(ꅈꇅꅈ)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_831",
+      "text": "(ꈍ⌓ꈍ✿)",
+      "tags": [
+        "flower",
+        "other"
+      ]
+    },
+    {
+      "id": "other_832",
+      "text": "(꒪ิཫ꒪ )ノิิิ ḟ৹ʳᵧ৹ᵤ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_833",
+      "text": "(꒰ঌ ๑•́ -•̀)໒꒱",
+      "tags": [
+        "angel",
+        "other",
+        "wings"
+      ]
+    },
+    {
+      "id": "other_834",
+      "text": "(𓁹ᴥ︎𓁹)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_835",
+      "text": "(｡>ㅅ<｡)՞՞",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_836",
+      "text": "(｡ó﹏ò｡)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_837",
+      "text": "(｡ĭ ᎕ ĭ｡)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_838",
+      "text": "(｡ŏ_ŏ)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_839",
+      "text": "(｡ŏ﹏ŏ)｡",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_840",
+      "text": "(｡ρω-｡)｡oO",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_841",
+      "text": "(｡σω-｡).◦*",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_842",
+      "text": "(｡•́_•̀｡)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_843",
+      "text": "(｡･ω･｡)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_844",
+      "text": "(｡･･｡)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_845",
+      "text": "(･ω･)𐃳",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_846",
+      "text": "(ﾉ)`ω´(ヾ)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_847",
+      "text": "*･゜ﾟ･*:.｡.｡.:*･’(´◜◞ਊ◟◝｀)’･*:.｡.｡.:*･゜ﾟ･*",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_848",
+      "text": ",,︵୨(ㅇㅅㅇ)୧︵,,",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_849",
+      "text": "- ̫-",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_850",
+      "text": ".( ̵˃﹏˂̵ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_851",
+      "text": ".｡ﾟ+.(,,･ω･,,)ﾉ｡+.ﾟ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_852",
+      "text": "<(°.°)>",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_853",
+      "text": "=(:з」∠)_",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_854",
+      "text": "=ộ⍛ộ=",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_855",
+      "text": "[⑇◍ᴥ◍•⑇]",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_856",
+      "text": "\\ \\ \\٩(｡•ㅅ•｡)و/ / /",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_857",
+      "text": "_(-ω-`_)⌒)_",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_858",
+      "text": "_(:3」z)_",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_859",
+      "text": "_(:⁍」∠)_",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_860",
+      "text": "_:(´ `」 ∠):_",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_861",
+      "text": "_:(´ω`」 ∠):_",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_862",
+      "text": "___ψ(‥ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_863",
+      "text": "_￠(･ω･｀)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_864",
+      "text": "c( ‘o’)っ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_865",
+      "text": "o(・_・)9",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_866",
+      "text": "o̖⸜((̵̵́ ̆͒͟˚̩̭ ̆͒)̵̵̀)⸝o̗",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_867",
+      "text": "o̶̶̷͂_o̶̶̷͂",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_868",
+      "text": "{ﾉ｡⊍_⊍｡}ﾉ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_869",
+      "text": "| * O ᴥ O * |",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_870",
+      "text": "|๑•́ㅿ•̀๑)ᔆᵒʳʳᵞ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_871",
+      "text": "ª{•̃̾_•̃̾}ª",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_872",
+      "text": "¯ࡇ¯",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_873",
+      "text": "¯＼_(ツ)_/¯",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_874",
+      "text": "°ࡇ°",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_875",
+      "text": "´•ﻌ•`",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_876",
+      "text": "·:·ᯣ ᯣ·:·",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_877",
+      "text": "·८·",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_878",
+      "text": "Ò,ó",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_879",
+      "text": "ŎםŎ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_880",
+      "text": "ʚဗီူɞ ʚĭɞೃ (꒰ঌ ๑•́ -•̀)໒꒱",
+      "tags": [
+        "angel",
+        "other",
+        "wings"
+      ]
+    },
+    {
+      "id": "other_881",
+      "text": "ʢ´• ᴥ •`ʡ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_882",
+      "text": "˃̵ࡇ˂̵",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_883",
+      "text": "ˎ₍•ʚ•₎ˏ ˏ₍•ɞ•₎ˎ",
+      "tags": [
+        "other",
+        "wings"
+      ]
+    },
+    {
+      "id": "other_884",
+      "text": "ː̗̀(☉.☉)ː̖́",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_885",
+      "text": "˓ ू༼ ்ͦ॔ཀ ்ͦ॓ू༽",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_886",
+      "text": "˓( ˶ ❛ ꁞ ❛ ˶ )˒˒",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_887",
+      "text": "˓˓ก₍⸍⸌̣ʷ̣̫⸍̣⸌₎ค˒˒",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_888",
+      "text": "˓⁽͑ʺˀ́˙̻ˁ̀ʺ⁾̉ʾʾ ᵏᵞᵅ˞ᵎ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_889",
+      "text": "˙˚ʚ*´ω`*ɞ˚˙",
+      "tags": [
+        "angel",
+        "other",
+        "wings"
+      ]
+    },
+    {
+      "id": "other_890",
+      "text": "˙𐃷˙",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_891",
+      "text": "˚*(¤̴̶̷́ॢω¤̴̶̷̀ॢ๑)₊",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_892",
+      "text": "˚•_•˚",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_893",
+      "text": "˛˛(๑ּగ˞ּగ๑) ̉ ̉",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_894",
+      "text": "˛૧(˵¯͒▱¯͒˵)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_895",
+      "text": "˞͛ᖰ(˙Ⱉ˙)ᖳ˞͛",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_896",
+      "text": "˳⚆ɞ⚆˳",
+      "tags": [
+        "other",
+        "wings"
+      ]
+    },
+    {
+      "id": "other_897",
+      "text": "˳⚆₀̑⚆˳",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_898",
+      "text": "˵ ͠° (oo) °͠ ˵",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_899",
+      "text": "˶⚈ε⚈˵",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_900",
+      "text": "̊ଳ ̊",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_901",
+      "text": "̿̿ ̿̿ ̿’̿’̵͇̿̿з=༼ ▀̿̿Ĺ̯̿̿▀̿ ̿ ༽",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_902",
+      "text": "̿̿ ̿’̿’̵͇̿̿з=༼ ▀̿̿Ĺ̯̿̿▀̿ ̿ ༽",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_903",
+      "text": "̿̿’̿’\\̵͇̿̿\\=(•̪●)=/̵͇̿̿/’̿̿ ̿ ̿ ̿",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_904",
+      "text": "̿’ ̿’\\̵͇̿̿\\з=(ಡل͟ಡ)=ε/̵͇̿̿/’̿’̿",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_905",
+      "text": "ε(*´・ω・)з",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_906",
+      "text": "ε٩(๑>ω<)۶з",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_907",
+      "text": "εミ(ο_ _)ο",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_908",
+      "text": "ξ(｡◕ˇ◊ˇ◕｡)ξ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_909",
+      "text": "ξ´-ﻌ-`Ҙ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_910",
+      "text": "ο(_ _ο)彡3",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_911",
+      "text": "υ•ﻌ•υ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_912",
+      "text": "υ・ﻌ・υ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_913",
+      "text": "φ(≖ω≖｡)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_914",
+      "text": "ψ(⃔ ・-・× )⃕↝",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_915",
+      "text": "Ϛ•͇ꇵ͒•ོ͇Ͻ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_916",
+      "text": "ϞϞ(๑⚈ ․̫ ⚈๑)∩",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_917",
+      "text": "ϵ( 'Θ' )϶",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_918",
+      "text": "є(･Θ･｡)э››",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_919",
+      "text": "҉*( ‘ω’ )/*҉",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_920",
+      "text": "Ҩ(°0˚)Ҩ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_921",
+      "text": "ԅ( ˘ · ˘ ԅ)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_922",
+      "text": "ԅ(𖦹  ч  𖦹  )ྀིഒ",
+      "tags": [
+        "flower",
+        "other"
+      ]
+    },
+    {
+      "id": "other_923",
+      "text": "Ծ_Ծ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_924",
+      "text": "՞ ܸ. .ܸ՞",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_925",
+      "text": "՞•ﻌ•՞",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_926",
+      "text": "בּ_בּ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_927",
+      "text": "טּ_טּ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_928",
+      "text": "לּ_לּ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_929",
+      "text": "מּ_מּ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_930",
+      "text": "סּ_סּ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_931",
+      "text": "תּ_תּ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_932",
+      "text": "ٍ ٛ  .  ̫ . ٛ ٍ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_933",
+      "text": "٩( *˙0˙*)۶",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_934",
+      "text": "٩( >ω< )و",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_935",
+      "text": "٩( Ӧ̆ )و",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_936",
+      "text": "٩(* 'ω' *)و",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_937",
+      "text": "٩(º౪º๑)۶",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_938",
+      "text": "٩(˘◊˘)۶",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_939",
+      "text": "٩(๑'o'๑)۶",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_940",
+      "text": "٩(๑•ㅂ•)۶",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_941",
+      "text": "٩(๑❛ʚ❛๑)۶",
+      "tags": [
+        "other",
+        "wings"
+      ]
+    },
+    {
+      "id": "other_942",
+      "text": "٩꒰･ัε･ั ꒱۶",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_943",
+      "text": "ू꒰΄ ิ̤ ิ ̤꒱ु",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_944",
+      "text": "ू꒰ꇐωꇐ ू꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_945",
+      "text": "ॢ´﹏` ॢ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_946",
+      "text": "ॱଳ͘",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_947",
+      "text": "ৎ•ु·̫•ूॽ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_948",
+      "text": "৫(”ړ৫)˒˒˒˒",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_949",
+      "text": "੦ܫ੦",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_950",
+      "text": "ଘ( ິ•ᆺ⃘• )ິଓ",
+      "tags": [
+        "other",
+        "wings"
+      ]
+    },
+    {
+      "id": "other_951",
+      "text": "ଘ(*. .)",
+      "tags": [
+        "other",
+        "wings"
+      ]
+    },
+    {
+      "id": "other_952",
+      "text": "ପ(⚈᷉ʙ⚈᷉)੭̸୫൦⃛",
+      "tags": [
+        "other",
+        "wings"
+      ]
+    },
+    {
+      "id": "other_953",
+      "text": "ଲ( ⓛ ω ⓛ *)ଲ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_954",
+      "text": "ଲ(⁃̗̀̂❍⃓ˑ̫❍⃓⁃̠́̂)ଲ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_955",
+      "text": "ଵ˛̼ଵ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_956",
+      "text": "୧༼◕ ᴥ ◕༽୨",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_957",
+      "text": "ఠఠౖఠ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_958",
+      "text": "ര.ര",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_959",
+      "text": "ต( ິᵒ̴̶̷̤́ᆺ⃘ᵒ̴̶̷̤̀ )ິต",
+      "tags": [
+        "other",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "other_960",
+      "text": "อ้_อ้",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_961",
+      "text": "๑'͡o_'͡o๑",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_962",
+      "text": "๑ŐεŐ๑",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_963",
+      "text": "๑•́ ₃ •̀๑",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_964",
+      "text": "๑•́ㅿ•̀๑) ᔆᵒʳʳᵞ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_965",
+      "text": "๑•็ั ั็็ั ั็็ัﻌ•็ั ั็็ั ั็๑",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_966",
+      "text": "๑•ﻌ•๑",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_967",
+      "text": "໒( ̿ ᴥ ̿ )७",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_968",
+      "text": "༻(〃ຶ⌂〃ຶ)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_969",
+      "text": "༼ ºل͟º ༽",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_970",
+      "text": "༼ ͒ ̶ ͒༽",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_971",
+      "text": "༼ ͒ ͓ ͒༽",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_972",
+      "text": "༼ ु ்ͦ॔ཫ ்ͦ॓༽ु˒˒",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_973",
+      "text": "༼ ・᷅_ʖ・᷅ ༽",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_974",
+      "text": "༼ԾɷԾ༽",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_975",
+      "text": "༼՟ິͫཀ՟ິͫ༽",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_976",
+      "text": "༼๑⁰⊖⁰๑༽",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_977",
+      "text": "༼ᶿ᷇ཫᶿ᷆༽",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_978",
+      "text": "༼•̃͡ ɷ•̃͡༽",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_979",
+      "text": "༼⍢༽",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_980",
+      "text": "༼⍨༽",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_981",
+      "text": "༼◉_◉ ༽",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_982",
+      "text": "༼ꉺɷꉺ༽",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_983",
+      "text": "ཀ(⸄︷⸅)ཫ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_984",
+      "text": "ཥමཙමཤ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_985",
+      "text": "ლ(≦╹॰╹≧)ლ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_986",
+      "text": "ლ,ᔑ•ﺪ͟͠•ᔐ.ლ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_987",
+      "text": "ო̤̥",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_988",
+      "text": "ო̤̫",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_989",
+      "text": "ო̤̫͚",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_990",
+      "text": "ო̤̯",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_991",
+      "text": "ო̤̱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_992",
+      "text": "ო̤̻",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_993",
+      "text": "ო͈̥",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_994",
+      "text": "ო͈̫",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_995",
+      "text": "ო͈̫͚",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_996",
+      "text": "ო͈̯",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_997",
+      "text": "ო͈̱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_998",
+      "text": "ო͈̻",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_999",
+      "text": "ᐠ( ᑒ  )ᐟ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1000",
+      "text": "ᐡ•̅ ·̫ •̅ᐡ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1001",
+      "text": "ᑦ(⁎◕ ˕ ◕)ᐣ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1002",
+      "text": "ᕕ(ꉺ0ꉺ)ᕗ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1003",
+      "text": "ᕙ(•̤᷆ ॒ ູ॒•̤᷇)ᕘ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1004",
+      "text": "ᕙ༼ ≖ᴥ≖༽ᕗ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1005",
+      "text": "ᕳ•⍘•ᕲ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1006",
+      "text": "ᖰ( ¯ᒡ̱¯ )ᖳ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1007",
+      "text": "ᜊ̆ ̆ ᶻ ᶻ ᶻ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1008",
+      "text": "ᜊ̊ ̊",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1009",
+      "text": "ᜊ͛ ͛",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1010",
+      "text": "ᜊ⃰ ⃰",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1011",
+      "text": "ᝪᨓᝪ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1012",
+      "text": "ᡣ ︠ 𓈒. .𓈒 ︡𐑠",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1013",
+      "text": "ᵋ₍⚬ɷ⚬₎ᵌ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1014",
+      "text": "ᵒ̌ ᴥ ᵒ̌",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1015",
+      "text": "ᶠⁱᴳʰᵀᵎᵎ ٩(,,•ω•,,)و⚑⁎∗",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1016",
+      "text": "ὃ⍜ὅ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1017",
+      "text": "·ࡇ·",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1018",
+      "text": "꜀(  ꜆-ࡇ-)꜆",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1019",
+      "text": "• ⊹ * ˚ \\(’-’\\) (/’-’)/ \\(’-’\\) (/’-’)/ ˚ * ⊹ •",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1020",
+      "text": "•ɞ•",
+      "tags": [
+        "other",
+        "wings"
+      ]
+    },
+    {
+      "id": "other_1021",
+      "text": "•̅ ̫•̅.",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1022",
+      "text": "•ө•",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1023",
+      "text": "•ܫ•",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1024",
+      "text": "•ू(ᵒ̴̶̷ωᵒ̴̶̷*•ू)  )੭ु⁾",
+      "tags": [
+        "other",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "other_1025",
+      "text": "•ಳ•ಣ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1026",
+      "text": "•︠_•︡",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1027",
+      "text": "•︠ᴥ•︡",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1028",
+      "text": "୨꒰ +.°  °.+ ꒱୧",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1029",
+      "text": "‾\\( ´ ° ʖ̫° )/‾",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1030",
+      "text": "⁎●᷄⩊●᷅⁎",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1031",
+      "text": "⁽ •˗•⁾",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1032",
+      "text": "⁽͑ʺˊ˙̫ˋʺ⁾̉",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1033",
+      "text": "⁽͑ʺ˚˙̫ʿʺ⁾̉ˀ*",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1034",
+      "text": "⁽͑ʺ˚ˠ̫˚ʺ⁾̉",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1035",
+      "text": "⁽͑˙˚̀Ꮉ˚́˙⁾̉",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1036",
+      "text": "⁽՞•･•՞⁾",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1037",
+      "text": "₊·*◟(๑꒪꒫꒪๑)◜‧*・₊.",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1038",
+      "text": "₊·*◟(⌯ˇ - ˇ⌯)◜‧*",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1039",
+      "text": "₊·*◟(⌯ˇ ɞ ˇ⌯)◜‧*",
+      "tags": [
+        "other",
+        "wings"
+      ]
+    },
+    {
+      "id": "other_1040",
+      "text": "₊·*◟(⌯ˇ- ˇ⌯)◜‧*・",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1041",
+      "text": "₍ ᭼˓˳᭼ ₎",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1042",
+      "text": "₍ ⺣̤̱ ₎⸝ | 𓂂𓏸",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1043",
+      "text": "₍˄·͈༝·͈*˄₎◞ ̑̑",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1044",
+      "text": "₍˄·͈༝·͈˄₍˄·͈༝·͈˄( ͒ ु•·̫• ू ͒)˄·͈༝·͈˄₎˄·͈༝·͈˄₎",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1045",
+      "text": "₍˄·͈༝·͈˄₎◞ ̑̑ೃ࿔",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1046",
+      "text": "₍˄⌓⃘ ˳̫̬ ⌓⃘˄₎ค˒˒",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1047",
+      "text": "₍՞-.-՞₎˖ ࣪⊹ ִֶָ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1048",
+      "text": "₍՞･•･՞₎",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1049",
+      "text": "₍ᵔ๑・ᴥ・๑ᵔ₎",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1050",
+      "text": "₍⸍⸌̣ʷ̣̫⸍̣⸌₎",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1051",
+      "text": "∑(°口°๑)❢❢",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1052",
+      "text": "∑(๑º口º๑)!!",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1053",
+      "text": "≡(:D)┿━<",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1054",
+      "text": "⋅˚₊‧ଳ ‧₊˚ ⋅",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1055",
+      "text": "⋋(‘Θ’◍)⋌ :.。✯*",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1056",
+      "text": "⋛⋋(・ꃪ・)⋌⋚",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1057",
+      "text": "⌒•_•⌒",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1058",
+      "text": "⍣⃝",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1059",
+      "text": "⍥⃝",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1060",
+      "text": "⍨⃝",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1061",
+      "text": "⍩⃝",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1062",
+      "text": "⍩⃝⃜",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1063",
+      "text": "⎛⎝.⎛° ㅅ°⎞.⎠⎞",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1064",
+      "text": "⎝ ﾟ､ ｡⎞",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1065",
+      "text": "└[∵┌]└[ ∵ ]┘[┐∵]┘",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1066",
+      "text": "╭(.-.╭    )╮",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1067",
+      "text": "╭(`• •´)╮",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1068",
+      "text": "╭(°ㅂ°`)╮",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1069",
+      "text": "╰໒( ͡ຈ ᴥ ຈ͡ )७╯",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1070",
+      "text": "╰⋃╯ლ(´ڡ`ლ)",
+      "tags": [
+        "other",
+        "tongue-out"
+      ]
+    },
+    {
+      "id": "other_1071",
+      "text": "●ᴥ●",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1072",
+      "text": "◔_◔",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1073",
+      "text": "◕ܫ◕",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1074",
+      "text": "◦︎°˚\\☺︎/˚°◦︎",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1075",
+      "text": "⚆ɞ⚆",
+      "tags": [
+        "other",
+        "wings"
+      ]
+    },
+    {
+      "id": "other_1076",
+      "text": "⚆₀̑⚆",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1077",
+      "text": "⚯̫",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1078",
+      "text": "✌(‘ω’)✌",
+      "tags": [
+        "other",
+        "peace-sign"
+      ]
+    },
+    {
+      "id": "other_1079",
+      "text": "✌︎( ˊ̱˂˃ˋ̱ )✌︎",
+      "tags": [
+        "other",
+        "peace-sign"
+      ]
+    },
+    {
+      "id": "other_1080",
+      "text": "✌︎(''✌︎ )",
+      "tags": [
+        "other",
+        "peace-sign"
+      ]
+    },
+    {
+      "id": "other_1081",
+      "text": "✘ࡇ✘",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1082",
+      "text": "✘Ⱉ✘",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1083",
+      "text": "✬̴⃛꒰⁍̴ꈊ ॢ⁍̴⌯꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1084",
+      "text": "✯⸜(ّᶿ̷ധّᶿ̷)⸝✯",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1085",
+      "text": "✰~६›ᴥ‹३",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1086",
+      "text": "❛ ڡ ❛",
+      "tags": [
+        "other",
+        "tongue-out"
+      ]
+    },
+    {
+      "id": "other_1087",
+      "text": "❛ͬ˓˷❛ͬ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1088",
+      "text": "⤜(꘠.꘠)⤏",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1089",
+      "text": "⧹╲⎝⧹༼◕ﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞo ◕ ༽⧸⎠╱⧸",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1090",
+      "text": "⪩. .⪨",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1091",
+      "text": "⸂⸂⸜(ೆ௰ೆ๑)⸝⸃⸃",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1092",
+      "text": "⸜(ؔᶿധؔᶿ)⸝",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1093",
+      "text": "⸜(ᶿ᷇ധᶿ᷆)⸝",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1094",
+      "text": "⸜(｡•ω•｡)⸝",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1095",
+      "text": "⸜⸜•ࡇ•⸜⸜",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1096",
+      "text": "⸝( ˘ω˘ )⸜",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1097",
+      "text": "⺣̤̥",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1098",
+      "text": "⺣̤̱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1099",
+      "text": "⺣̤̻",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1100",
+      "text": "⺣͈̥",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1101",
+      "text": "⺣͈̻",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1102",
+      "text": "。°。°。个o(-ω-｡)ﾟ。°。°。",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1103",
+      "text": "〜( ε¦) 0",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1104",
+      "text": "〣(º⊿ º) 〣",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1105",
+      "text": "・ˇꃪˇ・",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1106",
+      "text": "・̑.・̑",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1107",
+      "text": "ヽ(๑╹ڡ╹๑)ﾉ",
+      "tags": [
+        "other",
+        "tongue-out"
+      ]
+    },
+    {
+      "id": "other_1108",
+      "text": "ヽ`､ヽ`☂o(･ω･｡)ヽ`､ヽ`",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1109",
+      "text": "ヾ((●＞□＜)ﾉ*:..｡o○ＳＯЯЯЧ○o。..:*ヽ(＞□＜●))ﾉｼ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1110",
+      "text": "ヾ(⁰̤̑ ₀̑ ⁰̤̑)ノ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1111",
+      "text": "ヾ(⌒(_*'ω'*)_",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1112",
+      "text": "ヾ(🧡╹╹☪︎)ﾉ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1113",
+      "text": "ㆁ.ㆁ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1114",
+      "text": "乀(ˉεˉ乀)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1115",
+      "text": "乁[ ◕ ᴥ ◕ ]ㄏ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1116",
+      "text": "ꀯ(‴ꑒ᷅⺫ꑒ᷄)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1117",
+      "text": "ꂶ_ꂶ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1118",
+      "text": "ꆭ㐃(͛꒪͒ধृ꒪͒ॢ )͛↝꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1119",
+      "text": "ꉺ0ꉺ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1120",
+      "text": "꒰ *๑•ૅʖ̫•́๑꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1121",
+      "text": "꒰ ´｡• ༝ •｡` ꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1122",
+      "text": "꒰ ु•̫•̫ ु꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1123",
+      "text": "꒰ ꒡⌓꒡꒱ᏩɵɵᎴ ɳɩɠɧ✟",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1124",
+      "text": "꒰ ꒪⌑꒪꒱˖ꂚ*ᵎ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1125",
+      "text": "꒰ ꗭ ꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1126",
+      "text": "꒰(ू•‧̫•ू )꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1127",
+      "text": "꒰(๑´•.̫•`๑)꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1128",
+      "text": "꒰°͈ ᵋ °͈ ꒱↝",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1129",
+      "text": "꒰˵• ﻌ •˵꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1130",
+      "text": "꒰๑ ̇̅ ॄ ̇̅๑꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1131",
+      "text": "꒰๑• ˳̫̬•๑꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1132",
+      "text": "꒰๑•௰•๑꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1133",
+      "text": "꒰๑꒪ɷ꒪꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1134",
+      "text": "꒰•ི̫͡ુ•ྀૂ꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1135",
+      "text": "꒰⁎×﹏×⁎꒱՞༘✡",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1136",
+      "text": "꒰⌯͒•·̫•⌯͒꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1137",
+      "text": "꒰⌯͒•ɷ•⌯͒꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1138",
+      "text": "꒰⍨꒱ ༘*",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1139",
+      "text": "꒰⑅ˊ͈ ˙̫ ˋ͈⑅꒱",
+      "tags": [
+        "other",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "other_1140",
+      "text": "꒰●꒡ ̫ ꒡●꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1141",
+      "text": "꒰✘Д✘◍꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1142",
+      "text": "꒰꒪꒫꒪⌯꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1143",
+      "text": "꒰𐔌 ͡ ( ͈ •࿀• ͈)͡ 𐦯꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1144",
+      "text": "꒰｡𓊓 ˕ 𓊓｡꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1145",
+      "text": "꒰･᷄ु௰･᷅ू꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1146",
+      "text": "ꔛʚ🧸ྀིɞ",
+      "tags": [
+        "other",
+        "wings"
+      ]
+    },
+    {
+      "id": "other_1147",
+      "text": "ꔷɵꔷ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1148",
+      "text": "ꗯ̤",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1149",
+      "text": "ꗯ̤̥",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1150",
+      "text": "ꗯ̤̫",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1151",
+      "text": "ꗯ̤̫͚",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1152",
+      "text": "ꗯ̤̯",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1153",
+      "text": "ꗯ̤̱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1154",
+      "text": "ꗯ̤̻",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1155",
+      "text": "ꗯ͈̥",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1156",
+      "text": "ꗯ͈̫",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1157",
+      "text": "ꗯ͈̫͚",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1158",
+      "text": "ꗯ͈̯",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1159",
+      "text": "ꗯ͈̱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1160",
+      "text": "ꗯ͈̻",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1161",
+      "text": "꜀(｡௰｡ ꜆)꜄",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1162",
+      "text": "꩜ ̫ ꩜",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1163",
+      "text": "ꪔ̤",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1164",
+      "text": "ꪔ̤̥",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1165",
+      "text": "ꪔ̤̫",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1166",
+      "text": "ꪔ̤̫͚",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1167",
+      "text": "ꪔ̤̯",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1168",
+      "text": "ꪔ̤̱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1169",
+      "text": "ꪔ̤̻",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1170",
+      "text": "ꪔ͈̥",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1171",
+      "text": "ꪔ͈̫",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1172",
+      "text": "ꪔ͈̫͚",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1173",
+      "text": "ꪔ͈̯",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1174",
+      "text": "ꪔ͈̱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1175",
+      "text": "ꪔ͈̻",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1176",
+      "text": "𐔌՞･·･՞𐦯",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1177",
+      "text": "𓁹𓂏𓁹",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1178",
+      "text": "（´-`）.｡oO（）",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1179",
+      "text": "（·×·）",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1180",
+      "text": "（｡•̀_ ູ॒•́ ｡)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1181",
+      "text": "＿〆(。。)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1182",
+      "text": "＿ﾉ乙(､ﾝ､)＿",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1183",
+      "text": "｡('-'｡)(｡'-')｡",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1184",
+      "text": "｡*ﾟ+.*.｡(っ ᐛ )っ✂╰⋃╯",
+      "tags": [
+        "hug",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1185",
+      "text": "｡.ﾟ+:((ヾ(｡･ω･)ｼ)).:ﾟ+｡",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1186",
+      "text": "｡｡｡\"8-(*o･ω･)o",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1187",
+      "text": "･*･:≡(　ε:)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1188",
+      "text": "･:*+.(( °ω° ))/.:+",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1189",
+      "text": "･:*三( o'ω')o",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1190",
+      "text": "･ั﹏･ั",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1191",
+      "text": "ﾍ(￣ー￣)ﾉ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1192",
+      "text": "๏_๏",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1193",
+      "text": "[░░░░░░░░░░] 0%",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1194",
+      "text": "(⁎छ˼̲̮छ) ި ʕᦏ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1195",
+      "text": "ヽ( ຶ▮ ຶ)ﾉ!!!",
+      "tags": [
+        "mock",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1196",
+      "text": "(๑ ऀืົཽ₍₍ළ₎₎ ऀืົཽ)✧",
+      "tags": [
+        "dancing",
+        "mock",
+        "other",
+        "star"
+      ]
+    },
+    {
+      "id": "other_1197",
+      "text": "(☝΄◞ิ۝◟ิ‵)☝",
+      "tags": [
+        "mock",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1198",
+      "text": "(‿ˠ‿)",
+      "tags": [
+        "mock",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1199",
+      "text": "˓˓(‿◟̩ ͜ )˒˒",
+      "tags": [
+        "mock",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1200",
+      "text": "(₍ˀ˟͈͈͈᷄ළ˟͈͈͈᷅ˁ₎)",
+      "tags": [
+        "mock",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1201",
+      "text": "(ּơ̑ළּơ̑)",
+      "tags": [
+        "mock",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1202",
+      "text": "⧹╲⎝⧹༼◕ ͜ﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞﱞo.◕ ༽⧸⎠╱⧸",
+      "tags": [
+        "mock",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1203",
+      "text": "¯\\(ºдಠ)/¯",
+      "tags": [
+        "mock",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1204",
+      "text": "(๑˙灬˙ ๑)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1205",
+      "text": "( ˇ෴ˇ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1206",
+      "text": "( ´෴` )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1207",
+      "text": "(  ˭෴˭ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1208",
+      "text": "(*ˊ⺣̮ˋ)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1209",
+      "text": "(´┏_┓｀)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1210",
+      "text": "(๑⃙⃘･灬･๑⃙⃘)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1211",
+      "text": "(ง ๑º灬º๑)ว",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1212",
+      "text": "(　´͈灬`͈　)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1213",
+      "text": "(⌒,_ゝ⌒)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1214",
+      "text": "(・灬・)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1215",
+      "text": "( ˙灬˙ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1216",
+      "text": "(´•灬•‘)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1217",
+      "text": "ε٩ (๑> 灬 <)۶з",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1218",
+      "text": "(´-灬-‘)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1219",
+      "text": "(๑´灬`๑)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1220",
+      "text": "٩(๑`灬´๑)۶",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1221",
+      "text": "(•̅灬•̅ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1222",
+      "text": "(๑ơ 灬 ơ)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1223",
+      "text": "(ง •̀灬•́)ง",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1224",
+      "text": "˖ ꒰͡ ͜ ï ͜ ͡꒱ ⁺",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1225",
+      "text": "( ∴ɞ̴̶̷ ɞ̴̶̷∴ )",
+      "tags": [
+        "other",
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "other_1226",
+      "text": "( ⁼̴̶̤̀ω⁼̴̶̤́ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1227",
+      "text": "◍‿̑̈◍",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1228",
+      "text": "◜( _ᗝ_)◝ ⤵︎⤵︎⤵︎",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1229",
+      "text": "---==三( ╰ .-. )╯",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1230",
+      "text": "꒰( ︡’︡ᴥ’︠ )꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1231",
+      "text": "૮(’︡ᴥ’︠ )ა",
+      "tags": [
+        "animal",
+        "dog",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1232",
+      "text": "૮₍ •̅ ᴥ •̅ ₎ა",
+      "tags": [
+        "animal",
+        "dog",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1233",
+      "text": "∧( ◔ᴗ◔ )∧",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1234",
+      "text": "^ᶘ◕ᴗ◕ᶅ^",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1235",
+      "text": "🤜🏻⋆͛🤛🏻",
+      "tags": [
+        "flower",
+        "music",
+        "other",
+        "star"
+      ]
+    },
+    {
+      "id": "other_1236",
+      "text": "🙆🏻 ̖́-",
+      "tags": [
+        "flower",
+        "love",
+        "music",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1237",
+      "text": "🕊  ͗ ͗〰︎︎♡",
+      "tags": [
+        "flower",
+        "love",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1238",
+      "text": "‹‹\\(　-᷄ ᴗ -᷅ )/››‹‹\\( 　 )/››‹‹\\(　-᷄ ᴗ -᷅ )/››",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1239",
+      "text": "(⸝⸝ꇐꇐ)(ꇐꇐ⸝⸝)(⸝⸝ꇐꇐ)(ꇐꇐ⸝⸝)",
+      "tags": [
+        "blush",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1240",
+      "text": "❓꒪꒫꒪)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1241",
+      "text": "(꜆🔎ω･´ )",
+      "tags": [
+        "flower",
+        "love",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1242",
+      "text": "🍒( •̅ · •̅ 🍒 )",
+      "tags": [
+        "flower",
+        "music",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1243",
+      "text": "( '-' )- ̗̀🤝 ̖́-( '-' )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1244",
+      "text": "|ᐐ)ﾉ⌒🎲",
+      "tags": [
+        "flower",
+        "music",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1245",
+      "text": "🦀⸜( ¯⌓¯ )⸝🦀",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1246",
+      "text": "(つ🕶)",
+      "tags": [
+        "flower",
+        "love",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1247",
+      "text": "∩︎`･◇︎･)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1248",
+      "text": "🤜- ̗̀✨ ̖́-🤛",
+      "tags": [
+        "other",
+        "star"
+      ]
+    },
+    {
+      "id": "other_1249",
+      "text": "/[◉\"]＼_・)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1250",
+      "text": "L👀K !",
+      "tags": [
+        "flower",
+        "love",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1251",
+      "text": "(‧⃘︠˾ͨ̅‧⃘︡˒᷅̈́)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1252",
+      "text": "(⸅᷇˾ͨ⸅᷆ ˡ᷅ͮ˒)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1253",
+      "text": "((̵̵́ ̆͒͟˚̩̭ ̆͒)̵̵̀)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1254",
+      "text": "〈⸅̨᷇͞͞ˬ̵̮̑̉⸅̮̖᷆͵̸ͥ͛˒ͥͥ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1255",
+      "text": "ˡ̩˙̮̑͞͡˓̱ͯ˙̮̑͜ˉ̀ᵓ̗ͮ̕",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1256",
+      "text": "ˡ̗͐͐͟ˋ̨̮̑͞͞ˊ̮̑͜ʹ̍ᵓ̗ͥ”.",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1257",
+      "text": "˱ˏ́ˡ̩̀ʰ᷆͡͡˓̬ˡ̀͜ʰ᷆ᵓ̗̀̕ˎ̀˲",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1258",
+      "text": "ໂ‧‧᪲ ໃ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1259",
+      "text": "Ɛ( ◕ _· ◕)3",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1260",
+      "text": "🏍³₃ ³₃ ³₃ ³₃ ³₃ ³₃",
+      "tags": [
+        "flower",
+        "kiss",
+        "music",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1261",
+      "text": "Σp📷ω･´)",
+      "tags": [
+        "flower",
+        "love",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1262",
+      "text": "૮₍⸝⸝ •︡ .̫ •︠ ⸝⸝₎ა",
+      "tags": [
+        "animal",
+        "blush",
+        "dog",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1263",
+      "text": "👉🏻( ¯-¯  )👈🏻",
+      "tags": [
+        "flower",
+        "love",
+        "music",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1264",
+      "text": "𖠚ᐝ⚯̫",
+      "tags": [
+        "flower",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1265",
+      "text": "ᕲ(˳⊙̿͆˳)ᕳ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1266",
+      "text": "Ϟ(๑• .̫ •๑)∩",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1267",
+      "text": "⟆͟ ͠ ‧͟ ᐧ 𑁤=͟͟͞͞◓⃙",
+      "tags": [
+        "other",
+        "running"
+      ]
+    },
+    {
+      "id": "other_1268",
+      "text": "⟆͟ ͠ ･͟･𑁤",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1269",
+      "text": "⟆͟ ͠･-･𑁤",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1270",
+      "text": "⟆͟ ͠･~･𑁤",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1271",
+      "text": "⟆͟ ͠･֊･𑁤",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1272",
+      "text": "⟆͟ ͠･࿀･𑁤",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1273",
+      "text": "⟆͟ ͠･𖥦･𑁤",
+      "tags": [
+        "flower",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1274",
+      "text": "ʃ ͟ᴑ̈ꓩ̲ᯆ̈͟𐑐̯ ᴑ̈ ͟ʅ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1275",
+      "text": "ꓩ̲ᯆ̈͟𐑐̯",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1276",
+      "text": "ꓩ̲ᯆ̈ࠜ͟𐑐̯",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1277",
+      "text": "᧗( ࠖ• ͝𐄂͝•)࠙ ͜ෆ",
+      "tags": [
+        "love",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1278",
+      "text": "᧗( ࠖ• ͝༝ ﬞ• ࠙) ͜ ෆ",
+      "tags": [
+        "love",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1279",
+      "text": "✯⌁͛(⚫︎◕  ‧̫ ◕⚫︎)⚡︎✰◓",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1280",
+      "text": "✰⌁͛ ⚫︎◕̀  ‧̫ ◕)⊃=͟͟͞͞◓",
+      "tags": [
+        "other",
+        "running"
+      ]
+    },
+    {
+      "id": "other_1281",
+      "text": "𐭜₍ ₍⸍௦ ࠦᴼ𖥦ྀᴼ꛰₎௦₎𐭂",
+      "tags": [
+        "flower",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1282",
+      "text": "ථ｡｡ᱬ̼₍  ࠦ ᐞ̀ᢐᐞ ࠦ₎ᱬ̤",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1283",
+      "text": "ᝯ◂▽ࠫ ࠦ‘֊‘ ࠫ▾ಎ♡♡♡➹",
+      "tags": [
+        "love",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1284",
+      "text": "ࠩ⟅⟆ࠫ⍬̇ ࠛ ̣⍬̇⟅ࠫ𐨡ꗯ⑅",
+      "tags": [
+        "other",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "other_1285",
+      "text": "♡ ࠖ꒳ّ⸌⟅̀⍬̊͡ ․̫ ⍬̊₎ ̸⁽ꕀ⁾⑅ꗯ",
+      "tags": [
+        "love",
+        "other",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "other_1286",
+      "text": "⟅  ⁽ ࠦമ̀⃐ ͜ മ ࠦ⁾",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1287",
+      "text": "๛ ࠛ𐑟ര̤̀ ര ࠛ₎ 𐬰ᝐ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1288",
+      "text": "𐒨✧മ ᷈ᱹ̮മ✧𐒧⚡︎",
+      "tags": [
+        "other",
+        "star"
+      ]
+    },
+    {
+      "id": "other_1289",
+      "text": "➷❤︎ ৻𐬰՝ࠦම꤮ི̮ම৻՛ࠦ𐬦",
+      "tags": [
+        "love",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1290",
+      "text": "♪ ( ࠦ ◕⃝ত̮◕⃝)̚꜆ꁸ✧~♫",
+      "tags": [
+        "music",
+        "other",
+        "star"
+      ]
+    },
+    {
+      "id": "other_1291",
+      "text": "☪︎ ◀︎  ̥𐄀৩̫𐄀 ̥▶︎ ❣︎",
+      "tags": [
+        "love",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1292",
+      "text": "⟅𐬦 ᐠࠦ𐑟॓ ᧐̷ ᷈․̫᧐̷́₎ࠥᐟࠦฅ",
+      "tags": [
+        "animal",
+        "cat",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1293",
+      "text": "⟅༽ᐠࠦ₍̀ ◕ ᷈․̫◕́₎ࠥᐟࠦฅ",
+      "tags": [
+        "animal",
+        "cat",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1294",
+      "text": "₍͝ ⊹⌑⊹ ͝₎",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1295",
+      "text": "⁽ꪜ⎰മ ̮മ𐬦☘︎",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1296",
+      "text": "⚡︎ ꒗₀ᐧ֢֢֢ᐧ֢ ₀ᝂ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1297",
+      "text": "◓ ᦈᏋ ︠ ᴗ̈ ꣓ɞ ௦✧",
+      "tags": [
+        "other",
+        "star",
+        "wings"
+      ]
+    },
+    {
+      "id": "other_1298",
+      "text": "⌁  𐑿₍៰ ̮ ࠦ៰₎⚡︎    ͛⚡︎",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1299",
+      "text": "✿⚘  ੮ ͠ە᯽ᝐ  ❀☘︎",
+      "tags": [
+        "flower",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1300",
+      "text": "꣐ ͡(𐤈◡𐤈) ͡꣐",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1301",
+      "text": "੬՞૦؂̇૦՞꒱",
+      "tags": [
+        "other",
+        "tongue-out"
+      ]
+    },
+    {
+      "id": "other_1302",
+      "text": "૮ᓯ૦؂̇૦ᓭ১",
+      "tags": [
+        "animal",
+        "dog",
+        "other",
+        "tongue-out"
+      ]
+    },
+    {
+      "id": "other_1303",
+      "text": "⁽ˁ꛰₍൦ອ꤮̣̮͝͡ອ͐൦₎ˀ꛰⁾   ⚡︎",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1304",
+      "text": "⁽⁹꛰₍൦◕꤮̣̮͝͡◕࠙൦₎⁹꛰⁾⚡︎",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1305",
+      "text": "𐭜ര͠₋̫॒ര︣ꙻ︡ᵌ⁾ꪑ ം𐰗",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1306",
+      "text": "꣓˂̂꛰ᥑ ᷉ ̫̇ᥑ˃̂꛰꣖ ٭ஐ𖧧",
+      "tags": [
+        "flower",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1307",
+      "text": "𐒨꒱⁾◕ͦ꤮̥̭◕ͦ⁽꒰𐒧",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1308",
+      "text": "(•̴̑.̶̥•̴̑ (•̥̑.̮•̥̑) •̴̑.̶̥•̴̑)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1309",
+      "text": "('､. )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1310",
+      "text": "[´• ⩌ •`]",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1311",
+      "text": "ε=▃|¯|o",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1312",
+      "text": "✌( ˊ̱˂˃ˋ̱ )✌",
+      "tags": [
+        "other",
+        "peace-sign"
+      ]
+    },
+    {
+      "id": "other_1313",
+      "text": "(￣y▽￣)╭",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1314",
+      "text": "(°͈꒳°͈  =͟͟͞͞)≡:*・.*",
+      "tags": [
+        "other",
+        "running"
+      ]
+    },
+    {
+      "id": "other_1315",
+      "text": "█▇▆▅▃▂▁ԅ(ㅇㅅㅇԅ)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1316",
+      "text": "(•̑っ•̑)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1317",
+      "text": "(•̑っ̣•̑)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1318",
+      "text": "(•̑っ̲•̑)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1319",
+      "text": "(•̑っ̫•̑)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1320",
+      "text": "(•̑っ̮•̑)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1321",
+      "text": "(•̑っ̯•̑)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1322",
+      "text": "(•̑っ͓•̑)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1323",
+      "text": "ฅ-᷅ ʷ̣̫-᷄ฅ",
+      "tags": [
+        "animal",
+        "cat",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1324",
+      "text": "ฅ^.ʷ̣̫.^ฅ",
+      "tags": [
+        "animal",
+        "cat",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1325",
+      "text": "ʕ ֊ ʷ̣̫ ֊ʔ☽⋰",
+      "tags": [
+        "animal",
+        "bear",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1326",
+      "text": "(.◜◡◝)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1327",
+      "text": "ƪ(•̃͡ε•̃͡)∫ʃ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1328",
+      "text": "｡･*･:≡(　ε:)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1329",
+      "text": "(๑>؂•̀๑)✌",
+      "tags": [
+        "other",
+        "peace-sign",
+        "tongue-out"
+      ]
+    },
+    {
+      "id": "other_1330",
+      "text": "(๑>؂<๑)۶",
+      "tags": [
+        "other",
+        "tongue-out"
+      ]
+    },
+    {
+      "id": "other_1331",
+      "text": "(๑• . •๑)?",
+      "tags": [
+        "other",
+        "question"
+      ]
+    },
+    {
+      "id": "other_1332",
+      "text": "◟(ˊ꒵ˋ∗)◜∗.♪",
+      "tags": [
+        "music",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1333",
+      "text": "( ◜ᴗ◝)و",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1334",
+      "text": "(◍•ᗜ•́)✧",
+      "tags": [
+        "other",
+        "star"
+      ]
+    },
+    {
+      "id": "other_1335",
+      "text": "(ง⁎˃ ᵕ ˂ )ง⁾⁾",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1336",
+      "text": "ﾊ━٩(*´∀`*)۶━ｲ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1337",
+      "text": "(⋈・o・)",
+      "tags": [
+        "other",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "other_1338",
+      "text": "( ᐢ˙꒳˙ᐢ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1339",
+      "text": "◝(⑅•ᴗ•⑅)◜..°♡",
+      "tags": [
+        "love",
+        "other",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "other_1340",
+      "text": "٩(´꒳`)۶",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1341",
+      "text": "(*˙︶˙*)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1342",
+      "text": "(´ •̥  ̫ •̥ ` )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1343",
+      "text": "(υ´•̥ ﻌ •̥`υ)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1344",
+      "text": "(●'ᴗ'σ)σணღ*",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1345",
+      "text": "(,,•́ω ก̀,,)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1346",
+      "text": "୧(`•ω•´)୨⚑",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1347",
+      "text": "( ›_‹ )♡",
+      "tags": [
+        "love",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1348",
+      "text": "୧( \"̮ )୨✧",
+      "tags": [
+        "other",
+        "star"
+      ]
+    },
+    {
+      "id": "other_1349",
+      "text": "٩(･ิᴗ･ิ๑)۶",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1350",
+      "text": "ɿ(｡･ɜ･)ɾ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1351",
+      "text": "ᕕ(´◓ω◔)ᕗ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1352",
+      "text": "₍ᐢ..ᐢ₎♡̷",
+      "tags": [
+        "animal",
+        "love",
+        "other",
+        "rabbit"
+      ]
+    },
+    {
+      "id": "other_1353",
+      "text": "•᷄⌓•᷅",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1354",
+      "text": "っ❛ᴗ❛c)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1355",
+      "text": "( ͒_̇ ͒ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1356",
+      "text": "( ͒_̈ ͒ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1357",
+      "text": "( ͒_̉ ͒ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1358",
+      "text": "( ͒_̊ ͒ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1359",
+      "text": "( ͒_̌ ͒ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1360",
+      "text": "( ͒_̎ ͒ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1361",
+      "text": "( ͒_̒ ͒ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1362",
+      "text": "( ͒_̓ ͒ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1363",
+      "text": "(  ͒_̕ ͒)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1364",
+      "text": "\\( ॑꒳ ॑ \\三/ ॑꒳ ॑)/",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1365",
+      "text": "(๑´oั ₃oั๑)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1366",
+      "text": "(。 •ω -)ε・ ｡)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1367",
+      "text": "(⑅๑╹ڡ╹)",
+      "tags": [
+        "other",
+        "ribbon",
+        "tongue-out"
+      ]
+    },
+    {
+      "id": "other_1368",
+      "text": "⁽˙³˙⁾◟( ˘•ω•˘ )◞⁽˙³˙⁾",
+      "tags": [
+        "kiss",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1369",
+      "text": "(• ε •)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1370",
+      "text": "(⃔ •͈ ꒡ •͈ )⃕つ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1371",
+      "text": "(⚈ ̍̑⚈͜ ̍̑⚈)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1372",
+      "text": "( ⁼̴̤̆｡⁼̴̤̆ )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1373",
+      "text": "(-ι- )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1374",
+      "text": "₍ᵔ˳︬ᵔ₎︬",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1375",
+      "text": "○|￣|_ =3",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1376",
+      "text": "(°▽°๑)– =͟͟͞͞",
+      "tags": [
+        "other",
+        "running"
+      ]
+    },
+    {
+      "id": "other_1377",
+      "text": "(°▽°๑)– =͟͟͞͞ =͟͟͞",
+      "tags": [
+        "other",
+        "running"
+      ]
+    },
+    {
+      "id": "other_1378",
+      "text": "_(:D｣┌)⁼³₌₃",
+      "tags": [
+        "other",
+        "running"
+      ]
+    },
+    {
+      "id": "other_1379",
+      "text": "( ･∀･)つ ＝≡≡ξ)Д`)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1380",
+      "text": "(ʘ͡∀ʘ͡๑)⁼³₌₃ ( ≧ω≦)",
+      "tags": [
+        "other",
+        "running"
+      ]
+    },
+    {
+      "id": "other_1381",
+      "text": "ﾐ・◦・ﾐ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1382",
+      "text": "◟(๑•́ ₃ •̀๑)◞",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1383",
+      "text": "¯\\(°_°)/¯",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1384",
+      "text": "٩⍤⃝و",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1385",
+      "text": "٩⠒̫⃝و",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1386",
+      "text": "٩⍨⃝و",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1387",
+      "text": "٩⍩⃝و",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1388",
+      "text": "»-(¯`·.·´¯)->",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1389",
+      "text": "<-(¯`·.·´¯)-«",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1390",
+      "text": "（๑・౩・๑）",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1391",
+      "text": "੭╹▿╹)੭⁾",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1392",
+      "text": "(❛ ֊ ❛„)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1393",
+      "text": "٩( ö̆ )و",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1394",
+      "text": "꒰꒡ꆚ꒡꒱",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1395",
+      "text": "(⊙.☉)7",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1396",
+      "text": "°ಠಿ●ಠಿ°",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1397",
+      "text": "(•̃͡ ɷ•̃͡)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1398",
+      "text": "(ꉺεꉺ)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1399",
+      "text": "੯•໒꒱",
+      "tags": [
+        "angel",
+        "other",
+        "wings"
+      ]
+    },
+    {
+      "id": "other_1400",
+      "text": "♡੯ᵕू໒꒱",
+      "tags": [
+        "angel",
+        "love",
+        "other",
+        "wings"
+      ]
+    },
+    {
+      "id": "other_1401",
+      "text": "=͟͟͞͞♡ ੯• ໒꒱ Ꮅ”",
+      "tags": [
+        "angel",
+        "love",
+        "other",
+        "running",
+        "wings"
+      ]
+    },
+    {
+      "id": "other_1402",
+      "text": "¸ ੯•́໒꒱ ִֶָ 𖥔 ࣪",
+      "tags": [
+        "angel",
+        "flower",
+        "other",
+        "wings"
+      ]
+    },
+    {
+      "id": "other_1403",
+      "text": "੯ू•́ू ໒꒱⁼³₌₃",
+      "tags": [
+        "angel",
+        "other",
+        "running",
+        "wings"
+      ]
+    },
+    {
+      "id": "other_1404",
+      "text": "˓˓ ⍥⃝⃝ ˒˒",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1405",
+      "text": "ଘ( ˊωˋ )ଓ",
+      "tags": [
+        "other",
+        "wings"
+      ]
+    },
+    {
+      "id": "other_1406",
+      "text": "(๑*ᗜ*)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1407",
+      "text": "Ϟ(๑⚈ ․̫ ⚈๑)⋆",
+      "tags": [
+        "other",
+        "star"
+      ]
+    },
+    {
+      "id": "other_1408",
+      "text": "❀ஐ〰",
+      "tags": [
+        "flower",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1409",
+      "text": "(≖⌣≖)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1410",
+      "text": "(•̪ o •̪)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1411",
+      "text": "\\|°▿▿▿▿°|/",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1412",
+      "text": "(｡≍ฺ‿≍)⚟",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1413",
+      "text": "(‘•.•’)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1414",
+      "text": "◟(˟ε˟ ◟)՞՞",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1415",
+      "text": "(ง° ˆ °)-/̵͇̿̿/’̿’̿ ̿",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1416",
+      "text": "🤘(˙-˙) ̳ ̳ ̳ ̳ ͙ ڪ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1417",
+      "text": "֊ .̫ ֊",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1418",
+      "text": "Ꮚ ֊ .̫ ֊ Ꮚ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1419",
+      "text": "＼_ﾍ(ω｀●)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1420",
+      "text": "＼_ﾍ(ω｀●)/",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1421",
+      "text": "＼_ﾍ(*o*)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1422",
+      "text": "ε(´｡•᎑•`)っ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1423",
+      "text": "( ´•₎•` )",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1424",
+      "text": "(∩｡• ᦍ•｡)っ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1425",
+      "text": "(﹡֦ơ ﻌ ơ֦﹡)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1426",
+      "text": "૮ ᵔ ꈊ ᵔ ა",
+      "tags": [
+        "animal",
+        "dog",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1427",
+      "text": "Ꮚ˘ ꈊ ˘Ꮚ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1428",
+      "text": "꒰(っ˶ᵔ ꈊ ᵔ˶)꒱っ~♡̷",
+      "tags": [
+        "love",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1429",
+      "text": "(((ლ( ͒ • ꈊ • ͒)ლ)))♡",
+      "tags": [
+        "love",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1430",
+      "text": "ᐕ)/ꔪ⁾⁾",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1431",
+      "text": "【・ ˡ̲̮ ・】",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1432",
+      "text": "ଘ(੭˵ᓀ◡ᓂ˵)੭ c(˵ㅇ◡ㅇ˵c )ଓ",
+      "tags": [
+        "other",
+        "wings"
+      ]
+    },
+    {
+      "id": "other_1433",
+      "text": "( ･◡͐･)’◡͐’)`◡͐´)°◡͐°)^◡͐^)´◡͐`)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1434",
+      "text": "(‘౪’(`౪´(^౪^(´･౪･`)´౪`)°౪°)-౪-)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1435",
+      "text": "⁽ᵕ̈⁾ ̆ ̀⁽ᵕ̈⁾ ́˂⁽ᵕ̈⁾˃˓⁽ᵕ̈⁾˒ ͑⁽ᵕ̈⁾ ͗ ̀⁽ᵕ̈⁾ ͛  ͗ ͗ᵞᵃᵞ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1436",
+      "text": "＼(•̀.̫•)-(•̀.̫•)-(•̀.̫•)／",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1437",
+      "text": "＼(⑅•̀.̫•)-(⑅•̀.̫•)-(⑅•̀.̫•)／",
+      "tags": [
+        "other",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "other_1438",
+      "text": "˹⁽ˆ˹⁽ˆ⁰˹⁽ˆ⁰ˆ˹⁽ˆ⁰ˆ˺ ⁾˺ʾʾʾʾ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1439",
+      "text": "☝(ツ)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1440",
+      "text": "✌(ツ)",
+      "tags": [
+        "other",
+        "peace-sign"
+      ]
+    },
+    {
+      "id": "other_1441",
+      "text": "[̲̅$̲̅(ツ)$̲̅]",
+      "tags": [
+        "money",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1442",
+      "text": "(ツ)╭∩╮",
+      "tags": [
+        "middle-finger",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1443",
+      "text": "ತ ⌔̫ ತ",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1444",
+      "text": "⋆ඹ͈⌔ඹ͈⋆",
+      "tags": [
+        "other",
+        "star"
+      ]
+    },
+    {
+      "id": "other_1445",
+      "text": "（ꉺ▿ꉺ）",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1446",
+      "text": "(⁰▿⁰三⁰▿⁰ ‧̣̥̇)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1447",
+      "text": "🌀﹏🌀つ",
+      "tags": [
+        "flower",
+        "music",
+        "other"
+      ]
+    },
+    {
+      "id": "other_1448",
+      "text": "( ´罒`*)✧\"",
+      "tags": [
+        "other",
+        "star"
+      ]
+    },
+    {
+      "id": "other_1449",
+      "text": "╭( ･ㅂ･ )ﾉ⌒◎",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1450",
+      "text": "( ꑵ _̆ ꑵ`﹡)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "other_1451",
+      "text": "(͒⁎´°࿉°⁎)͒",
+      "tags": [
+        "other"
       ]
     }
   ]

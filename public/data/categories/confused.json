@@ -5,7 +5,7 @@
     "zh-tw": "困惑"
   },
   "preview": "( •᷄ὤ•᷅)？",
-  "lastUpdated": "2026-04-15",
+  "lastUpdated": "2026-12-20",
   "items": [
     {
       "id": "confused_001",
@@ -350,7 +350,1867 @@
     {
       "id": "confused_170",
       "text": "˵ •̀ ل͟ •́ ˵",
-      "tags": ["thinking", "confused"]
+      "tags": ["confused", "thinking"]
+    },
+    {
+      "id": "confused_171",
+      "text": "꩜ ꩜",
+      "tags": ["confused", "dizzy"]
+    },
+    {
+      "id": "confused_172",
+      "text": "(･ิω･ิ)",
+      "tags": ["confused", "thinking"]
+    },
+    {
+      "id": "confused_173",
+      "text": "ゞ( ͡°⍛ ͡°)ゞ",
+      "tags": ["confused", "lenny-face", "scratch"]
+    },
+    {
+      "id": "confused_174",
+      "text": "( ͠° ͟ʖ ͡°)",
+      "tags": ["confused", "displeased", "lenny-face", "serious"]
+    },
+    {
+      "id": "confused_175",
+      "text": "( ꜆ ︓꒳︓ ꜀ )",
+      "tags": ["confused"]
+    },
+    {
+      "id": "confused_176",
+      "text": "(˙˘˙*)?",
+      "tags": ["confused", "question"]
+    },
+    {
+      "id": "confused_177",
+      "text": "( ؕؔʘ̥̥̥̥ ه ؔؕʘ̥̥̥̥ )?",
+      "tags": ["confused", "question"]
+    },
+    {
+      "id": "confused_178",
+      "text": "»ू(͒ˑ•᷄͡ꇵ͒•᷅͒)ू?!",
+      "tags": ["confused", "question"]
+    },
+    {
+      "id": "confused_179",
+      "text": "Σ(‘Д’⁕)ահɑԵ’Տ up !?",
+      "tags": ["confused", "question"]
+    },
+    {
+      "id": "confused_180",
+      "text": "(ㆀ˘･з･˘)ωҺa ƭ？",
+      "tags": ["confused", "question"]
+    },
+    {
+      "id": "confused_181",
+      "text": "( ˙ε . )？",
+      "tags": ["confused", "question"]
+    },
+    {
+      "id": "confused_182",
+      "text": "(๑ಕ̴ _̆ ಕ̴) ﾝ？",
+      "tags": ["confused", "question"]
+    },
+    {
+      "id": "confused_183",
+      "text": "(๑• . •๑)??",
+      "tags": ["confused", "question"]
+    },
+    {
+      "id": "confused_184",
+      "text": "(•ิ_•ิ)?",
+      "tags": ["confused", "question"]
+    },
+    {
+      "id": "confused_185",
+      "text": "(ﾟヘﾟ)？",
+      "tags": ["confused", "question"]
+    },
+    {
+      "id": "confused_186",
+      "text": "??( ˙꒳˙ ≡ ˙꒳˙ )??",
+      "tags": ["confused", "question"]
+    },
+    {
+      "id": "confused_187",
+      "text": "ɿ(｡･ɜ･)ɾⓌⓗⓐⓣ？",
+      "tags": ["confused", "question"]
+    },
+    {
+      "id": "confused_188",
+      "text": "(´ᴗ  ̫  ก`)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_189",
+      "text": "꒰՞𑘭ω𑘭꒱",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_190",
+      "text": "(   ຶ  ຶ- )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_191",
+      "text": "꒰ˆ ܸ𓈒⩌ ﹏ ⩌ 𓈒 ܸˆ⟆੭",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_192",
+      "text": "๏ ⌔̮ ๏",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_193",
+      "text": "⊚▿⊚",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_194",
+      "text": "(°<°)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_195",
+      "text": "(; ˙࿁˙ )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_196",
+      "text": "°ᜊ°;",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_197",
+      "text": "ᵔᵕᵔ꧞",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_198",
+      "text": "(  ⦁֊⦁꧞ )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_199",
+      "text": "₍ 𑁤>‸< ₎𑁤",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_200",
+      "text": "(ᐡ. ̫ .ᐡ )ྀྀ՞՞՞",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_201",
+      "text": "ʕ ; •`ᴥ•´ʔ",
+      "tags": ["animal", "bear", "thinking"]
+    },
+    {
+      "id": "confused_202",
+      "text": "( ¯◡¯٥)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_203",
+      "text": "⦁֊⦁꧞",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_204",
+      "text": "|°―°٥)…。",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_205",
+      "text": "( 𖦹ࡇ𖦹 )՞ ՞",
+      "tags": ["flower", "thinking"]
+    },
+    {
+      "id": "confused_206",
+      "text": "ദ°､｡ ა ?",
+      "tags": ["animal", "dog", "question", "thinking"]
+    },
+    {
+      "id": "confused_207",
+      "text": "꒰°、。กྀི꒱",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_208",
+      "text": "(´⌯  ̫⌯`)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_209",
+      "text": "( > <꧞)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_210",
+      "text": "͈ᴗ̀ ̫ᴗ́ ͈",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_211",
+      "text": "ᗜ ˰ ᗜ꧞",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_212",
+      "text": "꒰՞⸝⸝⸝•́ε•̀⸝⸝⸝՞꒱",
+      "tags": ["blush", "thinking"]
+    },
+    {
+      "id": "confused_213",
+      "text": "͡°ω ͡° )",
+      "tags": ["lenny-face", "thinking"]
+    },
+    {
+      "id": "confused_214",
+      "text": "(๑⃙⃘ •̅_•̅ ๑⃙⃘)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_215",
+      "text": "ヽ(˚､｡)ﾉ",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_216",
+      "text": "(≖ω≖)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_217",
+      "text": "( ≖⃙⃚᷄ ⍘ ≖⃙⃚᷅ )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_218",
+      "text": "(๑ತ_ತ๑)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_219",
+      "text": "(   •̆ .̫•́  )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_220",
+      "text": "(  ･̆⍛･̆)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_221",
+      "text": "(꒪͈ 𖠗 ꒪͈ ∩)💦",
+      "tags": ["flower", "love", "thinking"]
+    },
+    {
+      "id": "confused_222",
+      "text": "(ᐡ⸝⸝ᴗ  ̫ ᴗ⸝⸝ᐡ)",
+      "tags": ["blush", "thinking"]
+    },
+    {
+      "id": "confused_223",
+      "text": "(๑˘ ˘๑)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_224",
+      "text": "(*˘˘*)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_225",
+      "text": "(๑ ˊ͈ ᐞ ˋ͈ )=3",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_226",
+      "text": "( ˘◡˘ )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_227",
+      "text": "໒꒰ྀི⸝⸝≖⃙⃚᷄ . ≖⃙⃚᷅⸝⸝ ꒱ྀི১",
+      "tags": ["blush", "thinking"]
+    },
+    {
+      "id": "confused_228",
+      "text": "( *’ω˘͈ฅ)ฅ`⑅)",
+      "tags": ["animal", "cat", "ribbon", "thinking"]
+    },
+    {
+      "id": "confused_229",
+      "text": "l||l(›ଳдଳ‹)l||l",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_230",
+      "text": "⁝(ᵒ̴̶̷᷄൧̑ ᵒ̴̶̷᷅ )⁝",
+      "tags": ["sparkling-eyes", "thinking"]
+    },
+    {
+      "id": "confused_231",
+      "text": "◝(๑⁺᷄ ·̭ ⁺᷅๑)◞՞",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_232",
+      "text": "(っ´ಐ`⊂ )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_233",
+      "text": ":(っ'ヮ'c):",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_234",
+      "text": "₍₍ (̨̡ ´•̥ ̫ •̥` )̧̢ ₎₎",
+      "tags": ["dancing", "thinking"]
+    },
+    {
+      "id": "confused_235",
+      "text": "( ⸝⸝⸝ʚ̴̶̷̆ ಐʚ̴̶̷̆⸝⸝)♡",
+      "tags": ["blush", "love", "thinking", "wings"]
+    },
+    {
+      "id": "confused_236",
+      "text": "( ˘꒳˘)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_237",
+      "text": "(⸝⸝⸝𑄜 ⤙𑄜)",
+      "tags": ["blush", "thinking"]
+    },
+    {
+      "id": "confused_238",
+      "text": "(  `◟ 、)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_239",
+      "text": "( ᵕ ω ᵕ )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_240",
+      "text": "(*˘-˘*)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_241",
+      "text": "꒰๑˘ ˙̫ ˘๑꒱ ✩⃛",
+      "tags": ["star", "thinking"]
+    },
+    {
+      "id": "confused_242",
+      "text": "сѯ ⩌⩊⩌ѯ",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_243",
+      "text": "(֊⎚ ,⎚)-✧",
+      "tags": ["star", "thinking"]
+    },
+    {
+      "id": "confused_244",
+      "text": "(꧞ 'ᢦ' )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_245",
+      "text": "(꧞ˆᢦˆ)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_246",
+      "text": "\"( ू ・̄ധ・̄ ू  )\"",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_247",
+      "text": "ᴗ̀ ̫ᴗ́ ͈",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_248",
+      "text": "( ՞ ᴗ  ̫ ᴗ՞)\"",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_249",
+      "text": "（ ⚆.⚆）",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_250",
+      "text": "꒰｡-◡-｡꒱",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_251",
+      "text": "๛꜀꒰ ˟⌂˟꜀ ꜆꒱꜆",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_252",
+      "text": "(ᯣᴗᯣ)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_253",
+      "text": "n[◎] ω・｀)●REC",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_254",
+      "text": "( ◡̀⩊◡́)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_255",
+      "text": "(⸝⸝•ˋ _ ˊ•⸝⸝)",
+      "tags": ["blush", "thinking"]
+    },
+    {
+      "id": "confused_256",
+      "text": "(ᐡㆆ⩊ㆆกᐡ)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_257",
+      "text": "(;◕﹏◕;)💦",
+      "tags": ["flower", "love", "thinking"]
+    },
+    {
+      "id": "confused_258",
+      "text": "👉🏻(˚ ˃̣̣̥ ▵ ˂̣̣̥ )꒱👈🏻💧",
+      "tags": ["crying", "flower", "love", "music", "thinking"]
+    },
+    {
+      "id": "confused_259",
+      "text": "₍ᐢ - ̫ - ᐢ₎",
+      "tags": ["animal", "rabbit", "thinking"]
+    },
+    {
+      "id": "confused_260",
+      "text": "(◞ ̫◟)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_261",
+      "text": "(,,°꒫°,,)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_262",
+      "text": "( ֊ ̫ ֊ ) ..",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_263",
+      "text": "₍ᐢ𖦹- ˔ -ᐢ₎",
+      "tags": ["animal", "flower", "rabbit", "thinking"]
+    },
+    {
+      "id": "confused_264",
+      "text": "⁽ˇᐜˇ⁾",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_265",
+      "text": "⁽ˇᵋˇ⁾",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_266",
+      "text": "ᜊ(´･_･`)ᜊ",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_267",
+      "text": "(* ° σ_ °*)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_268",
+      "text": "(￣σ・￣)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_269",
+      "text": "( ˙σ-˙ )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_270",
+      "text": "(  ˙σ_˙  )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_271",
+      "text": "(´σ_｀)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_272",
+      "text": "( ˙σｰ˙ )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_273",
+      "text": "(´σ_` )…( ´д`)σ⌒°",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_274",
+      "text": "(ﾟσ- ﾟ)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_275",
+      "text": "( ﾟ┌･･ ﾟ)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_276",
+      "text": "(*´σЗ`)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_277",
+      "text": "((￣δ・￣)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_278",
+      "text": "(*´σ-｀)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_279",
+      "text": "(*￣σ¨￣)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_280",
+      "text": "(°σω°)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_281",
+      "text": "(･_､･)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_282",
+      "text": "(￣б3￣)⌒.",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_283",
+      "text": "(;• ω •;)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_284",
+      "text": "..(  o ‸ o )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_285",
+      "text": "૮꒰₍  ´  𓂃  `  ₎꒱ა",
+      "tags": ["animal", "dog", "thinking"]
+    },
+    {
+      "id": "confused_286",
+      "text": "(> ᴖ < )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_287",
+      "text": "˙∧˙",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_288",
+      "text": "( ◞ ⌓ ◟ )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_289",
+      "text": "(  ˘> ̫ <。)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_290",
+      "text": "(；’ω’∩)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_291",
+      "text": "( ˙▽˙ ; )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_292",
+      "text": "(´•ω•`; )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_293",
+      "text": "ට ̫ ට՞ ՞",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_294",
+      "text": "(꒪∆꒪;)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_295",
+      "text": "( ˃ ▵ ˂ )՞՞",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_296",
+      "text": "(;°;∀;°;;)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_297",
+      "text": "(•﹏•٥)💦",
+      "tags": ["flower", "love", "thinking"]
+    },
+    {
+      "id": "confused_298",
+      "text": "( •̀ㅁ•́;)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_299",
+      "text": "> – < ՞ ՞",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_300",
+      "text": "(◎-◎;)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_301",
+      "text": "( ºωº; )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_302",
+      "text": "(;>ω<)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_303",
+      "text": "( º^º; )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_304",
+      "text": "(¯꒳¯٥)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_305",
+      "text": "ʕฅ▵ฅˋ ʔ꜆꜄꜆꜄꜆",
+      "tags": ["animal", "bear", "cat", "thinking"]
+    },
+    {
+      "id": "confused_306",
+      "text": "( > ~ < )💦",
+      "tags": ["flower", "love", "thinking"]
+    },
+    {
+      "id": "confused_307",
+      "text": "(¯―¯٥)󾭛",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_308",
+      "text": "(    ᷇ω ᷆ ს )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_309",
+      "text": ";(  ;  -᷄ ω-᷅);",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_310",
+      "text": "(°□°;)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_311",
+      "text": "(^ヮ^；)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_312",
+      "text": "(๑_๑；)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_313",
+      "text": "（> – < ）՞ ՞",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_314",
+      "text": "૮꒰˃ ᗝ ˂꒱ა՞",
+      "tags": ["animal", "dog", "thinking"]
+    },
+    {
+      "id": "confused_315",
+      "text": "(  ; ⎚ω⎚)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_316",
+      "text": "!(꒪ꇴ꒪〣)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_317",
+      "text": "₍՞ ට  ̫ ට;՞₎",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_318",
+      "text": "(꒪ω꒪υ)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_319",
+      "text": "𓄹(  ¨̯ ;)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_320",
+      "text": "֒( ⁻𓎠 ⁻٥)՞ ՞",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_321",
+      "text": ":( ;˙◾︎˙;):꜆꜄꜆꜄꜆",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_322",
+      "text": "U⑉︎ｰ̀  ̫ ｰ́⑉︎U",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_323",
+      "text": "꒰⌗´͈ ᵕ `͈⌗꒱",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_324",
+      "text": "٩(× ×)۶",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_325",
+      "text": "( ´ ⬮  𖥦 ⬮ `)💦",
+      "tags": ["flower", "love", "thinking"]
+    },
+    {
+      "id": "confused_326",
+      "text": "(〃⩌⧿⩌〃)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_327",
+      "text": "𐔌՞◍´ ﹼ `◍՞𐦯",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_328",
+      "text": "(›´_`‹ )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_329",
+      "text": "(」ﾟoﾟ)」<",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_330",
+      "text": "(📞•̅ ·͜· •̅)",
+      "tags": ["flower", "love", "thinking"]
+    },
+    {
+      "id": "confused_331",
+      "text": "⎛𖥚・̄ധ・̄𖥚⎞",
+      "tags": ["flower", "thinking"]
+    },
+    {
+      "id": "confused_332",
+      "text": "₍ᐡ ̳ᴗ  ᴗᐡ₎\"",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_333",
+      "text": "?(꒪͈ ̩ ๐͈ ̀)Ξ( ́๐͈ ̩꒪͈) ?",
+      "tags": ["question", "thinking"]
+    },
+    {
+      "id": "confused_334",
+      "text": "(∩𖣠 𖠗 𖦹∩)",
+      "tags": ["flower", "thinking"]
+    },
+    {
+      "id": "confused_335",
+      "text": "ᐢ⩌⌯⩌ᐢ",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_336",
+      "text": "(≖⩊≖)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_337",
+      "text": "૮꒰ ᴗ.ᴗ ꒱ა",
+      "tags": ["animal", "dog", "thinking"]
+    },
+    {
+      "id": "confused_338",
+      "text": "໒꒰ྀི  • · •  ꒱ྀིა",
+      "tags": ["animal", "dog", "thinking"]
+    },
+    {
+      "id": "confused_339",
+      "text": "໒꒰ྀི ȏ . ȏ  ꒱ྀིა",
+      "tags": ["animal", "dog", "thinking"]
+    },
+    {
+      "id": "confused_340",
+      "text": "໒꒰ྀི  o . o ; ꒱ྀིა",
+      "tags": ["animal", "dog", "thinking"]
+    },
+    {
+      "id": "confused_341",
+      "text": "૮꒰ ◎ ｡◎ ꒱ྀིა",
+      "tags": ["animal", "dog", "thinking"]
+    },
+    {
+      "id": "confused_342",
+      "text": "૮꒰ ‘◉⌓◉’ ꒱ྀིა",
+      "tags": ["animal", "dog", "thinking"]
+    },
+    {
+      "id": "confused_343",
+      "text": "໒꒰ྀི  ´౦ ‸ ౦`  ꒱ྀིა",
+      "tags": ["animal", "dog", "thinking"]
+    },
+    {
+      "id": "confused_344",
+      "text": "૮꒰ ｡. ｡꒱ྀིა",
+      "tags": ["animal", "dog", "thinking"]
+    },
+    {
+      "id": "confused_345",
+      "text": "໒꒰ྀི ౦   ̫ o꒱ྀིა",
+      "tags": ["animal", "dog", "thinking"]
+    },
+    {
+      "id": "confused_346",
+      "text": "໒꒰ྀི ・｡・ ꒱ྀིა",
+      "tags": ["animal", "dog", "thinking"]
+    },
+    {
+      "id": "confused_347",
+      "text": "⚆.̮⚆",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_348",
+      "text": "(◞ ๑⑈௰⑈)◞",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_349",
+      "text": "ꀨଽ(ꍘꍱꁞꍱꍘ)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_350",
+      "text": "(｣ -᷅ ̫̈-᷄ )｣",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_351",
+      "text": ":( '-' ):",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_352",
+      "text": "Σ(⸝⸝⚆╻⚆⸝⸝⸝)",
+      "tags": ["blush", "thinking"]
+    },
+    {
+      "id": "confused_353",
+      "text": "( っ◞‸◟ς)✧",
+      "tags": ["star", "thinking"]
+    },
+    {
+      "id": "confused_354",
+      "text": "(っ´.‸.` ς)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_355",
+      "text": "ϵ( -᷅ ɞ -᷄ ?)϶",
+      "tags": ["question", "thinking", "wings"]
+    },
+    {
+      "id": "confused_356",
+      "text": "(.ᓀ ·̫ ᓂ )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_357",
+      "text": "꒰ ⩌ᴥ⩌ ꒱",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_358",
+      "text": "꒰ঌ^ᓀ𖥦ᓂ^໒꒱",
+      "tags": ["angel", "flower", "thinking", "wings"]
+    },
+    {
+      "id": "confused_359",
+      "text": "⚈₃⚈꧞",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_360",
+      "text": "ʕ⏑-⏑ʔ",
+      "tags": ["animal", "bear", "thinking"]
+    },
+    {
+      "id": "confused_361",
+      "text": "( ᵕ́ ‧̮ ᵕ̀)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_362",
+      "text": "(⩌ᯖ⩌ ᶹ)◞",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_363",
+      "text": "(𓏗˓˳𓏗)ᵎᵎ",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_364",
+      "text": "₍ᵔ-.-ᵔ₎",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_365",
+      "text": "(´◔_◔)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_366",
+      "text": "๛ก( '-'* ก)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_367",
+      "text": "⁽ᵔﻌᵔᶹ⁾",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_368",
+      "text": "( „° ˆ °„ )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_369",
+      "text": "(⁎ᵒ  ̯ᵒ)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_370",
+      "text": "(๑⁰᎔⁰๑)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_371",
+      "text": "(　´◔　⩊　◔ `)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_372",
+      "text": "(๑˙―˙๑)ᝰ. ˖࣪",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_373",
+      "text": "(◜‧̮◝)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_374",
+      "text": "（╹ . ╹）",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_375",
+      "text": "( *¯ﾉᵕ¯*)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_376",
+      "text": "_(:ࡇ」∠)_",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_377",
+      "text": "꜀( ꜆×ࡇ×)꜆⚐",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_378",
+      "text": "(/-᷄ ᴗ -᷅\\ *)💦",
+      "tags": ["flower", "love", "thinking"]
+    },
+    {
+      "id": "confused_379",
+      "text": "( ˙ ° ˙)˙ㅿ˙)˙▫︎˙)˙ ¯ ˙)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_380",
+      "text": "·:·ᯣ////ᯣ·:·",
+      "tags": ["blush", "thinking"]
+    },
+    {
+      "id": "confused_381",
+      "text": "( ᯣ - ᯣ )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_382",
+      "text": "(՞ ¯^¯ ՞)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_383",
+      "text": "ฅ( ͒ᵕ ˑ̫ ᵕ ͒)ฅ",
+      "tags": ["animal", "cat", "thinking"]
+    },
+    {
+      "id": "confused_384",
+      "text": "ς꒰ ´ ତ ˋς ꒱ა",
+      "tags": ["animal", "dog", "thinking"]
+    },
+    {
+      "id": "confused_385",
+      "text": "₍ᐡ〣•̅_•̅ ᐡ₎",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_386",
+      "text": "⌯᷄︎  ̫ ⌯᷅︎",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_387",
+      "text": "૮ ๑´ᯅ`๑ ა",
+      "tags": ["animal", "dog", "thinking"]
+    },
+    {
+      "id": "confused_388",
+      "text": "૮꒰ ˃̵͈᷄ ˂̵͈᷅ ꒱ა!!",
+      "tags": ["animal", "dog", "thinking"]
+    },
+    {
+      "id": "confused_389",
+      "text": "⎛;c*•ヮ•⎞",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_390",
+      "text": "(•̅ ·͜· •̅｡𖠗)",
+      "tags": ["flower", "thinking"]
+    },
+    {
+      "id": "confused_391",
+      "text": "(ˆ꜆ . ̫ . ).ᐟ",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_392",
+      "text": "(ㆆ  ̫ ㆆ )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_393",
+      "text": "( 𓏗 ᴗ 𓏗 ; ))",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_394",
+      "text": "!!!!_̄͞( °ㅁ°⸝⸝ )))_̄͞",
+      "tags": ["blush", "thinking"]
+    },
+    {
+      "id": "confused_395",
+      "text": "- ̗̀(°꒳°υ))",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_396",
+      "text": "꜀( ꜆>ᯅ<)꜆",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_397",
+      "text": "( ⌯᷄ ·̫ ⌯᷅ก )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_398",
+      "text": "ᐢ⩌ ̫ ⩌ᐢ",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_399",
+      "text": "∑᪥ᯝ(ᛧᛧᓀ᎐ᓀᛧᛧ))",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_400",
+      "text": "│˶˙ᯅ˙˶)꜆",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_401",
+      "text": "(⸝⸝⸝╸ . ╺⸝⸝⸝)",
+      "tags": ["blush", "thinking"]
+    },
+    {
+      "id": "confused_402",
+      "text": "(˵¬⤙¬˵\")",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_403",
+      "text": "(,, -᷅ ̫̈-᷄ ,,)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_404",
+      "text": "(ㆆ.ㆆ )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_405",
+      "text": "꒰ঌ(ᐢ ᵒ̴̶̷᷄ 𖥦 ᵒ̴̶̷᷅ ᐢ)໒꒱",
+      "tags": ["angel", "flower", "sparkling-eyes", "thinking", "wings"]
+    },
+    {
+      "id": "confused_406",
+      "text": "(՞-ω-՞)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_407",
+      "text": "˘᪤∽᪤˘",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_408",
+      "text": "(〃•︵•〃)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_409",
+      "text": "ತ_ʖತ",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_410",
+      "text": "( •̄ .̱ •̄ )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_411",
+      "text": "( ˙ε . )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_412",
+      "text": "( ･o˙ )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_413",
+      "text": "(ˉ ˘ ˉ; )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_414",
+      "text": "(｡-_-｡)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_415",
+      "text": "૮₍ .•̄ ·•̄ ₎ა",
+      "tags": ["animal", "dog", "thinking"]
+    },
+    {
+      "id": "confused_416",
+      "text": "(ᵕ—ᴗ—)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_417",
+      "text": "(´ᴗ ·̫ ᴗ`)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_418",
+      "text": "•̆•̥•̑",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_419",
+      "text": "•∘̬•",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_420",
+      "text": "(ఠεఠ)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_421",
+      "text": "( ͡’◟ ͡’)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_422",
+      "text": "₍ ꜆.  ̫.₎.  ̫.꜀ ₎",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_423",
+      "text": "‹( '▿' )›",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_424",
+      "text": "๛(ｰωｰ˘)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_425",
+      "text": "ʅ(‧᎑‧ )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_426",
+      "text": "( ･ิ, _ゝ･ิ)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_427",
+      "text": "(๐•̆ ·̭ •̆๐)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_428",
+      "text": "⁽ ˘ ˑ ˘ ⁾",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_429",
+      "text": "(  ˊ࿁ˋ ) ᐝ",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_430",
+      "text": "(ه’́⌣’̀ه )／(´._.`).。oஇ",
+      "tags": ["crying", "thinking"]
+    },
+    {
+      "id": "confused_431",
+      "text": "( •͙ꄃ̑•͙ຄ̏)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_432",
+      "text": "(ᐡ ᑊ ⱋ ᑊ ᐡ)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_433",
+      "text": "(′⊆′  )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_434",
+      "text": "( •︠ˍ•︡ ƪ )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_435",
+      "text": "×͜×",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_436",
+      "text": "•.̫•",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_437",
+      "text": "𖦹 ˍ 𖦹",
+      "tags": ["flower", "thinking"]
+    },
+    {
+      "id": "confused_438",
+      "text": "( •̀֊•́ ) ̖́-",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_439",
+      "text": "(o˚̑̑̑̑̑ 3˚̑̑̑̑̑ o)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_440",
+      "text": "≖ิᴗ≖ิ",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_441",
+      "text": "(¬_¬)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_442",
+      "text": "ෆ¯ࡇ¯ෆ",
+      "tags": ["love", "thinking"]
+    },
+    {
+      "id": "confused_443",
+      "text": "(-｡-;",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_444",
+      "text": "( מּ,_מּ)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_445",
+      "text": "ಠ , ಥ",
+      "tags": ["crying", "thinking"]
+    },
+    {
+      "id": "confused_446",
+      "text": "⁽་º་⁾",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_447",
+      "text": "(;￢＿￢)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_448",
+      "text": "(´～ヾ)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_449",
+      "text": "( ⁝ื ‸ ⁝ื )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_450",
+      "text": "ᗜੂ௰ᗜੂ",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_451",
+      "text": "(◞‸ლ)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_452",
+      "text": "┌[ O ʖ̯ O ]┐",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_453",
+      "text": "(ノ◇≦。)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_454",
+      "text": "（─。─）",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_455",
+      "text": "(｡･~･｡)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_456",
+      "text": "(✿╹m╹)",
+      "tags": ["flower", "thinking"]
+    },
+    {
+      "id": "confused_457",
+      "text": "(；◔ิд◔ิ)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_458",
+      "text": "(p〒д〒q)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_459",
+      "text": "୧╏ ՞ _ ՞ ╏୨",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_460",
+      "text": "(⸝⸝ ̆𖥦 ̆⸝⸝)",
+      "tags": ["blush", "flower", "thinking"]
+    },
+    {
+      "id": "confused_461",
+      "text": "( •̄ _ •̄ .)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_462",
+      "text": "( ˘ ､ ˘ )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_463",
+      "text": "( മ ̯മ )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_464",
+      "text": "( ･ิ⌣･ิ)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_465",
+      "text": "(´·_·`)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_466",
+      "text": "( ˘•_•˘ )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_467",
+      "text": "( ´'e'` )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_468",
+      "text": "（ •́ㅿ•̀ ）",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_469",
+      "text": "( •᷄⌓•᷅ )੨੨",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_470",
+      "text": "( 〃● ₃● ) ~ﾐ",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_471",
+      "text": "(•ؔʶ̷ ˡ̲̮ ؔʶ̷)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_472",
+      "text": "( •ꪸ⌄•ꪰ )",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_473",
+      "text": "᧖(• ᦢ •)ᦣ",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_474",
+      "text": "( •̯́ ₃ •̯̀)ᦚ",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_475",
+      "text": "( ɔ '́ '̯̀ )ɔ",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_476",
+      "text": "(_ .· ꪷ·)ꪷゝ",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_477",
+      "text": "(っ ͡ ͡º - ͡ ͡º ς)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_478",
+      "text": "(`L_`-)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_479",
+      "text": "(•-Ṵ•-)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_480",
+      "text": "(-ˇ÷ˇ　-)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_481",
+      "text": "(•‾॒̑-ູ॒‾̑•)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_482",
+      "text": "(-･ิ,-_ゝ･ิ)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_483",
+      "text": "(´∵)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_484",
+      "text": "(-⁝ื-‸-⁝ื-)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_485",
+      "text": "(.•̵̑⌓•̵̑-)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_486",
+      "text": "(-ﾟｰﾟ)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_487",
+      "text": "(◦ˇ-_̆-ˇ◦)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_488",
+      "text": "(ව̐ ˒̫̮ ව̐)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_489",
+      "text": "(._.) ( l: ) ( .-. ) ( :l ) (._.)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_490",
+      "text": "(◔_◔)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_491",
+      "text": "(🌸◔ ω ◔)",
+      "tags": ["flower", "music", "thinking"]
+    },
+    {
+      "id": "confused_492",
+      "text": "(⚗‿⚗ ✿)",
+      "tags": ["flower", "thinking"]
+    },
+    {
+      "id": "confused_493",
+      "text": "(◔▾◔)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_494",
+      "text": "¯\\_( ◉ 3 ◉ )_/¯",
+      "tags": ["shrug", "thinking"]
+    },
+    {
+      "id": "confused_495",
+      "text": "(◔,◔o)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_496",
+      "text": "ʢᴗ.ᴗʡ",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_497",
+      "text": "( ؔ⚈͟ ◡ ؔ⚈͟ ๑)…ﾝ？",
+      "tags": ["question", "thinking"]
+    },
+    {
+      "id": "confused_498",
+      "text": "‧₊˚(✘﹏✘)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_499",
+      "text": "⩌‸⩌",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_500",
+      "text": "⩌ㅅ⩌",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_501",
+      "text": "(ᐡ ⩌ ⩌ ᐡ)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_502",
+      "text": "(⩌ʌ ⩌*)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_503",
+      "text": "(⩌Δ ⩌ *)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_504",
+      "text": "( ⩌_⩌)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_505",
+      "text": "ᯣ_ᯣ",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_506",
+      "text": "Σ(•’╻’•)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_507",
+      "text": "(ᐢ∩_<ᐢ)",
+      "tags": ["thinking"]
+    },
+    {
+      "id": "confused_508",
+      "text": "⁄(⁄ ⁄º⁄Δ⁄º⁄ ⁄)⁄",
+      "tags": ["blush", "confused", "dizzy"]
+    },
+    {
+      "id": "confused_509",
+      "text": "(　°-°)",
+      "tags": ["confused", "dizzy"]
+    },
+    {
+      "id": "confused_510",
+      "text": "(๑°⌓︎°๑)",
+      "tags": ["confused", "dizzy"]
+    },
+    {
+      "id": "confused_511",
+      "text": "(( °o°))",
+      "tags": ["confused", "dizzy"]
+    },
+    {
+      "id": "confused_512",
+      "text": "！(◎_◎;)",
+      "tags": ["confused", "dizzy"]
+    },
+    {
+      "id": "confused_513",
+      "text": "▒▓█▇▆▅▃▂▁ԅ(¯Д¯ԅ)",
+      "tags": ["confused", "dizzy"]
+    },
+    {
+      "id": "confused_514",
+      "text": "(гｰДｰ)г▁▂▃▅▆▇█▓▒",
+      "tags": ["confused", "dizzy"]
+    },
+    {
+      "id": "confused_515",
+      "text": "૮ ๑ࡇ๑ ა",
+      "tags": ["animal", "confused", "dizzy", "dog"]
+    },
+    {
+      "id": "confused_516",
+      "text": "( '﹃' * )",
+      "tags": ["confused", "dizzy"]
+    },
+    {
+      "id": "confused_517",
+      "text": "(・﹃・)",
+      "tags": ["confused", "dizzy"]
+    },
+    {
+      "id": "confused_518",
+      "text": "(●′¬′● )",
+      "tags": ["confused", "dizzy"]
+    },
+    {
+      "id": "confused_519",
+      "text": "(^¬^)",
+      "tags": ["confused", "dizzy"]
+    },
+    {
+      "id": "confused_520",
+      "text": "⸜(*º𓂍º*)⸝",
+      "tags": ["confused", "dizzy"]
+    },
+    {
+      "id": "confused_521",
+      "text": "૮ •⇁- ა",
+      "tags": ["animal", "confused", "dizzy", "dog"]
+    },
+    {
+      "id": "confused_522",
+      "text": "(◜¬◝ )",
+      "tags": ["confused", "dizzy"]
+    },
+    {
+      "id": "confused_523",
+      "text": "ᐡ´•﹃•`ᐡ",
+      "tags": ["confused", "dizzy"]
+    },
+    {
+      "id": "confused_524",
+      "text": "૮⸝⸝´ρ`⸝⸝ა",
+      "tags": ["animal", "blush", "confused", "dizzy", "dog"]
+    },
+    {
+      "id": "confused_525",
+      "text": "(⁎⁍̴̀﹃⁍̴́⁎)",
+      "tags": ["confused", "dizzy"]
+    },
+    {
+      "id": "confused_526",
+      "text": "(,,◕﹃◕,,)♡",
+      "tags": ["confused", "dizzy", "love"]
+    },
+    {
+      "id": "confused_527",
+      "text": "𖠶𖠶ꜝꜝ",
+      "tags": ["confused", "dizzy", "flower"]
+    },
+    {
+      "id": "confused_528",
+      "text": "( °ᗝ° ).ᐟ.ᐟ",
+      "tags": ["confused", "dizzy"]
+    },
+    {
+      "id": "confused_529",
+      "text": "( l|l⚆ᗝ⚆)",
+      "tags": ["confused", "dizzy"]
+    },
+    {
+      "id": "confused_530",
+      "text": "Σ(°ロ°)",
+      "tags": ["confused", "dizzy"]
+    },
+    {
+      "id": "confused_531",
+      "text": "=͟͟͞͞( ‧̣̥̇ᴖ◡ᴖ)",
+      "tags": ["confused", "dizzy", "running"]
+    },
+    {
+      "id": "confused_532",
+      "text": "Σ(･ิ¬･ิ)",
+      "tags": ["confused", "dizzy"]
+    },
+    {
+      "id": "confused_533",
+      "text": "(๑ ́ᄇ`๑)",
+      "tags": ["confused", "dizzy"]
+    },
+    {
+      "id": "confused_534",
+      "text": "ॽ̥(૦்૦)ˀ̣",
+      "tags": ["confused", "dizzy"]
+    },
+    {
+      "id": "confused_535",
+      "text": "?(°Д°≡°Д°)?",
+      "tags": ["confused", "dizzy", "question"]
+    },
+    {
+      "id": "confused_536",
+      "text": "ଽ (৺ੋ ௦ ৺ੋ )৴",
+      "tags": ["confused", "dizzy"]
+    },
+    {
+      "id": "confused_537",
+      "text": "(;＾◇＾;)ゝ",
+      "tags": ["confused", "dizzy"]
+    },
+    {
+      "id": "confused_538",
+      "text": "(๑•ૅૄ•๑)",
+      "tags": ["confused", "dizzy"]
+    },
+    {
+      "id": "confused_539",
+      "text": "( -_・)?",
+      "tags": ["confused", "dizzy", "question"]
+    },
+    {
+      "id": "confused_540",
+      "text": "ɿ(｡･ɜ･)ɾⓌⓗⓨ？",
+      "tags": ["confused", "dizzy", "question"]
+    },
+    {
+      "id": "confused_541",
+      "text": "(｢๑•₃•)｢ ʷʱʸ?",
+      "tags": ["confused", "dizzy", "question"]
+    },
+    {
+      "id": "confused_542",
+      "text": "(」ﾟﾛﾟ)｣NOOOooooo━",
+      "tags": ["confused", "dizzy"]
     }
   ]
 }

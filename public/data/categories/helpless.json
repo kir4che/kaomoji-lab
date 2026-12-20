@@ -5,11 +5,11 @@
     "zh-tw": "無奈"
   },
   "preview": "(๑•́₃ •̀๑)",
-  "lastUpdated": "2025-11-17",
+  "lastUpdated": "2026-12-20",
   "items": [
     {
       "id": "helpless_001",
-      "text": "‎(·•᷄ࡇ•᷅ ）",
+      "text": "(·•᷄ࡇ•᷅ ）",
       "tags": ["helpless", "sigh"]
     },
     {
@@ -355,7 +355,7 @@
     {
       "id": "helpless_175",
       "text": "δ(´д｀; )",
-      "tags": []
+      "tags": ["helpless", "sweat-drop"]
     },
     {
       "id": "helpless_187",
@@ -465,7 +465,7 @@
     {
       "id": "helpless_223",
       "text": "(〃´o｀)=3",
-      "tags": ["helpless", "sigh"]
+      "tags": ["blush", "helpless", "sigh"]
     },
     {
       "id": "helpless_224",
@@ -495,7 +495,7 @@
     {
       "id": "helpless_231",
       "text": "σ(´し_｀〃)ゞ",
-      "tags": ["helpless", "scratch"]
+      "tags": ["blush", "helpless", "scratch"]
     },
     {
       "id": "helpless_232",
@@ -670,7 +670,7 @@
     {
       "id": "helpless_274",
       "text": "v(´-ι_-｀)v",
-      "tags": ["helpless", "speechless"]
+      "tags": ["helpless", "peace-sign", "speechless"]
     },
     {
       "id": "helpless_275",
@@ -815,12 +815,12 @@
     {
       "id": "helpless_307",
       "text": "(〃´Å｀〃)",
-      "tags": ["helpless", "sigh"]
+      "tags": ["blush", "helpless", "sigh"]
     },
     {
       "id": "helpless_308",
       "text": "( *¯ ³¯*)♡",
-      "tags": ["closed-eyes", "helpless", "love", "pouting"]
+      "tags": ["closed-eyes", "helpless", "kiss", "love", "pouting"]
     },
     {
       "id": "helpless_309",
@@ -845,7 +845,7 @@
     {
       "id": "helpless_313",
       "text": "(///ˊㅿˋ///)",
-      "tags": ["helpless", "shy"]
+      "tags": ["blush", "helpless", "shy"]
     },
     {
       "id": "helpless_314",
@@ -893,11 +893,6 @@
       "tags": ["helpless", "salute", "scratch"]
     },
     {
-      "id": "helpless_323",
-      "text": "́‸ก",
-      "tags": ["cover-face", "helpless"]
-    },
-    {
       "id": "helpless_324",
       "text": "( .. )",
       "tags": ["helpless", "speechless", "thinking"]
@@ -911,6 +906,71 @@
       "id": "helpless_326",
       "text": "• ༝ •",
       "tags": ["cute", "helpless", "x-mouth"]
+    },
+    {
+      "id": "helpless_327",
+      "text": "(՞ ̳- ·̫ - ̳՞)",
+      "tags": ["cute", "helpless", "neutral"]
+    },
+    {
+      "id": "helpless_328",
+      "text": "＼(^o^)／ｵﾜﾀ",
+      "tags": ["breakdown", "fainted", "hands-up", "helpless"]
+    },
+    {
+      "id": "helpless_329",
+      "text": "(._.) ƪ(‘-‘ ƪ)(ʃ ‘-‘)ʃ (/._.)/",
+      "tags": ["dancing", "group", "hands-up", "helpless"]
+    },
+    {
+      "id": "helpless_330",
+      "text": "(´･д･｀)ﾊ(･д･｀*)",
+      "tags": ["group", "helpless", "holding-hands"]
+    },
+    {
+      "id": "helpless_331",
+      "text": "(*´з`)口ﾟ｡ﾟ口(・∀・ )",
+      "tags": ["cheers", "group", "helpless"]
+    },
+    {
+      "id": "helpless_332",
+      "text": "ヽ(´Д｀)人(´Д｀)人(´Д｀)ノ",
+      "tags": ["group", "helpless", "holding-hands", "sad", "sigh"]
+    },
+    {
+      "id": "helpless_333",
+      "text": "（ノ´д｀ノ。・・。＼´д｀＼）",
+      "tags": ["group", "hands-up", "helpless"]
+    },
+    {
+      "id": "helpless_334",
+      "text": "ʅ(｡◔︎‸◔︎｡)ʃ",
+      "tags": ["dancing", "helpless", "shrug"]
+    },
+    {
+      "id": "helpless_335",
+      "text": "┐(´~｀)┌",
+      "tags": ["helpless", "shrug"]
+    },
+    {
+      "id": "helpless_336",
+      "text": "╮(ਊ◞‸◟ਊ|||)╭",
+      "tags": ["helpless", "shrug"]
+    },
+    {
+      "id": "helpless_337",
+      "text": "ƪ(♥ﻬ♥)ʃ",
+      "tags": ["dancing", "helpless", "love", "shrug"]
+    },
+    {
+      "id": "helpless_338",
+      "text": "ʅ(  ･᷄֊･᷅ )ʃ",
+      "tags": ["dancing", "helpless", "shrug"]
+    },
+    {
+      "id": "helpless_339",
+      "text": "ʅ( ๑･᷄֊･᷅๑)ʃ",
+      "tags": ["dancing", "helpless", "shrug"]
     }
   ]
 }

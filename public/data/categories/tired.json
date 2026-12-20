@@ -5,7 +5,7 @@
     "zh-tw": "累累"
   },
   "preview": "(ㅎ.ㅎ)",
-  "lastUpdated": "2026-07-17",
+  "lastUpdated": "2026-12-20",
   "items": [
     {
       "id": "tired_003",
@@ -149,6 +149,7 @@
       "id": "tired_035",
       "text": "_:(´ཀ`」 ∠):_ …",
       "tags": [
+        "fainted",
         "sleepy",
         "vomiting-blood"
       ]
@@ -266,6 +267,7 @@
       "text": "(⑅ ‘﹃’ )",
       "tags": [
         "drooling",
+        "ribbon",
         "sleepy"
       ]
     },
@@ -283,6 +285,7 @@
       "text": "_(┐「﹃ﾟ｡)_",
       "tags": [
         "drooling",
+        "fainted",
         "sleepy"
       ]
     },
@@ -348,6 +351,7 @@
       "tags": [
         "cute",
         "love",
+        "ribbon",
         "sleepy"
       ]
     },
@@ -374,6 +378,2813 @@
         "closed-eyes",
         "scratch",
         "sleepy"
+      ]
+    },
+    {
+      "id": "tired_087",
+      "text": "꒰՞⸝⸝- ̫-⸝⸝՞꒱",
+      "tags": [
+        "blush",
+        "closed-eyes",
+        "cute",
+        "sleepy"
+      ]
+    },
+    {
+      "id": "tired_088",
+      "text": "(՞ ̳- - ՞)",
+      "tags": [
+        "closed-eyes",
+        "cute",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_089",
+      "text": "(:3[▓▓]",
+      "tags": [
+        "lying-down",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_090",
+      "text": "Zzz(。-ω-)ω•｡`)おやすみ",
+      "tags": [
+        "closed-eyes",
+        "good-night",
+        "group",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_091",
+      "text": "( ˘ω˘ )ｽﾔｧ…",
+      "tags": [
+        "closed-eyes",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_092",
+      "text": "( ˘ω˘ )……ｽﾔｧ｡",
+      "tags": [
+        "closed-eyes",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_093",
+      "text": "( ¯꒳¯ )ᐝ",
+      "tags": [
+        "cute",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_094",
+      "text": "( ˘•灬•˘ )",
+      "tags": [
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_095",
+      "text": "_(*'ω'* _ )_",
+      "tags": [
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_096",
+      "text": "_( ’ϖ’ _ )_",
+      "tags": [
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_097",
+      "text": "_( 'v'* _ )_",
+      "tags": [
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_098",
+      "text": "(˶ᵔᵕᵔ˶)♡ᐝ",
+      "tags": [
+        "love",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_099",
+      "text": "ᐝ (๑⃙⃘´༥`๑⃙⃘)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_100",
+      "text": "ᐝˆ·⚯̮ˆ₎♡",
+      "tags": [
+        "love",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_101",
+      "text": "( ੭ ˙࿁˙ )੭ ᐝ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_102",
+      "text": "( ฅ́0`*)ᐝ",
+      "tags": [
+        "animal",
+        "cat",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_103",
+      "text": "( 　⌯ — ⌯)⁾⁾ᐝ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_104",
+      "text": "(¦3ꇤ[▓▓]",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_105",
+      "text": "(´દωદ`)ᐝ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_106",
+      "text": "(ɷ ꒪ཀ꒪)ɷ",
+      "tags": [
+        "breakdown",
+        "fainted",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_107",
+      "text": "(ᴗˬᴗ)Zzz",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_108",
+      "text": "(　⌯₄⌯)⁾⁾ᐝ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_109",
+      "text": "= ̫ = ᐝ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_110",
+      "text": "_(┐「ε:)_❤_(:3 」∠)_",
+      "tags": [
+        "breakdown",
+        "fainted",
+        "love",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_111",
+      "text": "´ཀ`",
+      "tags": [
+        "breakdown",
+        "fainted",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_112",
+      "text": "₍ᐡっ ̫-ᐡ₎ᐝ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_113",
+      "text": "っ ̫ ‹ ᐝ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_114",
+      "text": "ᜊﬞﬞ ᶻᶻᶻ",
+      "tags": [
+        "cute",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_115",
+      "text": "𐰁 💤",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_116",
+      "text": "꒰ ु⁻ε⁻꒱ु 💤",
+      "tags": [
+        "closed-eyes",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_117",
+      "text": "(:3[__]",
+      "tags": [
+        "lying-down",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_118",
+      "text": "(¦3[＿＿＿]",
+      "tags": [
+        "lying-down",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_119",
+      "text": "＿(:3 」∠)＿",
+      "tags": [
+        "fainted",
+        "lying-down",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_120",
+      "text": "꒰ঌ(🛏️)໒꒱",
+      "tags": [
+        "angel",
+        "sleepy",
+        "tired",
+        "wings"
+      ]
+    },
+    {
+      "id": "tired_121",
+      "text": "≋(͟∘˃̣̣̥̆⌓˂̣̣̥̆͟)≋🍦",
+      "tags": [
+        "crying",
+        "flower",
+        "music",
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_122",
+      "text": "₍ᐡ ˃ ⁻̫ ˂ഃᐡ₎",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_123",
+      "text": "( ⸝⸝ ˣ ㅁ ˣ  )",
+      "tags": [
+        "blush",
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_124",
+      "text": "( ×  ̫ ×꒦꒷ )",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_125",
+      "text": "̨ ̨ ₍⌯́⌓⌯̀ ₎",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_126",
+      "text": "(.› ‹.)՞՞",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_127",
+      "text": "̨ ̨  ₍𓄹 ´⌓` ⦂ ₎՞՞",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_128",
+      "text": "(  ˙ε˙;  )",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_129",
+      "text": "｡ﾟ(¯ㅿ¯υ)ﾟ｡",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_130",
+      "text": "_(_٥๑_๑)_",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_131",
+      "text": "(͒｡´𖦹⌓𖦹`｡)͒",
+      "tags": [
+        "flower",
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_132",
+      "text": "(｡˟༝˟｡) ༘",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_133",
+      "text": "(′̥̥̥˃͈ દ ˂͈ ‵̥̥̥ )",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_134",
+      "text": "꜀(｡⌓°꜀꒷꒦⎞",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_135",
+      "text": "☼ ̨ ̨ก₍⌯́⌓⌯̀ก₎",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_136",
+      "text": "٥˚(˳´𖦹⌓𖦹`˳٥)՞༚˚",
+      "tags": [
+        "flower",
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_137",
+      "text": "Σ꒰ ∩˃͈ ╻ ˂͈ ∩ ꒱",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_138",
+      "text": "꒦꒷🫠꒦꒷",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_139",
+      "text": "(゜、。)",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_140",
+      "text": "⎛´˃̵ω˂̵`⎞",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_141",
+      "text": "( ˊᵕˋ ٥)ﾟ",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_142",
+      "text": "꜀(.ᗜ. ꜆)꜄",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_143",
+      "text": "_(´ω`_　)_",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_144",
+      "text": "c⌒っ.ω.)っ",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_145",
+      "text": "_( 、´◡`)、",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_146",
+      "text": "_(ゝLꒊ:)_",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_147",
+      "text": "ヾ(⌒(_´-ω-)_",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_148",
+      "text": "('､3_ヽ)＿",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_149",
+      "text": "⊂⌒⊃｡Д｡)⊃",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_150",
+      "text": "ヾ(⌒(_ ˘-˘  )_",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_151",
+      "text": "('､3_ヽ)_",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_152",
+      "text": "_(┐「ε¦)_",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_153",
+      "text": "_ノ乙(､¿.)_",
+      "tags": [
+        "question",
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_154",
+      "text": "⊂^⌒⊃_д_)⊃",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_155",
+      "text": "(ᵕ–﹏–)",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_156",
+      "text": "(υ´Д｀)",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_157",
+      "text": "(￣ ￣|| )",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_158",
+      "text": "(˘ŏ_ŏ)",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_159",
+      "text": "◟₍⌯́д⌯̀◟;₎",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_160",
+      "text": "(っº̩̩́﹏º̩̩̀)っ",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_161",
+      "text": "(ﾉ˚̯́ ﹏˚̯̀)ﾉ",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_162",
+      "text": "(helpºω。)ﾉ",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_163",
+      "text": "HーEー(˶  ˃ ㅁ ˂ ˶ )LーPー!!",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_164",
+      "text": "_(  ､´⌓`)ﾉ",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_165",
+      "text": "(✘﹏✘ა)",
+      "tags": [
+        "animal",
+        "dog",
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_166",
+      "text": "(۳⑉´ཫ`)۳",
+      "tags": [
+        "sweat-drop",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_167",
+      "text": "( ᴗ ᴗ )ᐝ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_168",
+      "text": "( ᵕ ᵕ )ᶻ 𝗓 𐰁",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_169",
+      "text": "( ᴗ̤ .̮ ᴗ̤ )",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_170",
+      "text": "( ｡- -｡)ᶻ 𝗓 𐰁",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_171",
+      "text": "ᙆƶ♥",
+      "tags": [
+        "love",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_172",
+      "text": "_(´ㅅ`_)⌒)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_173",
+      "text": "('､3)_ヽ)＿",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_174",
+      "text": "っ⩊＜｡",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_175",
+      "text": "(˶ =  ̫ = ˶)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_176",
+      "text": "˘ᜊ˘𓂂𓏸",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_177",
+      "text": "(  ꜆-ࡇ-)ᐝ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_178",
+      "text": "( ՞- ·̫ -՞)ᐝ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_179",
+      "text": "[▒︎▒︎]ꇤꒊ¦`)ꍞ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_180",
+      "text": "▓▓‹¦)ꔛ♡",
+      "tags": [
+        "love",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_181",
+      "text": "ﾆ(   ꇤꒊ:`)ᶻ 𝗓 𐰁",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_182",
+      "text": "[▓▓]꜆ .  ̫ . )⃕ ꜆",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_183",
+      "text": "⊂⌒っ´-.-｀)っ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_184",
+      "text": "(´-_ก̀ )｡ﾟ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_185",
+      "text": "(๑´•̥ωก̀)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_186",
+      "text": "(๑´›ωก̀๑)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_187",
+      "text": "꒰ˆっ ᴗ⸝⸝ˆ꒱",
+      "tags": [
+        "blush",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_188",
+      "text": "ˆ- . -ˆᐝ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_189",
+      "text": "っ ̯-｡",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_190",
+      "text": "(っ⌯⥿⌯)ᶻᶻᶻ♡",
+      "tags": [
+        "love",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_191",
+      "text": "(っ﹏- )ᐝ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_192",
+      "text": "づ. ◟マ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_193",
+      "text": "( ´￢`) ᶻ 𝘇 𐰁 ‧₊˚⋅",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_194",
+      "text": "(՞- -՞)ᶻᶻᶻ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_195",
+      "text": "| ε¦]",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_196",
+      "text": "°｡(‘､꒱_ヽ)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_197",
+      "text": "ᶻz₍^_ ̫ _^₎",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_198",
+      "text": "˚☆(๑᎑᎑)ᶻ𝘇𐰁",
+      "tags": [
+        "sleepy",
+        "star",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_199",
+      "text": "( -ᵕ.ᵕ- )",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_200",
+      "text": "(ᐡっ ̫ரᐡ)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_201",
+      "text": "ʕ-ⱉ-ʔ⌒)੭",
+      "tags": [
+        "animal",
+        "bear",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_202",
+      "text": "/ᐠ˵- ᴗ -˵マ ᶻ 𝗓 𐰁",
+      "tags": [
+        "animal",
+        "cat",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_203",
+      "text": "₍ᐡっˊ﹃ˋ๑ᐡ₎ᶻ 𝗓 𐰁",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_204",
+      "text": "( ⌯₄⌯) ᐝ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_205",
+      "text": "_(¦𝔻」∠)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_206",
+      "text": "꜀(꜆꙾ . ̫ . ꙾)꜆",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_207",
+      "text": "(´ ⁼ ⩊ ⁼ `)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_208",
+      "text": "(´っ ̫ ＜ ̀ )",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_209",
+      "text": "ξ:3ꇤ🥕)₃",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_210",
+      "text": "ヾ(⌒(＿’ω’)＿",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_211",
+      "text": "_(ˊ͈ ᐞ ˋ͈ _)￣)೨⁾⁾",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_212",
+      "text": "ヾ(⌒(_*’ω’*)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_213",
+      "text": "ヾ(⌒(ﾉ*•ω•*)ﾉ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_214",
+      "text": "_( ‘ω’_)⌒)ﾉｼ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_215",
+      "text": "ヾ(⌒(_´,,•ω•,,`)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_216",
+      "text": "ヾ(⌒(＿•ω•)＿",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_217",
+      "text": "♡ヾ(⌒(_,,๑´ㅂ`๑,,)_",
+      "tags": [
+        "love",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_218",
+      "text": "ヾ(⌒(_*’-‘*)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_219",
+      "text": "♡ヾ(⌒(_,,・ω・,,)_",
+      "tags": [
+        "love",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_220",
+      "text": "ヾ(⌒(_,,・ω・,,)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_221",
+      "text": "ʚʕ ᖛ ˕ ິก ʔɞ",
+      "tags": [
+        "animal",
+        "bear",
+        "sleepy",
+        "tired",
+        "wings"
+      ]
+    },
+    {
+      "id": "tired_222",
+      "text": "(ᵕ—ᵕ)Zzz",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_223",
+      "text": "(‘､3_ヽ)＿˚˚˚ᙆᙆᙆ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_224",
+      "text": "(¦3[___]",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_225",
+      "text": "~(˘o˘~)…{zzzZZZZ}",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_226",
+      "text": "c⌒っ_ _)っ..zzZ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_227",
+      "text": "⊂(　　⊃　`ω、　)⊃ …zzz",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_228",
+      "text": "*<|:3[       ]",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_229",
+      "text": "Zzz..(ᵕ༚ᵕ )",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_230",
+      "text": "( ¯﹃¯ )zzz",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_231",
+      "text": "(￣､￣*)zzz｡o○",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_232",
+      "text": "Zzzz ( ˘˘̯ )",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_233",
+      "text": "Zz◟(๑ ˘͈⌓ ˘͈)◞*.｡ｏ○",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_234",
+      "text": "( ᵕ ◡ ᵕ )　ｚｚＺ ･･･",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_235",
+      "text": "⊂(　　⊃　`ω、　)⊃ ...zzz",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_236",
+      "text": "(｡ ◡ ⩊ ◡ ｡)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_237",
+      "text": "꜀( ꜆꣑୧ 𖦹.𖦹^)꜆",
+      "tags": [
+        "flower",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_238",
+      "text": "₍ᐡっˊ﹃ˋ๑ᐡ₎｡゜",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_239",
+      "text": "꜀(꜆  ㆆωㆆ)꜆",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_240",
+      "text": "(:*[____]",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_241",
+      "text": "꜀( ꜆ 𐐃 ·̫ 𐐃)꜆",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_242",
+      "text": "=͟͟͞͞(:3ꇤ[▓▓]=͟͟͞͞(¦3[▓▓]=͟͟͞͞(¦[▓▓=͟͟͞͞( [▓▓]",
+      "tags": [
+        "running",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_243",
+      "text": "_(ゝ｢ｪ:)ﾉ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_244",
+      "text": "૮꒰ ིྀ ◜ 0 ภ ꒱১",
+      "tags": [
+        "animal",
+        "dog",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_245",
+      "text": "_(:ｪ」∠)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_246",
+      "text": "✨0(:3 ﾆ )～",
+      "tags": [
+        "sleepy",
+        "star",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_247",
+      "text": "(‘､3_ヽ)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_248",
+      "text": "[▓▓]_˙꒳˙)_˙꒳˙)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_249",
+      "text": "(:3っ)っ 三=ｰ [▓▓▓]",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_250",
+      "text": "( ◍˘ᜊﬞﬞ ◍ )ᶻᶻᶻ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_251",
+      "text": "՞⩌⌯⩌՞ ᶻ 𝗓",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_252",
+      "text": "(⸝⸝ᴗ﹏ᴗ⸝⸝) ᶻ",
+      "tags": [
+        "blush",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_253",
+      "text": "(՞ ⌯₄⌯ ՞)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_254",
+      "text": "( *´ ཫ`*)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_255",
+      "text": "( Θ_Θ ) … .｡o",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_256",
+      "text": "( :3ꇤ )ﾆ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_257",
+      "text": "_(ゝLᗧⵓ)ﾉ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_258",
+      "text": "ｃ⌒っ,,-＿-)っ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_259",
+      "text": "_(┐「ε:)ﾉ ͟͟͞͞📱",
+      "tags": [
+        "flower",
+        "love",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_260",
+      "text": "(՞-ω-՞)ᐝ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_261",
+      "text": "ฅ(ᯫ᳐᎑ ᎑ᯫ᳐)ฅᶻᶻᶻ⭐︎˖*",
+      "tags": [
+        "animal",
+        "cat",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_262",
+      "text": "_(⌒(_´๑ -᷄ ᴗ -᷅ ๑)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_263",
+      "text": "[▓▓]_ˊ꒳ˋ )_ᐝ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_264",
+      "text": "⭒(-.- )",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_265",
+      "text": "っ ̯ - Z☡zᶻ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_266",
+      "text": "꒰ᐡ ៸៸ - ֑ ก៸៸ᐡ꒱",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_267",
+      "text": "₍ᐡ｡っ ̫-｡ᐡ₎",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_268",
+      "text": "꒰ঌ(っ⌯⥽⌯*)",
+      "tags": [
+        "angel",
+        "sleepy",
+        "tired",
+        "wings"
+      ]
+    },
+    {
+      "id": "tired_269",
+      "text": "_( ¯ ｡¯ ᐝ」∠)_ Zzz",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_270",
+      "text": "\\( ᜊﬞﬞ )/Zzz‥ᐝ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_271",
+      "text": "( ฅ́0`*)zz…",
+      "tags": [
+        "animal",
+        "cat",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_272",
+      "text": "⊂(　⊂_ω_)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_273",
+      "text": "☕️(⁎ ́ଳ ̀⁎)੭~*",
+      "tags": [
+        "sleepy",
+        "tea",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_274",
+      "text": "_( ´ ω `_)⌒)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_275",
+      "text": "/ᐠ - ˕-マ｡˚ᶻ 𝗓",
+      "tags": [
+        "animal",
+        "cat",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_276",
+      "text": "ᶻ 𝗓 𐰁 .ᐟ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_277",
+      "text": "ᶻ 𝗓 𐰁ᶻ 𝗓 𐰁 .ᐟ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_278",
+      "text": "(¦3冫)ﾆ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_279",
+      "text": "(:˒_ヽ)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_280",
+      "text": "(:з冫)冫",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_281",
+      "text": "ꉂꉂ_(‘､𐌃⌝⌞)_'` '`,、,、",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_282",
+      "text": "_(　_*`ω､)_ ᐝ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_283",
+      "text": "꜀꒰(˙▿˙ ꒱꜀　)꜆",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_284",
+      "text": "ミ ᴗ͈ 。 ᴗ͈ ミ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_285",
+      "text": "૮ ྀི_ _ ྀིა · ° ᙆᙆᙆ",
+      "tags": [
+        "animal",
+        "dog",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_286",
+      "text": "૮ ◞⸝⸝ ภ ྀིა",
+      "tags": [
+        "animal",
+        "blush",
+        "dog",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_287",
+      "text": "(ᐡ_ ̫ กᐡ)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_288",
+      "text": "(⩌_ก)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_289",
+      "text": "૮꒰ ｡っ -｡꒱ఎ",
+      "tags": [
+        "animal",
+        "dog",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_290",
+      "text": "( ಕ﹃ ಕ̴ )",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_291",
+      "text": "(づ｡ ᴗᴗ ｡)づ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_292",
+      "text": "꜀(.  ̫. ꜆)꜄”",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_293",
+      "text": "૮꒰ྀིっ˕ -｡꒱ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_294",
+      "text": "໒꒰ ♡◞ ˕ ก ꒱১",
+      "tags": [
+        "love",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_295",
+      "text": "꒰ ᵕ༚ᵕ꒱Zz",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_296",
+      "text": "(c\" ತ ࡇ,ತ)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_297",
+      "text": "ᴗ.ᴗ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_298",
+      "text": "ᴗ.ᴗᶻ ᶻ ᶻ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_299",
+      "text": "(っ ̫-)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_300",
+      "text": "( - ˔ ก )𖦹°",
+      "tags": [
+        "flower",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_301",
+      "text": "(:ᘌꇤ⁐ꃳ 三♥",
+      "tags": [
+        "love",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_302",
+      "text": "_(」∠ ､ﾝ､)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_303",
+      "text": "(:3ぅ　)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_304",
+      "text": "_(°:з」∠)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_305",
+      "text": "_(:::з」∠)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_306",
+      "text": "ヾ(:3ﾉｼヾ)ﾉｼ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_307",
+      "text": "_(:△」∠)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_308",
+      "text": "_(:^」∠)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_309",
+      "text": "_(:_」∠)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_310",
+      "text": "_(xз」∠)_一",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_311",
+      "text": "_(=з」∠)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_312",
+      "text": "_(:ι」∠)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_313",
+      "text": "_(÷Ι」∠)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_314",
+      "text": "_(:ì」∠)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_315",
+      "text": "≡_(ゝヽε:)ﾉ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_316",
+      "text": "_(┐「ε:)_♡",
+      "tags": [
+        "love",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_317",
+      "text": "【:εω",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_318",
+      "text": "(ृ ᐛ ृ )ु",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_319",
+      "text": "_(ˇωˇ」∠)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_320",
+      "text": "(:3ꇤ[▓▓]ε¦)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_321",
+      "text": "– =͟͟͞͞ (¦3[▓▓])",
+      "tags": [
+        "running",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_322",
+      "text": "˓(¦:ɝ[▓▓]",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_323",
+      "text": "˓˓(¦:ɝ[▓▓]",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_324",
+      "text": "(¦:ɜ[▓▓]⌕⁷̩ ̊",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_325",
+      "text": "ᓬᗸᗳ[▓▓]ꍞ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_326",
+      "text": "(ː:̣̣̣̥з[▓▓]˚º꒰꒱",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_327",
+      "text": "⁝(¦ꌲɜ[▓▓]⁝ ˚º꒰꒱",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_328",
+      "text": "▓▓ ु‹:) ु",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_329",
+      "text": "ꏂ[▓] ृ⑆)˚º꒰꒱",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_330",
+      "text": "(˴́³[▒]꒱⌕˚º꒰…꒱",
+      "tags": [
+        "kiss",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_331",
+      "text": "(»:ɜ[▒▒]˚º꒰꒱",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_332",
+      "text": "(:ɜ[▒]꒱˚º꒰꒱",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_333",
+      "text": "[▒▒]ꇤꒊ¦`)ꍞ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_334",
+      "text": "⌈▒͟⌉ꅼ)ꍞ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_335",
+      "text": "(:˒[￣]",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_336",
+      "text": "(¦ꄰ[▓▓]",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_337",
+      "text": "(¦ꃆ[▓▓]",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_338",
+      "text": "(¦ꎌ[▓▓]",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_339",
+      "text": "(¦ꃎ[▓▓]",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_340",
+      "text": "(¦ꃩ[▓▓]",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_341",
+      "text": "(¦ꀦ[▓▓]",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_342",
+      "text": "(¦ꒉ[▓▓]",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_343",
+      "text": "⌈▓͟⌉ꆟ)ꍞ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_344",
+      "text": "[▓▓]　☍(¦3ꇤ　꒱",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_345",
+      "text": "(:3[▓▓▓▓▓▓▓▓]",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_346",
+      "text": "[▓▒▓] ु‹:) ु˒˒✯*･:.｡",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_347",
+      "text": "(ृ·́௰·̀ू[▓▒▓]˒˒˚º꒰꒱",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_348",
+      "text": "[▓▓]ᐖ) 三(۶ᐛ )۶",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_349",
+      "text": "(:3 っ)3≡･◦∴*+◦º.+*.•。[][▓▓]",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_350",
+      "text": "｡･*･:≡(:3 ) =͟͟͞͞ (¦3[▓▓]",
+      "tags": [
+        "running",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_351",
+      "text": "– =͟͟͞͞ =͟͟͞͞(¦3[=͟͟͞͞__]=͟͟͞͞=͟͟͞͞ =͟͟͞͞)",
+      "tags": [
+        "running",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_352",
+      "text": "ꉂ'､з)っ⌒っ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_353",
+      "text": "っ(､ﾝ､)っ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_354",
+      "text": "(ᐡ ̳ᴗ ̫ ᴗ ̳ᐡ)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_355",
+      "text": "( ˘﹃˘ )",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_356",
+      "text": "⋆°⑅. ໒꒰ྀི ੭˘̴͈́ᜊ˘̴͈̀ა꒱ྀི১",
+      "tags": [
+        "animal",
+        "dog",
+        "ribbon",
+        "sleepy",
+        "star",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_357",
+      "text": "(˵¯͒⌓¯˵)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_358",
+      "text": "ヾ(⌒(ﾉ'ω')ﾉ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_359",
+      "text": "__(⌒(_'ω')_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_360",
+      "text": "__(⌒(_ ´-ω･)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_361",
+      "text": "︶_︶",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_362",
+      "text": "٩(๑´O`๑)۶",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_363",
+      "text": "(⸝⸝ᴗ ᴗ⸝⸝)",
+      "tags": [
+        "blush",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_364",
+      "text": "🧸ʕ´-ﻌก̀ʔᐝ",
+      "tags": [
+        "animal",
+        "bear",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_365",
+      "text": "(:3 っ)っ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_366",
+      "text": "(つᵕᆺᵕ)っ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_367",
+      "text": "૮₍ ˵ • ꤮ ก ˵ ₎︎ა",
+      "tags": [
+        "animal",
+        "dog",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_368",
+      "text": "☪ᴳ̣ᴼ̣̣ᴼ̣͙ᴰ͙¨̮ᴺᴵ̊ᴳᴴᵀ̣̣͙⑅( ˘o˘̥ )/ᐝ",
+      "tags": [
+        "ribbon",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_369",
+      "text": "( -_ʕ ᐝ",
+      "tags": [
+        "animal",
+        "bear",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_370",
+      "text": "Zzz… (､ө_ヽ)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_371",
+      "text": "_(:°з」∠)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_372",
+      "text": "_(: 」∠)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_373",
+      "text": "_(:τ」∠)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_374",
+      "text": "_(:ю」∠)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_375",
+      "text": "_(:ミ」∠)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_376",
+      "text": "_(:⑧」∠)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_377",
+      "text": "_(:зゝ∠)_ _(∠ゝз:)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_378",
+      "text": "_(ÒωÓ๑ゝ∠)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_379",
+      "text": "●▅▇█▇▆▅▄▇",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_380",
+      "text": "౯_౯",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_381",
+      "text": "ᐢ ᴗ . ᴗ ᐢ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_382",
+      "text": "(つ.と)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_383",
+      "text": "꒰ᐡっ༝-ᐡ꒱ ᐝ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_384",
+      "text": "ᐡ-ﻌ-ᐡ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_385",
+      "text": "‧⁺✧(˶´⚰︎`˵)⁺‧",
+      "tags": [
+        "fainted",
+        "sleepy",
+        "star",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_386",
+      "text": "( ︶︵ ︶ )",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_387",
+      "text": "⁽⁽(ᵕ≀ ̠ᵕ [▓▓▓]",
+      "tags": [
+        "dancing",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_388",
+      "text": "[▓▓]ε¦)💤",
+      "tags": [
+        "flower",
+        "love",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_389",
+      "text": "⌈▒͟▒͟⌉ꅼ)ꍞ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_390",
+      "text": "[▓▓]D ¦)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_391",
+      "text": "💤(˴́³[▒]B",
+      "tags": [
+        "flower",
+        "kiss",
+        "love",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_392",
+      "text": "_( ┐乙(､ﾝ､)＿ ＿ᴜɢʜ…",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_393",
+      "text": "◞( ┐_(､ﾝ､)ﾍ＿/ *ᴄʟɪᴄᴋ*",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_394",
+      "text": "(⊃◜⌓◝⊂)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_395",
+      "text": "ଘ꒰づ ﹏ < ꒱ଓ",
+      "tags": [
+        "sleepy",
+        "tired",
+        "wings"
+      ]
+    },
+    {
+      "id": "tired_396",
+      "text": "꒰ ⸝⸝⑅ ๑ . ๑ ⑅⸝⸝ ꒱",
+      "tags": [
+        "blush",
+        "ribbon",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_397",
+      "text": "૮꒰ྀི˶ -  ﻌ ก ꒱ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_398",
+      "text": "᪤ࡇ᪤",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_399",
+      "text": "ヾ(⌒(_๑˘ㅂ˘๑)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_400",
+      "text": "๛_(ר гꒊಃ)_",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_401",
+      "text": "💤(oᵕ ﻌ ᵕ)",
+      "tags": [
+        "flower",
+        "love",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_402",
+      "text": "꒰ϱ﹏-๑꒱‧*Zz｡",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_403",
+      "text": "^ ᴗ ·̫ ᴗ ^",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_404",
+      "text": "꒰ ꒡⌓꒡꒱",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_405",
+      "text": "꒰՞⸝⸝ᴗ ·̫ ⊂ ՞꒱",
+      "tags": [
+        "blush",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_406",
+      "text": "-⁽ -´꒳`⁾-",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_407",
+      "text": "( ´◡‿ゝ◡`)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_408",
+      "text": "っ ̫ -˘",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_409",
+      "text": "っ ̫ ‹♡",
+      "tags": [
+        "love",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_410",
+      "text": "(^っ ̫ -^)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_411",
+      "text": "(ᐡっ ̫ -ᐡ)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_412",
+      "text": "(՞っ ̫ _՞)𓈒𓏸",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_413",
+      "text": "૮꒰ྀི˶๑´ ٥ `๑ ˵ ꒱ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_414",
+      "text": "(ゝ_ξ)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_415",
+      "text": "(*_ _).｡oＯ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_416",
+      "text": "₍₋ ู₋₎ ᶻzᶻzᶻ",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_417",
+      "text": "꒡ᘦ̲꒡",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_418",
+      "text": "(๑ˊȫॢˋ)॰∘☼",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_419",
+      "text": "(´꒳ˁ)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_420",
+      "text": "ᅇ ̆ з ̆",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_421",
+      "text": "(՞_ ̫ _՞)ᐝ☁︎︎⋆｡",
+      "tags": [
+        "sleepy",
+        "star",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_422",
+      "text": "(。•'ωก̀。)",
+      "tags": [
+        "sleepy",
+        "tired"
+      ]
+    },
+    {
+      "id": "tired_423",
+      "text": "꒰𓏼´ ତ `𓏼  ྀིᥩ",
+      "tags": [
+        "sleepy",
+        "tired"
       ]
     }
   ]

@@ -5,11 +5,11 @@
     "zh-tw": "難過"
   },
   "preview": "( ´•̥̥̥ω•̥̥̥` )",
-  "lastUpdated": "2026-07-17",
+  "lastUpdated": "2026-12-20",
   "items": [
     {
       "id": "sad_003",
-      "text": ";´༎ຶД༎ຶ",
+      "text": ";´༎ຶД༎ຶ`;",
       "tags": [
         "breakdown",
         "crying",
@@ -384,7 +384,8 @@
       "text": "( ᵒ̴̶̷̥́ _ᵒ̴̶̷̣̥̀ )",
       "tags": [
         "crying",
-        "helpless"
+        "helpless",
+        "sparkling-eyes"
       ]
     },
     {
@@ -408,6 +409,7 @@
       "text": "(ˊ̥̥̥̥̥ ³ ˋ̥̥̥̥̥)",
       "tags": [
         "crying",
+        "kiss",
         "pouting"
       ]
     },
@@ -452,7 +454,8 @@
       "text": "⑅ᵕ_ᵕ̩̩ƪ",
       "tags": [
         "crying",
-        "helpless"
+        "helpless",
+        "ribbon"
       ]
     },
     {
@@ -1139,6 +1142,7 @@
       "id": "sad_247",
       "text": "ヾ(๑ ³ㅿ³)ﾉ",
       "tags": [
+        "kiss",
         "sad"
       ]
     },
@@ -1402,7 +1406,7 @@
     },
     {
       "id": "sad_294",
-      "text": "‎꒰ᐡ´˃ ˙̫ ˂ഃᐡ꒱",
+      "text": "꒰ᐡ´˃ ˙̫ ˂ഃᐡ꒱",
       "tags": [
         "animal",
         "crying",
@@ -1421,7 +1425,8 @@
       "id": "sad_298",
       "text": "(̨̡ ᵒ̴̶̷̥́- ᵒ̴̶̷̣̥̀     )̧̢",
       "tags": [
-        "crying"
+        "crying",
+        "sparkling-eyes"
       ]
     },
     {
@@ -1429,7 +1434,8 @@
       "text": "(՞ ᵒ̴̶̷̤-ᵒ̴̶̷̤՞)",
       "tags": [
         "crying",
-        "helpless"
+        "helpless",
+        "sparkling-eyes"
       ]
     },
     {
@@ -1437,7 +1443,8 @@
       "text": "ꉂ૮ o̴̶̷᷄ ·̫ᕳᕲა",
       "tags": [
         "animal",
-        "crying"
+        "crying",
+        "sparkling-eyes"
       ]
     },
     {
@@ -1476,7 +1483,7 @@
     },
     {
       "id": "sad_309",
-      "text": "ᨳ ໒ ིྀ ´ ٥ ˋ ིྀა࣪ ‌ ꢆ",
+      "text": "ᨳ ໒ ིྀ ´ ٥ ˋ ིྀა࣪  ꢆ",
       "tags": [
         "animal",
         "sad",
@@ -1552,6 +1559,7 @@
       "tags": [
         "animal",
         "crying",
+        "ribbon",
         "shy"
       ]
     },
@@ -1596,6 +1604,7 @@
       "tags": [
         "animal",
         "crying",
+        "ribbon",
         "shy"
       ]
     },
@@ -1866,6 +1875,7 @@
       "id": "sad_433",
       "text": "꒰ঌ ˃̣̣̥ ⌓ ˂̣̣̥ ໒꒱",
       "tags": [
+        "angel",
         "crying",
         "wings"
       ]
@@ -2122,7 +2132,7 @@
     },
     {
       "id": "sad_497",
-      "text": "(i々i)］",
+      "text": "(i々i)",
       "tags": [
         "breakdown",
         "crying"
@@ -2177,7 +2187,10 @@
     {
       "id": "sad_509",
       "text": "(˘̭⺫˘̭ ;)",
-      "tags": []
+      "tags": [
+        "sad",
+        "sweat-drop"
+      ]
     },
     {
       "id": "sad_514",
@@ -2190,7 +2203,8 @@
       "id": "sad_519",
       "text": "‧⁺◟( ᵒ̴̶̷̥́ ·̫ ᵒ̴̶̷̣̥̀ )",
       "tags": [
-        "crying"
+        "crying",
+        "sparkling-eyes"
       ]
     },
     {
@@ -2199,7 +2213,8 @@
       "tags": [
         "crying",
         "cute",
-        "hands-up"
+        "hands-up",
+        "sparkling-eyes"
       ]
     },
     {
@@ -2207,7 +2222,8 @@
       "text": "( ᵒ̴̶̷̤◦ᵒ̴̶̷̤ )",
       "tags": [
         "crying",
-        "helpless"
+        "helpless",
+        "sparkling-eyes"
       ]
     },
     {
@@ -2312,6 +2328,7 @@
       "id": "sad_552",
       "text": "＿|￣|○",
       "tags": [
+        "dogeza",
         "helpless",
         "sad"
       ]
@@ -2320,6 +2337,7 @@
       "id": "sad_555",
       "text": "(°ー°〃)",
       "tags": [
+        "blush",
         "sad",
         "sweat-drop"
       ]
@@ -2329,8 +2347,8 @@
       "text": "(；´Д｀)",
       "tags": [
         "crying",
-        "sweat-drop",
-        "sad"
+        "sad",
+        "sweat-drop"
       ]
     },
     {
@@ -2426,6 +2444,7 @@
       "id": "sad_578",
       "text": "ଘ꒰ ⸝⸝ʚ̴̶̷̆ ᵕ ʚ̴̶̷̆⸝⸝꒱ଓ˚",
       "tags": [
+        "blush",
         "innocent",
         "teary",
         "wings"
@@ -2543,6 +2562,7 @@
       "text": "( ๑o̴̶̷᷄﹏o̴̶̷̥᷅๑)ノ”",
       "tags": [
         "sad",
+        "sparkling-eyes",
         "teary",
         "trembling",
         "waving"
@@ -2595,6 +2615,7 @@
         "crying",
         "cute",
         "innocent",
+        "sparkling-eyes",
         "teary"
       ]
     },
@@ -2727,10 +2748,12 @@
       "id": "sad_616",
       "text": "(⸝⸝o̴̶̷᷄ ·̭ o̴̶̷̥᷅⸝⸝)",
       "tags": [
+        "blush",
         "cute",
         "helpless",
         "innocent",
         "shy",
+        "sparkling-eyes",
         "teary"
       ]
     },
@@ -2742,6 +2765,7 @@
         "cute",
         "innocent",
         "nervous",
+        "sparkling-eyes",
         "trembling"
       ]
     },
@@ -2752,6 +2776,7 @@
         "cute",
         "hands-up",
         "innocent",
+        "sparkling-eyes",
         "teary"
       ]
     },
@@ -2761,7 +2786,8 @@
       "tags": [
         "crying",
         "cute",
-        "innocent"
+        "innocent",
+        "sparkling-eyes"
       ]
     },
     {
@@ -2784,286 +2810,286 @@
       "id": "sad_622",
       "text": "(_;´꒳`;):_",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_623",
       "text": "(_;´д`;) :",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_624",
       "text": "_(⌒(_´`)_",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_625",
       "text": "(_;д;)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_626",
       "text": "(_;´꒳`;) :",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_627",
       "text": "( ;´Д｀)いやぁぁぁぁ ...",
       "tags": [
-        "sad",
         "crying",
-        "displeased"
+        "displeased",
+        "sad"
       ]
     },
     {
       "id": "sad_628",
       "text": "(´っ；ω；`)っぎゅーして",
       "tags": [
-        "sad",
+        "action",
         "hug",
-        "action"
+        "sad"
       ]
     },
     {
       "id": "sad_629",
       "text": "˚‧·(´ฅω•ฅ｀)‧",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_630",
       "text": "( / т )♡",
       "tags": [
-        "sad",
         "cute",
-        "love"
+        "love",
+        "sad"
       ]
     },
     {
       "id": "sad_631",
       "text": "^っ. т^",
       "tags": [
-        "sad",
-        "cute"
+        "cute",
+        "sad"
       ]
     },
     {
       "id": "sad_632",
       "text": "ｉωｉ",
       "tags": [
-        "sad",
-        "cute"
+        "cute",
+        "sad"
       ]
     },
     {
       "id": "sad_633",
       "text": "( ᴗᴗ̩̩ ) ｡･ﾟ(ﾟ⊃ω⊂ﾟ)ﾟ･｡",
       "tags": [
-        "sad",
         "crying",
-        "cute"
+        "cute",
+        "sad"
       ]
     },
     {
       "id": "sad_634",
       "text": "ᐡっ ‧̫ ㅠᐡ",
       "tags": [
-        "sad",
-        "cute"
+        "cute",
+        "sad"
       ]
     },
     {
       "id": "sad_635",
       "text": "꒰ᐡ•̥•̥ᐡ꒱",
       "tags": [
-        "sad",
-        "cute"
+        "cute",
+        "sad"
       ]
     },
     {
       "id": "sad_636",
       "text": "( / _ ; )",
       "tags": [
-        "sad",
-        "cute"
+        "cute",
+        "sad"
       ]
     },
     {
       "id": "sad_637",
       "text": "( ú ·̫ ù )💘",
       "tags": [
-        "sad",
         "cute",
-        "love"
+        "love",
+        "sad"
       ]
     },
     {
       "id": "sad_638",
       "text": "( ; ·̫ ; )",
       "tags": [
-        "sad",
-        "cute"
+        "cute",
+        "sad"
       ]
     },
     {
       "id": "sad_639",
       "text": "꒰՞っ ·̫ •̥՞꒱",
       "tags": [
-        "sad",
-        "cute"
+        "cute",
+        "sad"
       ]
     },
     {
       "id": "sad_640",
       "text": "o( ㅠ ㅠ)o",
       "tags": [
-        "sad",
         "crying",
-        "cute"
+        "cute",
+        "sad"
       ]
     },
     {
       "id": "sad_641",
       "text": "（ＴＴ）💘",
       "tags": [
-        "sad",
         "crying",
+        "cute",
         "love",
-        "cute"
+        "sad"
       ]
     },
     {
       "id": "sad_642",
       "text": "（ノ_＜）",
       "tags": [
-        "sad",
         "crying",
-        "cute"
+        "cute",
+        "sad"
       ]
     },
     {
       "id": "sad_643",
-      "text": "( T ꒳ ​T )",
+      "text": "( T ꒳ T )",
       "tags": [
-        "sad",
-        "cute"
+        "cute",
+        "sad"
       ]
     },
     {
       "id": "sad_644",
       "text": "( ᵕ̩̩ ⩊ ᵕ̩̩ )❤",
       "tags": [
-        "sad",
         "cute",
         "happy",
-        "love"
+        "love",
+        "sad"
       ]
     },
     {
       "id": "sad_645",
       "text": "ＴωＴ💕",
       "tags": [
-        "sad",
         "crying",
+        "cute",
         "love",
-        "cute"
+        "sad"
       ]
     },
     {
       "id": "sad_649",
       "text": "(´pω•｀q)ﾁﾗﾘ",
       "tags": [
-        "sad",
+        "crying",
         "peeking",
-        "crying"
+        "sad"
       ]
     },
     {
       "id": "sad_650",
       "text": "(˘̩̩̩▽˘̩̩̩)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_651",
       "text": "(｡T_T｡)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_652",
       "text": "(；﹏；)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_654",
       "text": "( ; ω ; )",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_656",
       "text": "(ﾉД`)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_658",
       "text": "(˃̣̣̥⌓˂̣̣̥)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_659",
       "text": "(T︿T)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_660",
       "text": "(っ-﹏-)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_662",
       "text": "˚‧º·(´ฅωฅ｀)‧º·˚",
       "tags": [
-        "sad",
         "crying",
+        "sad",
         "sparkle"
       ]
     },
@@ -3071,8 +3097,8 @@
       "id": "sad_663",
       "text": "˚‧º·(´ᴖωᴖ｀)‧º·˚",
       "tags": [
-        "sad",
         "crying",
+        "sad",
         "sparkle"
       ]
     },
@@ -3080,8 +3106,8 @@
       "id": "sad_664",
       "text": "˚‧º·(˚ ˃̣̣̥ω˂̣̣̥ )‧º·˚",
       "tags": [
-        "sad",
         "crying",
+        "sad",
         "sparkle"
       ]
     },
@@ -3089,8 +3115,8 @@
       "id": "sad_665",
       "text": "˚‧º·(˚⌯ॢ˃̶᷄ ᴥ ˂̶᷄⌯ॢ)‧º·˚",
       "tags": [
-        "sad",
         "crying",
+        "sad",
         "sparkle"
       ]
     },
@@ -3098,8 +3124,8 @@
       "id": "sad_666",
       "text": "˚‧º·(˚̯́⌓˂̶̤̀ )‧º·˚",
       "tags": [
-        "sad",
         "crying",
+        "sad",
         "sparkle"
       ]
     },
@@ -3107,8 +3133,8 @@
       "id": "sad_667",
       "text": "˚‧º·(˚ㅈ˂̣̣̥ω˂̣̣̥ )‧º·˚",
       "tags": [
-        "sad",
         "crying",
+        "sad",
         "sparkle"
       ]
     },
@@ -3116,17 +3142,17 @@
       "id": "sad_668",
       "text": "˚‧º·(˚ᄌ˚)‧º·˚",
       "tags": [
-        "sad",
         "crying",
+        "sad",
         "sparkle"
       ]
     },
     {
       "id": "sad_669",
-      "text": "˚‧º·(˚꒳​˂̣̣̥⌓˂̣̣̥ )‧º·˚",
+      "text": "˚‧º·(˚꒳˂̣̣̥⌓˂̣̣̥ )‧º·˚",
       "tags": [
-        "sad",
         "crying",
+        "sad",
         "sparkle"
       ]
     },
@@ -3134,457 +3160,451 @@
       "id": "sad_670",
       "text": "˚‧º·(ᵒ̴̶̷̥́ ·̫ ᵒ̴̶̷̣̥̀ )‧º·˚",
       "tags": [
-        "sad",
         "crying",
-        "sparkle"
+        "sad",
+        "sparkle",
+        "sparkling-eyes"
       ]
     },
     {
       "id": "sad_672",
       "text": "·(ฅдฅ｡)‧",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_673",
       "text": "(ŏ﹏ŏ。)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_675",
       "text": "｡°(°´ω`°)°｡",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_676",
       "text": "(´｡･ω･｡`)うるうる",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_677",
       "text": "｡+ﾟ(ﾟ´Д`ﾟ)ﾟ+｡",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_678",
       "text": "｡ﾟ(p´Д`｡q",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_679",
       "text": "( ᐪᐤᐪ )",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_681",
       "text": "(´⚲﹏⚲`)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_682",
       "text": "( ᵕ_ᵕ̩̩ )",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_683",
       "text": "(⊃T_T⊂)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_684",
       "text": "( ;o; )",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_686",
       "text": "( ˘ ˘°。)",
       "tags": [
-        "sad",
-        "crying"
-      ]
-    },
-    {
-      "id": "sad_687",
-      "text": ".°(ಗдಗ。)°",
-      "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_688",
       "text": "(( ⁎′̥̥̥ ⌑ ‵̥̥̥ ))",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_689",
       "text": "(˃̣̣̥ヘ˂̣̣̥)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_690",
       "text": "(¶⁋ ▾ ¶⁋)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_691",
       "text": "( ꒦໊ྀ ᯅ꒦໊ི )",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_692",
       "text": "o( ㅠ.ㅠ)o",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_693",
       "text": "( ĭωĭ )",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_694",
       "text": "( ⑅ᐪ꒳ᐪ⑅ )",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "ribbon",
+        "sad"
       ]
     },
     {
       "id": "sad_695",
       "text": "（ ｉᴗｉ ）",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_696",
       "text": "ค(TㅅT)ค",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_697",
       "text": "(´╥ω╥`)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_698",
       "text": "(ㅎ﹏ㅎ)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_699",
       "text": "(ᵕ ᵕ̩̩)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_700",
       "text": "(( ⁎′̥̥̥ ꒳ ‵̥̥̥ ))",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_701",
-      "text": "߹ㅁ߹)",
+      "text": "(߹ㅁ߹)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_702",
       "text": "（ΩДΩ）",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_703",
       "text": "｡°(°´◠`°)°｡",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_704",
       "text": "( ᵕ̩̩ㅅᵕ̩̩ )",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_705",
       "text": "( ߹꒳߹ )",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_706",
       "text": "( ´⍪ω⍪` )",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_708",
       "text": "(˚ ˃̣̣̥ω˂̣̣̥ )",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_709",
       "text": ":'(",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_710",
       "text": ";(",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_711",
       "text": ";-;",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_712",
       "text": "T_T",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_713",
       "text": ";_;",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_714",
       "text": "(。>ㅿ<。)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_715",
       "text": "| ू*꒦ິ꒳꒦ີ)。oO",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_718",
       "text": "(˃̶᷄︿๏）",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_719",
       "text": "Q_Q",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_720",
       "text": "TT",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_721",
       "text": "ㅠ_ㅠ",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_722",
       "text": "ㅜㅜ",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_723",
       "text": "ㅠㅠ",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_726",
       "text": "ㅜ_ㅜ",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_727",
       "text": "( ；∇；)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_728",
       "text": "( •̩̩̩̩＿•̩̩̩̩ )",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_731",
       "text": "(｡T ω T｡)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_732",
       "text": "(つω`｡)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_737",
       "text": "( ;ㅿ; )",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_738",
       "text": "(つ﹏<。)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_739",
       "text": ".°(´σ⌓•｡)°.",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_740",
       "text": "･(ﾟ`д´ﾟ)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_741",
       "text": "(T△T)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
@@ -3599,120 +3619,122 @@
       "id": "sad_744",
       "text": "(つ﹏<。)･ﾟ｡",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_745",
       "text": "૮₍´｡; ᵕ ;｡`₎ა",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_746",
       "text": "⁺⑅⸜ʕ⸝⸝ᐪ༥ᐪ⸝⸝ʔ⸜·˖",
       "tags": [
-        "sad",
-        "crying"
+        "blush",
+        "crying",
+        "ribbon",
+        "sad"
       ]
     },
     {
       "id": "sad_747",
       "text": "｡ﾟ(｡ﾉωヽ｡)ﾟ｡",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_748",
       "text": "( ´｡•̥~•̥｡` )",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_749",
       "text": "｡°(´∩ω∩`)°｡",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_750",
       "text": "(つ﹏`)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_751",
       "text": "(つω`)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_752",
       "text": "(つд`)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_753",
       "text": "(｡＞﹏＜)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_754",
       "text": "(∩´﹏`∩);:",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_755",
       "text": "(*p´д`q)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_759",
       "text": "(;´Д)(´Д;)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_760",
       "text": "(;´･ω･`)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_761",
       "text": "˚‧º·(˚>ᯅ<)‧º·˚",
       "tags": [
-        "sad",
         "crying",
+        "sad",
         "sparkle"
       ]
     },
@@ -3720,131 +3742,131 @@
       "id": "sad_762",
       "text": "( ;ᯅ; )",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_763",
       "text": "(´｡つД⊂ﾟ｡｀)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_764",
       "text": "(p>д<q）",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_765",
       "text": "(((*ﾉДﾉ)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_766",
       "text": "･ﾟ･(´；ｪヽ)･ﾟ･",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_767",
       "text": "(｡╯︵╰｡)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_768",
       "text": "(つω-｡)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_770",
       "text": "(つД╬)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_771",
       "text": "(つω･｡)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_772",
       "text": "(つ﹏╥)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_774",
       "text": "(´；︵；`)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_775",
       "text": "(;´ｪ｀)",
       "tags": [
-        "sad",
-        "crying"
+        "crying",
+        "sad"
       ]
     },
     {
       "id": "sad_776",
       "text": "｡･ﾟ･(ﾉД`)ヽ(ﾟДﾟ )ょιょι",
       "tags": [
-        "sad",
+        "comfort",
         "crying",
-        "comfort"
+        "sad"
       ]
     },
     {
       "id": "sad_777",
       "text": "(´;ω;｀)ヽ(´д｀　)ﾖｼﾖｼ",
       "tags": [
-        "sad",
+        "comfort",
         "crying",
-        "comfort"
+        "sad"
       ]
     },
     {
       "id": "sad_778",
       "text": "･ﾟ･(ﾉД`)ヽ(´Д｀ )",
       "tags": [
-        "sad",
+        "comfort",
         "crying",
-        "comfort"
+        "sad"
       ]
     },
     {
       "id": "sad_779",
-      "text": "(╥﹏╥)＼(￣ｰ￣",
+      "text": "(╥﹏╥)＼(￣ｰ￣)",
       "tags": [
-        "sad",
         "crying",
+        "sad",
         "surprised"
       ]
     },
@@ -3852,17 +3874,4789 @@
       "id": "sad_780",
       "text": "(´；ω；)丶(・ω・｀)",
       "tags": [
-        "sad",
+        "comfort",
         "crying",
-        "comfort"
+        "sad"
       ]
     },
     {
       "id": "sad_781",
-      "text": "‪(*꒦ິ꒳꒦ີ)＼(꒦ິ꒳꒦ີ*)",
+      "text": "(*꒦ິ꒳꒦ີ)＼(꒦ິ꒳꒦ີ*)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_782",
+      "text": "꒰ ˶ㅠംㅠ˶ ꒱ྀི 🩰",
+      "tags": [
+        "crying",
+        "cute",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_783",
+      "text": "(๑o̴̶̷᷄﹏o̴̶̷̥᷅๑)",
+      "tags": [
+        "crying",
+        "cute",
+        "sparkling-eyes",
+        "teary"
+      ]
+    },
+    {
+      "id": "sad_784",
+      "text": "_:(´ཀ`ू` ∠):_",
+      "tags": [
+        "breakdown",
+        "fainted",
+        "lying-down",
+        "tired"
+      ]
+    },
+    {
+      "id": "sad_785",
+      "text": "_(;ω;`」_)",
+      "tags": [
+        "crying",
+        "lying-down",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_786",
+      "text": "(´；ω；｀)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_787",
+      "text": "(´；Д；｀)",
+      "tags": [
+        "crying",
+        "sad",
+        "sweat-drop"
+      ]
+    },
+    {
+      "id": "sad_788",
+      "text": "(´；Д；｀*)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_789",
+      "text": "(´；з；｀)",
+      "tags": [
+        "crying",
+        "pouting",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_790",
+      "text": "(´；ω；`)ｳｩｩ",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_791",
+      "text": "(´；д；`)ﾌﾞﾜｯ",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_792",
+      "text": "(；_；)/~~",
+      "tags": [
+        "crying",
+        "sad",
+        "waving"
+      ]
+    },
+    {
+      "id": "sad_793",
+      "text": "(｡´Д⊂) ｳﾜｧｧｧﾝ!!",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_794",
+      "text": "（｡ŏ _ ŏ｡）",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_795",
+      "text": "（｡ŏ︿ŏ｡）",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_796",
+      "text": "（｡ŏ╯﹏╰｡）",
+      "tags": [
+        "pouting",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_797",
+      "text": "｡°(っ°´o`°ｃ)°｡",
+      "tags": [
+        "crying",
+        "cute",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_798",
+      "text": "｡･ﾟ ꜀( ꜆>ᯅ<)꜆ﾟ･｡",
+      "tags": [
+        "crying",
+        "cute",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_799",
+      "text": "｡ﾟﾟ(´□`｡)°ﾟ",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_800",
+      "text": ";´༎ຶਊ ༎ຶ`;",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_801",
+      "text": "(ﾟஇꇴஇﾟ)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_802",
+      "text": "ಥ◡ಥ",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_803",
+      "text": "꒰ू ऀ•̥́ꈊ͒ੁ•ૅू॰˳ऀ꒱ ͟͟͞ ̊ ̥ ̥",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_804",
+      "text": "(   ´ •̥-•̥` )",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_805",
+      "text": "(  ‾᷄꒫‾᷅ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_806",
+      "text": "(  ⌯᷄︎ὢ⌯᷅︎  )ﾝｰ・・・",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_807",
+      "text": "( o̴̶̷̥᷅ ⌓ o̴̶̷᷄)",
       "tags": [
         "sad",
-        "crying"
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_808",
+      "text": "( o̴̶̷᷄ ·̫ o̴̶̷̥᷅ )",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_809",
+      "text": "( ´༎ຶㅂ༎ຶ`)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_810",
+      "text": "( ˃̣̣̣̣o˂̣̣̣̣ )",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_811",
+      "text": "( ̵ ̭ ̵)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_812",
+      "text": "( ༎ຶŎ༎ຶ )",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_813",
+      "text": "( ཀ͝ ∧ ཀ͝ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_814",
+      "text": "( ྃ亽 ྃ)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_815",
+      "text": "( ᐡ•̥ •̥ ᐡ )",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_816",
+      "text": "( ᴗ_ᴗ̩ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_817",
+      "text": "( ᵕ‧̯ᵕ̥̥ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_818",
+      "text": "( •_ •̥ ˳ ˳ )",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_819",
+      "text": "( •́ ̯•̀ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_820",
+      "text": "( •́ㅿ•̀ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_821",
+      "text": "( •̛̣̣꒶̯•̛̣̣ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_822",
+      "text": "( •̥́ ˍ •̀ )",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_823",
+      "text": "( ′ ॄ’ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_824",
+      "text": "( ⁍᷄⌢̻⁍᷅ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_825",
+      "text": "( ･ᴗ･̥̥̥ )",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_826",
+      "text": "( ･᷄д･᷅ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_827",
+      "text": "( ･᷄ὢ･᷅ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_828",
+      "text": "( ･᷄ㅂ･᷅ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_829",
+      "text": "(*´⌒`*)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_830",
+      "text": "(*꒦ິ³꒦ີ)",
+      "tags": [
+        "crying",
+        "kiss",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_831",
+      "text": "(*꒦ິ⌓꒦ີ)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_832",
+      "text": "(*꒦ິㅂ꒦ີ)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_833",
+      "text": "(*꒦ິㅿ꒦ີ)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_834",
+      "text": "(*꒦ິ꒳꒦ີ)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_835",
+      "text": "(*꒩̐ૄ꒩̐*)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_836",
+      "text": "(-̀◞८̯◟-́)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_837",
+      "text": "(-̩̩̩-̩̩̩-̩̩-̩̩̩_-̩̩̩-̩-̩̩̩-̩̩̩)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_838",
+      "text": "(.﹒︠₋﹒︡.)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_839",
+      "text": "(>_<｡)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_840",
+      "text": "(>_<｡)💦",
+      "tags": [
+        "flower",
+        "love",
+        "sad",
+        "sweat-drop"
+      ]
+    },
+    {
+      "id": "sad_841",
+      "text": "(o;TωT)o",
+      "tags": [
+        "sad",
+        "sweat-drop"
+      ]
+    },
+    {
+      "id": "sad_842",
+      "text": "( ˃̣̣̥᷄⌓˂̣̣̥᷅ )",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_843",
+      "text": "(´-ωก̀)｡ﾟ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_844",
+      "text": "(´._.`)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_845",
+      "text": "(´;︵;`)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_846",
+      "text": "(´༎ຶོρ༎ຶོ`)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_847",
+      "text": "(´•̥̥̥ ᎔ •̥̥̥`)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_848",
+      "text": "(·•᷄ࡇ•᷅ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_849",
+      "text": "(˃̣̣̥᷄o˂̣̣̥᷅)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_850",
+      "text": "(˃̩̩̥ɷ˂̩̩̥)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_851",
+      "text": "(˃̵͈᷄⌓˂̵͈᷅)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_852",
+      "text": "(ˇ𐐿ˇ)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_853",
+      "text": "(˵¯͒⌢͗¯͒˵)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_854",
+      "text": "(˶˃ᆺ˂˶)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_855",
+      "text": "(̥ ̥এ́ ̼ এ̥̀)̥̥",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_856",
+      "text": "(՞߹ - ߹՞)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_857",
+      "text": "(۶ꈨຶꎁꈨຶ )۶ʸᵉᵃʰᵎ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_858",
+      "text": "(ुŏ̥̥̥̥םŏ̥̥̥̥) ु",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_859",
+      "text": "(੭ ˃̣̣̥ ㅂ˂̣̣̥)੭ु",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_860",
+      "text": "(੭ ˃̣̣̥᷄⌓˂̣̣̥᷅ )੭⁾⁾",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_861",
+      "text": "(੭ ˊ^ˋ)੭ ♡",
+      "tags": [
+        "love",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_862",
+      "text": "(๑σ̴̶̷̥́ ₃σ̴̶̷̀)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_863",
+      "text": "(๑•́ ᎔ ก̀๑)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_864",
+      "text": "(๑•́ •̀๑)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_865",
+      "text": "(๑╯ﻌ╰๑)=3",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_866",
+      "text": "(๑◕︵◕๑)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_867",
+      "text": "(༎ຶ ෴ ༎ຶ)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_868",
+      "text": "(ཀㅅཀ)❤",
+      "tags": [
+        "love",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_869",
+      "text": "(࿁ŏ⚊︎ŏ࿁)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_870",
+      "text": "(ᐡ ̥_  ̫ _ ̥ᐡ)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_871",
+      "text": "(ᐡ •̥ ̫ •̥ ᐡ).. ♡̷",
+      "tags": [
+        "crying",
+        "love",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_872",
+      "text": "(ᕵ﹏ᕴ)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_873",
+      "text": "(•́ɞ•̀)",
+      "tags": [
+        "sad",
+        "wings"
+      ]
+    },
+    {
+      "id": "sad_874",
+      "text": "(•́ω•̀ ٥)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_875",
+      "text": "(•́₃•̀)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_876",
+      "text": "(•̥́_•ૅू˳)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_877",
+      "text": "(⁍̥̥̥᷄д⁍̥̥̥᷅)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_878",
+      "text": "(⁍﹏⁌)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_879",
+      "text": "(⁎•̛̣̣꒶̯•̛̣̣⁎)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_880",
+      "text": "(⋆﹏⋆)",
+      "tags": [
+        "sad",
+        "star"
+      ]
+    },
+    {
+      "id": "sad_881",
+      "text": "(⑉꒦ິ^꒦ິ⑉)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_882",
+      "text": "(⑉･̆-･̆⑉)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_883",
+      "text": "(╥_╥`)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_884",
+      "text": "(▰˘︹˘▰)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_885",
+      "text": "(● ꘍ ●)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_886",
+      "text": "(●᷄ ̯●᷅)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_887",
+      "text": "(◕︵◕)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_888",
+      "text": "(⪩﹏⪨)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_889",
+      "text": "(⸝⸝o̴̶̷᷄ ·̭ o̴̶̷̥᷅⸝⸝)♡",
+      "tags": [
+        "blush",
+        "love",
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_890",
+      "text": "(⸝⸝o̴̶̷᷄‸o̴̶̷̥᷅⸝⸝)",
+      "tags": [
+        "blush",
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_891",
+      "text": "(っ ̯ -｡)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_892",
+      "text": "(つ﹏<｡ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_893",
+      "text": "(づ-̩̩̩-̩̩̩_-̩̩̩-̩̩̩)づ",
+      "tags": [
+        "hug",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_894",
+      "text": "(・᷄ᵌ・᷅)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_895",
+      "text": "(人>_<)꜆꜄",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_896",
+      "text": "(꒦ິ⌑꒦ີ)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_897",
+      "text": "(꒦໊ྀʚ꒦໊ི )",
+      "tags": [
+        "sad",
+        "wings"
+      ]
+    },
+    {
+      "id": "sad_898",
+      "text": "(𓏗 ̯𓏗)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_899",
+      "text": "(｡>ㅅ<｡)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_900",
+      "text": "(｡•́ - •̀｡)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_901",
+      "text": "(｡•́-ก̀｡)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_902",
+      "text": "(･⏠･)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_903",
+      "text": "*.˚ ༘♡ ᖰ(°'^'°)ᖳ *.˚ ༘♡",
+      "tags": [
+        "love",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_904",
+      "text": ",,ᴗ ̯ᴗ,,",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_905",
+      "text": ".  ̯.",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_906",
+      "text": ".｡･ﾟﾟ･(＞_＜)･ﾟﾟ･｡.",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_907",
+      "text": "/╯﹏╰\\",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_908",
+      "text": ":: ˓(ᑊᘩᑊ⁎) ::",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_909",
+      "text": ":;((•﹏•๑)));:",
+      "tags": [
+        "sad",
+        "sweat-drop"
+      ]
+    },
+    {
+      "id": "sad_910",
+      "text": ":;(っ>~<c);:",
+      "tags": [
+        "sad",
+        "sweat-drop"
+      ]
+    },
+    {
+      "id": "sad_911",
+      "text": "_(´;ωก )⌒)_",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_912",
+      "text": "_￠(T-T*)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_913",
+      "text": "o̴̶̷̥᷅⌓o̴̶̷᷄",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_914",
+      "text": "| ू*꒦ິ꒳꒦ີ)｡oO",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_915",
+      "text": "ĭ˄ĭ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_916",
+      "text": "ŏ̥̥̥̥םŏ̥̥̥̥",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_917",
+      "text": "ʚʕ •̥ ˕ ก ʔɞ",
+      "tags": [
+        "animal",
+        "bear",
+        "crying",
+        "sad",
+        "wings"
+      ]
+    },
+    {
+      "id": "sad_918",
+      "text": "ʚ̴̶̷́.̠ʚ̴̶̷̥̀",
+      "tags": [
+        "sad",
+        "wings"
+      ]
+    },
+    {
+      "id": "sad_919",
+      "text": "ʚ̴̶̷̆ ̯ʚ̴̶̷̆",
+      "tags": [
+        "sad",
+        "wings"
+      ]
+    },
+    {
+      "id": "sad_920",
+      "text": "˃⍨˂̥̥,,",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_921",
+      "text": "˓˓(ᑊᘩᑊ⁎)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_922",
+      "text": "˘︹˘",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_923",
+      "text": "˛˛૮( ꒦ິ ˙̫̮ ꒦ີ)ა ̉ ̉",
+      "tags": [
+        "animal",
+        "crying",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_924",
+      "text": "̗  ̗ര́ ̭ര̀ ̗  ིྀ̗",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_925",
+      "text": "̨(༎ິ῀̫ ༎ິ ̨ )͞˭̳̳̳˭̳̳̳ˍ̿̿ˍ̿ˌ˳ˏ̇⋅∴༣",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_926",
+      "text": "ε(´סּ︵סּ`)з",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_927",
+      "text": "θεθ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_928",
+      "text": "՞-.-՞",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_929",
+      "text": "أ‿أ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_930",
+      "text": "٩(๑꒦ິȏ꒦ິ๑)۶",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_931",
+      "text": "٩(⌯꒦ິ̆ᵔ꒦ິ)۶ᵒᵐᵍᵎᵎᵎ",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_932",
+      "text": "٩꒰ɵ̥̥▿ɵ̥̥●꒱۶",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_933",
+      "text": "߹𖥦߹",
+      "tags": [
+        "crying",
+        "flower",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_934",
+      "text": "੨( ･᷄ ︵･᷅ )ｼ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_935",
+      "text": "દ ¨̯ه૩",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_936",
+      "text": "૮( ꒦ິ⍣꒦ີ)ა",
+      "tags": [
+        "animal",
+        "crying",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_937",
+      "text": "୧༼ ” ✖ ‸ ✖ ” ༽୨",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_938",
+      "text": "ಢ‸ಢ",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_939",
+      "text": "ಥ﹏ಥ",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_940",
+      "text": "ദ്ദി ߹ᯅ߹",
+      "tags": [
+        "crying",
+        "like",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_941",
+      "text": "බ͓⌢බ͓",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_942",
+      "text": "๐•̆ ·̭ •̆๐",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_943",
+      "text": "། ﹒︣ ‸ ﹒︣ །",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_944",
+      "text": "༎ຶ‿༎ຶ",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_945",
+      "text": "༼ ༏༏ີཻ༾ﾍ ༏༏ີཻ༾༾༽༽",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_946",
+      "text": "༼;´༎ຶ ༎ຶ`༽",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_947",
+      "text": "༼இɷஇ༽",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_948",
+      "text": "ཀ ᴗ ཀ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_949",
+      "text": "ᐡ o̴̶̷̥᷄ ̫ o̴̶̷̥᷅ ᐡ",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_950",
+      "text": "ᐡඉ́   ̯ ඉ̀ᐡ♡",
+      "tags": [
+        "love",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_951",
+      "text": "ᔆᵒʳʳᵞ(σTロT)σ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_952",
+      "text": "ᕕ(ಥʖ̯ಥ)ᕗ",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_953",
+      "text": "᪗꒰ྀི ̥_ ̫ _ ̥꒱ྀིଓ",
+      "tags": [
+        "sad",
+        "wings"
+      ]
+    },
+    {
+      "id": "sad_954",
+      "text": "ᶿ᷄ ˈ̯̥̮ ᶿ᷅",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_955",
+      "text": "• ᴗ •̥ ˳ ˳",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_956",
+      "text": "•́.•̀",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_957",
+      "text": "‧º·(˚ ˃̣̣̥⌓˂̣̣̥ )‧º·˚",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_958",
+      "text": "⁝(ृ•ˇ‸ˇ•。 ृ　)ु⁝",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_959",
+      "text": "⁽⁽ ପ( ´｡>༝<｡` )ଓ ⁾⁾",
+      "tags": [
+        "dancing",
+        "sad",
+        "wings"
+      ]
+    },
+    {
+      "id": "sad_960",
+      "text": "⁽⁽ƈ ͡ (ुŏ̥̥̥̥םŏ̥̥̥̥) ु",
+      "tags": [
+        "crying",
+        "dancing",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_961",
+      "text": "⁽⁽ƈ ͡ (ु ˲̥̥̥́ ˱̥̥̥̀) ु⁾⁾",
+      "tags": [
+        "dancing",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_962",
+      "text": "₍( ⌯́⌓⌯̀ )₎",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_963",
+      "text": "₍o̴̶̷᷄︿o̴̶̷̥᷅₎",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_964",
+      "text": "₍o̴̶̷᷄﹏o̴̶̷̥᷅₎",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_965",
+      "text": "₍՞𑁤˃̵ - ˂̵ ՞₎𑁤",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_966",
+      "text": "₍๑o̴̶̷̥᷄﹏o̴̶̷̥᷅๑₎",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_967",
+      "text": "₍ᐡඉ ̫ ඉᐡ₎",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_968",
+      "text": "₍₍ (̨̡ •᷄ω•᷅)̧̢ ₎₎",
+      "tags": [
+        "dancing",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_969",
+      "text": "⎧ᴿᴵᴾ⎫◟◟◟◟◟◟◟◟ ❀◟(ó ̯ ò, )",
+      "tags": [
+        "flower",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_970",
+      "text": "Ⓜɨ ʂ ʂ Ⓨσư (̥ ̥এ́ ̼ এ̥̀)̥̥",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_971",
+      "text": "●︿●",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_972",
+      "text": "◔̯◔⋆꙳",
+      "tags": [
+        "sad",
+        "star"
+      ]
+    },
+    {
+      "id": "sad_973",
+      "text": "◠̈",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_974",
+      "text": "☭(;´༎ຶᾥ༎ຶ`)☭",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_975",
+      "text": "⸝⸝o̴̶̷᷄ o̴̶̷̥᷅⸝⸝",
+      "tags": [
+        "blush",
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_976",
+      "text": "⸝⸝ʚ̴̶̷̆ ̯ʚ̴̶̷̆⸝⸝",
+      "tags": [
+        "blush",
+        "sad",
+        "wings"
+      ]
+    },
+    {
+      "id": "sad_977",
+      "text": "⸝⸝ʚ̴̶̷̆ﻌʚ̴̶̷̆⸝⸝",
+      "tags": [
+        "blush",
+        "sad",
+        "wings"
+      ]
+    },
+    {
+      "id": "sad_978",
+      "text": "⺣̤̯",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_979",
+      "text": "⺣͈̯",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_980",
+      "text": "。゜゜(´Ｏ`) ゜゜。",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_981",
+      "text": "ヽ(⸄﹏⸅)𐃷",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_982",
+      "text": "ヽ༼ಢ_ಢ༽ﾉ",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_983",
+      "text": "ꂧ᷆◞८̯◟ꂧ᷆",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_984",
+      "text": "ꃼ.̫ ꃼ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_985",
+      "text": "ꉂ ◟⌓̈⃝◞",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_986",
+      "text": "ꌩ-ꌩ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_987",
+      "text": "꒦ິȏ꒦ິ",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_988",
+      "text": "꒪⌓꒪",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_989",
+      "text": "꒰ ⌯́⌓⌯̀  ꒱💧",
+      "tags": [
+        "flower",
+        "love",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_990",
+      "text": "꒰(つ´ᝪ`)꒱",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_991",
+      "text": "꒰(つ´Ⱉ`)꒱",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_992",
+      "text": "꒰˘̩̩̩⌣˘̩̩̩๑꒱♡",
+      "tags": [
+        "love",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_993",
+      "text": "꒰˵•꘍•˵꒱",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_994",
+      "text": "꒰๑ ᷄ω ᷅꒱",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_995",
+      "text": "꒰ᐡ⌯᷄︎  ̫ ⌯᷅︎ ᐡ꒱",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_996",
+      "text": "꒰⌯͒•̩̩̩́ ˑ̫ •̩̩̩̀⌯͒꒱",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_997",
+      "text": "꒰⌯͒•̩̩̩́ ᴗ •̩̩̩̀⌯͒꒱",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_998",
+      "text": "꒰⑅ᵕ̆‧̯ᵕ̆⑅꒱",
+      "tags": [
+        "ribbon",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_999",
+      "text": "🥺ྀི",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1000",
+      "text": "（߹𖥦߹）",
+      "tags": [
+        "crying",
+        "flower",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1001",
+      "text": "｡:ﾟ(;´∩`;)ﾟ:｡",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1002",
+      "text": "｡°( ⁰̴̷̷ ؔ⁰̴̷̷)°｡",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1003",
+      "text": "｡°(°°᷄◠°᷅°)°｡",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1004",
+      "text": "｡･ﾟﾟ*(>д<)*ﾟﾟ･｡",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1005",
+      "text": "｡ﾟ( ﾟஇ‸இﾟ)ﾟ｡",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1006",
+      "text": "｡ﾟ(ﾟ´Д`ﾟ)ﾟ｡",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1007",
+      "text": "｡ﾟ･ (>﹏<) ･ﾟ｡",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1008",
+      "text": "･ิĹ̯･ิ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1009",
+      "text": "･᷄ ︵･᷅",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1010",
+      "text": "(༎ຶꈊ༎ຶ╬)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1011",
+      "text": "(;´Д`)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1012",
+      "text": "(;´・`)>",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1013",
+      "text": "๑•̥﹏•̥๑",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1014",
+      "text": "ღ╰⋃╯ღ•̥̑ .̮ •̥̑)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1015",
+      "text": "ᵒ̴̶̷̥́·̫ᵒ̴̶̷̣̥̀",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1016",
+      "text": "( ᵒ̴̶̷̥́ ⌃ ᵒ̴̶̷̣̥̀ )",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1017",
+      "text": "◟( ᵒ̴̶̷̥́ ·̫ ᵒ̴̶̷̣̥̀ )",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1018",
+      "text": "( ⚈̥̥̥̥̥́⌢⚈̥̥̥̥̥̀)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1019",
+      "text": "( ⸝⸝ ̯ʚ̴̶̷̆⸝⸝ )",
+      "tags": [
+        "blush",
+        "cute",
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1020",
+      "text": "( ᵒ̴̶̷̥᷅ᗨᵒ̴̶̷̥᷅ )",
+      "tags": [
+        "crying",
+        "cute",
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1021",
+      "text": "( ᵒ̴̶̷᷄꒳ᵒ̴̶̷᷅ )💧",
+      "tags": [
+        "crying",
+        "sad",
+        "sparkling-eyes",
+        "teary"
+      ]
+    },
+    {
+      "id": "sad_1022",
+      "text": "(˶ㅠ,ㅠ˶)",
+      "tags": [
+        "crying",
+        "cute",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1023",
+      "text": "ɵ̷̥̥᷄ˬɵ̷̥̥᷅",
+      "tags": [
+        "cute",
+        "sad",
+        "teary"
+      ]
+    },
+    {
+      "id": "sad_1024",
+      "text": "ಢ_ಢ",
+      "tags": [
+        "crying",
+        "sad",
+        "serious"
+      ]
+    },
+    {
+      "id": "sad_1025",
+      "text": "ԅ( ¯་། ¯ԅ)",
+      "tags": [
+        "drooling",
+        "sad",
+        "vomiting-blood"
+      ]
+    },
+    {
+      "id": "sad_1026",
+      "text": "(უŏ﹏ŏ)უ.｡oO",
+      "tags": [
+        "sad",
+        "scared",
+        "trembling"
+      ]
+    },
+    {
+      "id": "sad_1027",
+      "text": "(  •̥-•̥ )♡",
+      "tags": [
+        "love",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1028",
+      "text": "(﹏•̥ ̫ •̥﹏)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1029",
+      "text": "₊⁺♡̶꒰ᐡ៸៸᳐◞̴̶̷̤ ̫ ◟̴̶̷̤៸៸᳐ᐡ꒱♡̶₊⁺",
+      "tags": [
+        "love",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1030",
+      "text": "ᵕ̩̩࿀ᵕ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1031",
+      "text": "˃̵͈᷄ ᎔ ˂̵͈᷅",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1032",
+      "text": "(ᯣ̆ ̯ᯣꠥꠦ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1033",
+      "text": "˶ᵒ̴̶̷᷄‸ᵒ̴̶̷̥᷅˶",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1034",
+      "text": "( ⸍›̥̥̥ ᜊ ‹̥̥̥ ⸌)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1035",
+      "text": "ꌩ  ̫ ꌩ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1036",
+      "text": "ʚ̴̶̷̆_ʚ̴̶̷̆",
+      "tags": [
+        "sad",
+        "wings"
+      ]
+    },
+    {
+      "id": "sad_1037",
+      "text": "⸝⸝ʚ̴̶̷̆_ʚ̴̶̷̆⸝⸝",
+      "tags": [
+        "blush",
+        "sad",
+        "wings"
+      ]
+    },
+    {
+      "id": "sad_1038",
+      "text": "꒰՞ɞ̴̶̷̥⩊ɞ̴̶̷̥՞꒱֯",
+      "tags": [
+        "sad",
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "sad_1039",
+      "text": "ඉ  ඉ♡",
+      "tags": [
+        "love",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1040",
+      "text": "|•͈ ·̫ •͈ ᐡ)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1041",
+      "text": "^ᴗ̥̥  ̫ ᴗ̥^",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1042",
+      "text": "(՞•̥ ̫ •̥՞)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1043",
+      "text": "｡°໒꒰ྀི °´ᯅ`⸝⸝° ꒱ྀི১°｡",
+      "tags": [
+        "blush",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1044",
+      "text": "૮꒰ ⸝⸝ɵ̷̥̥᷄꒶̭ɵ̷̥̥᷅⸝⸝ ꒱ა",
+      "tags": [
+        "animal",
+        "blush",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1045",
+      "text": "૮꒰ྀི ˶ ര́  ̭ ര̀ ˶ ꒱ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1046",
+      "text": "//˖°｡ㅠᯅㅠ｡˖°//",
+      "tags": [
+        "blush",
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1047",
+      "text": "( >̶̥̥̥᷄д<̶̥̥̥᷅ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1048",
+      "text": ":(˘ ̥›⧿‹ ̥˘):",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1049",
+      "text": "･･(ọ̣̥᷄᎔ọ̣̥᷅)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1050",
+      "text": "૮꒰• ‸ • ྀི꒱ა",
+      "tags": [
+        "animal",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1051",
+      "text": "｡ﾟʕ ฅ  ฅ ʔﾟ｡",
+      "tags": [
+        "animal",
+        "bear",
+        "cat",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1052",
+      "text": "(˘̩̩̩.˘̩̩̩ƪ)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1053",
+      "text": "૮₍ ͒ ˃̣̣̥᷄ ꇵ͒ ˂̣̣̥᷅ ₎ა",
+      "tags": [
+        "animal",
+        "crying",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1054",
+      "text": "໒ 𓏼ཾ›̥̥̥ ·̭ ‹̥̥̥ 𓏼ིྀ১",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1055",
+      "text": "૮꒰ྀི ◞ ⤙ ภ ꒱ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1056",
+      "text": "ᥩꌩ-ꌩᥩ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1057",
+      "text": "(´•⩊•̥`)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1058",
+      "text": "｡₍°´◠`°₎｡",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1059",
+      "text": "(ᯫ᳐ฅᵕ  ᵕ̥ฅᯫ᳐)",
+      "tags": [
+        "animal",
+        "cat",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1060",
+      "text": "૮   ̥› ˕ ‹ ̥` ა",
+      "tags": [
+        "animal",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1061",
+      "text": "(( ᎔ ′̥̥̥ ꒳ ‵̥̥̥ ᎔ ))",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1062",
+      "text": "(  •̥ ࿁ •̥ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1063",
+      "text": "(*°̧̧̧꒳°̧̧̧*)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1064",
+      "text": "๐·°૮(ྀི ৹˃̵~˂̵৹ )ྀིა°·๐",
+      "tags": [
+        "animal",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1065",
+      "text": "ᵕʖ̯ᵕ̩̩",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1066",
+      "text": "₍ᐢ ›̥̥̥   ̫  ‹̥̥̥ ᐢ₎",
+      "tags": [
+        "animal",
+        "rabbit",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1067",
+      "text": ":(˘｡˃⧿˂｡˘):",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1068",
+      "text": "(⸝⸝⸝o̴̶̷̥᷄ - o̴̶̷̥᷅⸝⸝⸝)",
+      "tags": [
+        "blush",
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1069",
+      "text": "₍ˆ꜆•̥  ̫ •̥꜀ˆ₎",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1070",
+      "text": "｡ﾟ(ﾟ-᷅⩊-᷄ ﾟ)ﾟ｡",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1071",
+      "text": "(っ ˃̣̣̥᷄︵˂̣̣̥᷅ )っ⁾⁾",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1072",
+      "text": "( ⋅́◡̶̑⋅̀ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1073",
+      "text": "₍ ՞ ′̥̥̥ ˙̫ ‵̥̥̥ ՞ ₎",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1074",
+      "text": "(っ ´߹ᯅ߹)っ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1075",
+      "text": "૮꒰ྀི∩⸝⸝o̴̶̷᷄ ๑ o̴̶̷̥᷅⸝⸝∩꒱ྀིა",
+      "tags": [
+        "animal",
+        "blush",
+        "dog",
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1076",
+      "text": "( ᵕ̩̩ㅅᵕ̩̩　っ　)っ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1077",
+      "text": "₍ᐢ ᵕ̩̩ㅅᵕ̩̩ ᐢ₎",
+      "tags": [
+        "animal",
+        "rabbit",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1078",
+      "text": "ⁿ›̥̥̥ ⩊ ‹ⁿ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1079",
+      "text": "꒰ᐢ т ‧̫ т ᐢ꒱",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1080",
+      "text": "( ˘̩̩̩ω˘̩̩̩ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1081",
+      "text": "ˊ• ·̭ •̥`",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1082",
+      "text": "(ᐡ´•̥ ω •̥` ᐡ)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1083",
+      "text": "(ᐡ⸝⸝•̥  ̫ •̥⸝⸝ᐡ)",
+      "tags": [
+        "blush",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1084",
+      "text": "₍ᐢ   •̥ - •̥   ᐢ₎",
+      "tags": [
+        "animal",
+        "rabbit",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1085",
+      "text": "（ īī.īī ）",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1086",
+      "text": "˶o̴̶̷᷄ ﻌ o̴̶̷̥᷅˵",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1087",
+      "text": "(ᵕ⩊ᵕ̩̩ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1088",
+      "text": "(՞⸝⸝o̴̶̷̥᷅  ̫ o̴̶̷̥᷅⸝⸝՞)",
+      "tags": [
+        "blush",
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1089",
+      "text": "（ ߹ㅅ߹ ）",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1090",
+      "text": "(  .   ̫  . ̥  )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1091",
+      "text": "‧º·(˚ ˃̣̣̥ ˂̣̣̥ )‧º·",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1092",
+      "text": "( T ⩌ T　)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1093",
+      "text": "(｡•̆ ̱ ก̀)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1094",
+      "text": "｡°(՞🅧 ᵜ 🅧՞)°｡",
+      "tags": [
+        "flower",
+        "music",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1095",
+      "text": "(ᐡ ᵕ ̫ ᵕ̩̩ ᐡ)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1096",
+      "text": "(  ᵕ - ᵕ̩̩  )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1097",
+      "text": "(՞っ╥ ᯅ ╥՞)っ",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1098",
+      "text": "ଘ( ⸝⸝σ̴̶̷̥́ ɞσ̴̶̷̀⸝⸝⸝)ଓ",
+      "tags": [
+        "blush",
+        "sad",
+        "wings"
+      ]
+    },
+    {
+      "id": "sad_1099",
+      "text": "߹ ³߹ ྀི",
+      "tags": [
+        "kiss",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1100",
+      "text": "໒ ᩧੑ𓏼ཾ. ·̭ .𓏼ིྀ১",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1101",
+      "text": "૮₍ɵ̷﹏ɵ̷̥̥᷅₎ა",
+      "tags": [
+        "animal",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1102",
+      "text": "໒꒰ᜊ꒦^꒦ᜊ ꒱ა",
+      "tags": [
+        "animal",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1103",
+      "text": "⩌ ᯅ ⩌",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1104",
+      "text": "૮  ›̥̥̥ ⸝⸝ ‹̥̥  ྀིა",
+      "tags": [
+        "animal",
+        "blush",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1105",
+      "text": "ʕ ﹷ ᴥ ﹷʔ",
+      "tags": [
+        "animal",
+        "bear",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1106",
+      "text": "ʕ º ᴥ ºʔ",
+      "tags": [
+        "animal",
+        "bear",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1107",
+      "text": "ಇ.ಇ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1108",
+      "text": "( \" 0 ﹏  0 )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1109",
+      "text": "⦕(>ロ<)⦖",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1110",
+      "text": "𐔌՞꜆ ≧ ㅁ≦꜀՞𐦯",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1111",
+      "text": "ଘ꒰づ ﹏ < ꒱ଓ ♡",
+      "tags": [
+        "love",
+        "sad",
+        "wings"
+      ]
+    },
+    {
+      "id": "sad_1112",
+      "text": "𐔌՞꜆˃̣̣̥⋏˂̣̣̥꜀՞𐦯",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1113",
+      "text": ".·°՞(っ-ᯅ-ς)՞°·.",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1114",
+      "text": "｡ﾟ(ﾟ ◜ᴗ◝ﾟ)ﾟ｡",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1115",
+      "text": "(ᵕ •̥ · •̥ ᵕ)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1116",
+      "text": "(^⊃•̥∽•̥^)ﾉ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1117",
+      "text": "（ ᵕ̩̩ ᵕ̩̩ ）",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1118",
+      "text": "૮( ᵕ̩̩ – ᵕ̩̩ c)ა",
+      "tags": [
+        "animal",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1119",
+      "text": "ᴗ̥̥ .̼ ᴗ̥",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1120",
+      "text": "（ •̥  ̫ •̥ ）",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1121",
+      "text": "(⌯˃̶᷄ᗝ˂̶̥᷅⌯)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1122",
+      "text": "（•̥̥̥ ࿁ •̥̥̥）",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1123",
+      "text": "ﾟ(ﾟ`꒳´ ﾟ)ﾟ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1124",
+      "text": "૮( ᵕ̩̩ - ᵕ̩̩ c)ა",
+      "tags": [
+        "animal",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1125",
+      "text": "𐔌՞⁔т · т⁔՞𐦯",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1126",
+      "text": "( ⊃⸝⸝• · •̥⸝⸝)⊃",
+      "tags": [
+        "blush",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1127",
+      "text": "ଘ( ཫ . ᵔ )ﾉ",
+      "tags": [
+        "sad",
+        "wings"
+      ]
+    },
+    {
+      "id": "sad_1128",
+      "text": "૮꒰ ⸝⸝ ›̥̥̥ ·̭ ‹̥̥ ꒱ა",
+      "tags": [
+        "animal",
+        "blush",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1129",
+      "text": "૮꒰˶• ·̭ •̥˶ ꒱ა",
+      "tags": [
+        "animal",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1130",
+      "text": "(∴ o̴̶̷᷄ ·̭ o̴̶̷̥᷅ ∴)",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1131",
+      "text": "｡°(° ◜ᯅ◝.)°｡",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1132",
+      "text": ".·°՞(¯□¯)՞°·.",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1133",
+      "text": "૮ ྀི ′̥̥̥ ᵔ ‵̥̥̥  ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1134",
+      "text": "｡・°°・(⊃T_T⊂)・°°・。",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1135",
+      "text": "｡･ﾟ･꒰՞o̴̶̷̤ᾥo̴̶̷̤՞꒱･ﾟ･｡",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1136",
+      "text": "꒰ᐡ´т ‧̫ т ̀ ᐡ꒱",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1137",
+      "text": "꒰ ᐢ ◞‸◟ᐢ꒱",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1138",
+      "text": "(̨̡ ꒪ͧд꒪ͧ )̧̢",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1139",
+      "text": "(ᐡ o̴̶̷̥᷄  ̫ o̴̶̷̥᷅ ᐡ)",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1140",
+      "text": "｡°꒰ ՞ ´ ᗣ`°꒱°｡",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1141",
+      "text": "˖*٩꒰｡‾᷅⌑‾᷅｡;꒱۶ఽ*.·",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1142",
+      "text": "( ʘ̥ ʘ̥ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1143",
+      "text": "‧⁺(இㅅஇ⸝⸝ )",
+      "tags": [
+        "blush",
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1144",
+      "text": "⸝⸝o̴̶̷̥᷅  ̫ o̴̶̷̥᷅⸝⸝",
+      "tags": [
+        "blush",
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1145",
+      "text": "(ᐡ ̥_   ̫ _ ̥ᐡ) ఇ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1146",
+      "text": "₍˘т т˘₎",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1147",
+      "text": "｡ﾟﾟ(*´□`*｡)°ﾟ｡",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1148",
+      "text": "(இωஇ)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1149",
+      "text": "(⸝⸝⸝ᵒ̴̶̥́ ⌑ ᵒ̴̶̣̥̀⸝⸝⸝)",
+      "tags": [
+        "blush",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1150",
+      "text": "(ᐡっ ̫ •̥⸝⸝ᐡ)",
+      "tags": [
+        "blush",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1151",
+      "text": "໒꒰ྀི ᴗ͈   ̫  ᴗ͈ ꒱ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1152",
+      "text": "໒꒰ྀི˃ ⌑ ˂ഃ ꒱ྀི১",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1153",
+      "text": "･໒இ ๑ இ ১",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1154",
+      "text": "꒰ᐢ ›̥̥̥ ๑ ‹̥̥ᐢ꒱",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1155",
+      "text": "｡ʕ ฅ ฅ ʔﾟ｡",
+      "tags": [
+        "animal",
+        "bear",
+        "cat",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1156",
+      "text": "ʕ✿,,´᎑ ﻌ ก̀,ʔ.｡o",
+      "tags": [
+        "animal",
+        "bear",
+        "flower",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1157",
+      "text": "૮꒰ ›̥̥̥ ⸝⸝ ‹̥̥ ꒱ა♡",
+      "tags": [
+        "animal",
+        "blush",
+        "dog",
+        "love",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1158",
+      "text": "(˃̣̣̥᷄   ̯ ˂̣̣̥᷅ ◦)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1159",
+      "text": "‧º·( ˃̣̣̥ ˓˳ ˂̣̣̥ )‧º·˚",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1160",
+      "text": "(  ʚ̴̶̷́ ༝ ʚ̴̶̷̥̀  )",
+      "tags": [
+        "sad",
+        "wings"
+      ]
+    },
+    {
+      "id": "sad_1161",
+      "text": "(☍ω⁰)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1162",
+      "text": "(இ-இ )",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1163",
+      "text": "｡°(° ᷄ᯅ ᷅°)°｡",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1164",
+      "text": "(  ′̥̥̥ ˙̫ ‵̥̥̥  )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1165",
+      "text": "（т▽т）",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1166",
+      "text": "｡°₍´ฅ꒳ฅ`₎°｡",
+      "tags": [
+        "animal",
+        "cat",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1167",
+      "text": "૮₍ ˃̣̣̥᷄ - ˂̣̣̥᷅ ₎ა",
+      "tags": [
+        "animal",
+        "crying",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1168",
+      "text": "(つ︿◕｡)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1169",
+      "text": "꒰ᐢ⸝⸝´ඉᯅඉ⸝⸝ᐢ꒱",
+      "tags": [
+        "blush",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1170",
+      "text": "₍ᐢᵒ̴̶̷̥́  ·̮ ᵒ̴̶̷̥́ ᐢ₎",
+      "tags": [
+        "animal",
+        "rabbit",
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1171",
+      "text": "｡ﾟ(ﾟ`ω´ﾟ)ﾟ｡",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1172",
+      "text": "(ˆ꜆•̥ ·̭ •̥꜀ˆ)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1173",
+      "text": "ᐠ( ᐪᐤᐪ )ᐟ♡♡",
+      "tags": [
+        "love",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1174",
+      "text": "（◜ ̯◝ ）",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1175",
+      "text": "(･᷄  ̯･᷅)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1176",
+      "text": "૮₍´›̥̥̥ ᜊ ‹̥̥̥ `₎ა",
+      "tags": [
+        "animal",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1177",
+      "text": "໒꒰ྀི´ ᵔ  ` ꒱ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1178",
+      "text": "૮꒰ྀི ᴗ͈ ˕ ᴗ͈ ꒱ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1179",
+      "text": "໒꒰ྀི o̴̶̷̤  ̯o̴̶̷̤  ꒱ྀི১",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1180",
+      "text": "૮꒰ྀི⸝⸝◞ ˕ ◟⸝⸝꒱ྀིა",
+      "tags": [
+        "animal",
+        "blush",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1181",
+      "text": "໒꒰ྀི •̥  ̯ •̥ ゙ ꒱ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1182",
+      "text": "໒꒰ྀིっ˕‹̥̥̥ ꒱ྀི১",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1183",
+      "text": "૮꒰ྀི⸝⸝⸝ ◜. ก̀⸝⸝⸝ ꒱ྀིა",
+      "tags": [
+        "animal",
+        "blush",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1184",
+      "text": "˃̣̣̥ᯅ˂̣̣̥",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1185",
+      "text": "૮₍๑ㅠᯅㅠ๑₎ა",
+      "tags": [
+        "animal",
+        "crying",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1186",
+      "text": "ᐡ´т ‧̫ т ᐡ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1187",
+      "text": "ᗜ•   ̯ •̥ ᗜ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1188",
+      "text": "(ᐡ•͈ ·̫ •͈ᐡ )。",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1189",
+      "text": "૮ ◞ ⸝⸝ ◟ ྀིა",
+      "tags": [
+        "animal",
+        "blush",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1190",
+      "text": "(ᐢT ·̫ Tᐢ)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1191",
+      "text": "(ᐡ ′̥̥̥ ˙̫ ‵̥̥̥  ᐡ)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1192",
+      "text": "(٭ॢꏿ᷄ ູ̠ꏿ᷅) ॢ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1193",
+      "text": "｡･ﾟ꜀( ꜆>-< ̥)꜆ﾟ･｡",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1194",
+      "text": "o̴̶̷᷄𖧉o̴̶̷̥᷅",
+      "tags": [
+        "flower",
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1195",
+      "text": "( • ̫ •̥ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1196",
+      "text": "(˘•̥⧿•̥˘ )♡♡",
+      "tags": [
+        "love",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1197",
+      "text": "꒰ᐡ⸝⸝ㅠ ·̫ ㅠ⸝⸝ᐡ꒱♡",
+      "tags": [
+        "blush",
+        "crying",
+        "love",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1198",
+      "text": "(՞⸝⸝´•̥̥̥㉦•̥̥̥`⸝⸝՞)",
+      "tags": [
+        "blush",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1199",
+      "text": "(∩∩⸝⸝)՞ ՞",
+      "tags": [
+        "blush",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1200",
+      "text": "｡° (ꢳࡇꢳ) °｡",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1201",
+      "text": "｡° °｡ﾟ(ﾟ`ᯅ´ ﾟ)ﾟﾆｰ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1202",
+      "text": "𑁨(ꕕ͈ ̰ꕕ͈)۶꜆꜄꜆",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1203",
+      "text": "|⌓ ･̥᷅)…",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1204",
+      "text": "(՞ ˶• •̥˶՞)︎",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1205",
+      "text": "( ˘•∽•˘ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1206",
+      "text": "ヽ`､ヽ`(。・︿ ・。)ヽ`､ヽ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1207",
+      "text": "⋮( -̥᷅ ·̭ -̥᷄)⋮",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1208",
+      "text": "Ⲽꢏ( ･̥᷄  ･̥᷅ )ꢖⲼ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1209",
+      "text": "（߹-߹）",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1210",
+      "text": "₍ᐢ˶• ·̭ กᐢ₎",
+      "tags": [
+        "animal",
+        "rabbit",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1211",
+      "text": ":(˘•̥ㅁ•̥˘ ):",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1212",
+      "text": "߹ - ߹",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1213",
+      "text": "т  ̫ т",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1214",
+      "text": "(҂ ꒦ິヮ꒦ິ)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1215",
+      "text": "̗̀(ꀬ⏖ꀬ∴)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1216",
+      "text": "/ᐠ ིྀ ⍝ ⍝マ",
+      "tags": [
+        "animal",
+        "cat",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1217",
+      "text": "૮꒰ ྀྀི⸝⸝›̥̥̥ ·̭ ‹̥̥̥⸝⸝꒱১",
+      "tags": [
+        "animal",
+        "blush",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1218",
+      "text": "⸮⩺̪⩹?",
+      "tags": [
+        "question",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1219",
+      "text": "ᴗ͈̥̥̥̆‸ᴗ͈̥̥̥̆",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1220",
+      "text": "(˘̩̩̩ヮ˘)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1221",
+      "text": "૮₍っ⸝⸝ o̴̶̷᷄ ̫ o̴̶̷̥᷅⸝⸝ ₎ა",
+      "tags": [
+        "animal",
+        "blush",
+        "dog",
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1222",
+      "text": "૮₍っ ̫ •̥⸝⸝ ₎ა",
+      "tags": [
+        "animal",
+        "blush",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1223",
+      "text": "૮ ⸝⸝o̴̶̷᷄ ·̭ o̴̶̷̥᷅⸝⸝ ྀིა",
+      "tags": [
+        "animal",
+        "blush",
+        "dog",
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1224",
+      "text": "(՞•̥ ̫•՞)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1225",
+      "text": "( ᐪ ᐪ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1226",
+      "text": "ฅ(= ͡༎ຶ ᆽ ͡༎ຶ =)∫",
+      "tags": [
+        "animal",
+        "cat",
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1227",
+      "text": "꒰ʋ·͈ ﻌ ·͈ʋ꒱ ♡⁼³",
+      "tags": [
+        "love",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1228",
+      "text": "꒳•͈ ﻌ •͈꒳",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1229",
+      "text": "૮꒰ 𓂂o̴̶̷᷄ ·̭ o̴̶̷̥᷅𓂂 ꒱ა",
+      "tags": [
+        "animal",
+        "dog",
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1230",
+      "text": "(⸝⸝⸝⋅⃘᷄﹏⋅⃘᷅⸝⸝⸝)",
+      "tags": [
+        "blush",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1231",
+      "text": "(˶> _ <˶)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1232",
+      "text": "(⁰᎔⁰ก̀)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1233",
+      "text": "ˊ•̥ ̯ •̥`",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1234",
+      "text": "°˚( ˙꒳ˁ　)˒˒",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1235",
+      "text": "(˙ᴖ˙ก̀)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1236",
+      "text": "ˁᵒ̴̶̷᷄·ᵒ̴̶̷᷅ˀ",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1237",
+      "text": "( ʚ̴̶̷́ ༝ ʚ̴̶̷̥̀  )",
+      "tags": [
+        "sad",
+        "wings"
+      ]
+    },
+    {
+      "id": "sad_1238",
+      "text": "₍ᐢ• ‧̫ •̥ᐢ₎",
+      "tags": [
+        "animal",
+        "rabbit",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1239",
+      "text": "( ˘ ٩˘)~",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1240",
+      "text": "( ◠‿ o̴̶̷̥᷅ )",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1241",
+      "text": "ʚʕ •̥ ˕ ິก ʔɞ",
+      "tags": [
+        "animal",
+        "bear",
+        "sad",
+        "wings"
+      ]
+    },
+    {
+      "id": "sad_1242",
+      "text": "໒꒰ྀིっ ̫ ‹̥̥̥ ꒱ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1243",
+      "text": "૮ ˃̣̣̥᷄ᴥ˂̣̣̥᷅ ა",
+      "tags": [
+        "animal",
+        "crying",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1244",
+      "text": "˚‧º·(′̥̥̥ ゝ ‵̥̥̥)‧º·˚",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1245",
+      "text": "˃̣̣̥᷄‸˂̣̣̥᷅",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1246",
+      "text": "˚‧º·(˃̣̣̥˓̭˂̣̣̥)‧º·˚",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1247",
+      "text": "( ´•̥̥̥o•̥̥̥`)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1248",
+      "text": "(´•̥̥̥‸•̥̥̥`)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1249",
+      "text": "( ꈨຶ ˙̫̮ ꈨຶ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1250",
+      "text": "(´. ̯.`)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1251",
+      "text": "(o̴̶̷᷄ ̯o̴̶̷̥᷅)",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1252",
+      "text": "(˘̩̩̩ ˆ ˘̩̩̩)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1253",
+      "text": "( ᵕ ̯ ᵕ̩̩ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1254",
+      "text": "૮₍ o̴̶̷̥᷅.o̴̶̷᷄ ₎ა",
+      "tags": [
+        "animal",
+        "dog",
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1255",
+      "text": "(|||❛︵❛。)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1256",
+      "text": "(´• ͜. •̥`)✧",
+      "tags": [
+        "sad",
+        "star"
+      ]
+    },
+    {
+      "id": "sad_1257",
+      "text": "(´•̥ ᵔ •̥`)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1258",
+      "text": "( ˘•̥ _•̥ ˘ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1259",
+      "text": "(｡ﹷ ‸ ﹷ ✿)",
+      "tags": [
+        "flower",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1260",
+      "text": "｡°(°’-‘°)°｡",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1261",
+      "text": "(৹ᵒ̴̶̷᷄ ฅᵒ̴̶̷᷅৹) ੭",
+      "tags": [
+        "animal",
+        "cat",
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1262",
+      "text": "｡･ﾟ･(ﾟ`ω´ﾟ)･ﾟ･｡",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1263",
+      "text": "( ੭ ›ꪴ .‹ꪴ )੭",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1264",
+      "text": "દ ¨̯ﮦ૩",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1265",
+      "text": "⁎′̥̥̥ ㅅ ‵̥̥̥",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1266",
+      "text": "‧⁺◟( ᵒ̴̶̷̥ ·̫ ᵒ̴̶̷̣ )",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1267",
+      "text": "ʕ ´• ᴥ•̥`ʔ",
+      "tags": [
+        "animal",
+        "bear",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1268",
+      "text": "ʕ ´•̥ ᴥ•̥`ʔ",
+      "tags": [
+        "animal",
+        "bear",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1269",
+      "text": "ʕ ´•̥̥̥ ᴥ•̥̥̥`ʔ",
+      "tags": [
+        "animal",
+        "bear",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1270",
+      "text": "(˘•̥-•̥˘)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1271",
+      "text": "(•̥̥̥⌓•̥̥̥)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1272",
+      "text": "(˘̩̩̩ ‸˘̩ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1273",
+      "text": "( ˃̣̣̥‸˂̣̣̥)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1274",
+      "text": "(-‸-,)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1275",
+      "text": "( •́દ•̩̥̀ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1276",
+      "text": "₍ᐢ˶• ˔ กᐢ₎",
+      "tags": [
+        "animal",
+        "rabbit",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1277",
+      "text": "꒰𖦹ˊᯅˋ𖦹꒱",
+      "tags": [
+        "flower",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1278",
+      "text": "( ᴗ_ᴗ̩̩ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1279",
+      "text": "ミ꙳.ヾ🚰ㅅ🚰ﾉﾞ♡",
+      "tags": [
+        "flower",
+        "love",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1280",
+      "text": ".·⋆(⌒_⌒)⋆·.",
+      "tags": [
+        "sad",
+        "star"
+      ]
+    },
+    {
+      "id": "sad_1281",
+      "text": ". ∙ º º ( › ̯‹ ) º º ∙ .",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1282",
+      "text": "( ᵕ ก )ෆ",
+      "tags": [
+        "love",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1283",
+      "text": "(৹ᵒ̴̶̷᷄﹏ᵒ̴̶̷᷅৹)",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1284",
+      "text": "( ˃ ⌑ ˂ഃ )))",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1285",
+      "text": "( o̴̶̷̥᷅﹏o̴̶̷᷄ )",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1286",
+      "text": "(⸝⸝⸝ᵒ̴̶̷̥́⌑ᵒ̴̶̷̥́⸝⸝⸝)",
+      "tags": [
+        "blush",
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1287",
+      "text": "( •́ ̯•｡̀ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1288",
+      "text": "・ิ_・ิ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1289",
+      "text": "•́︿•̀ ｡",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1290",
+      "text": "˃̶᷄‧̫ ˂̶᷅๑",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1291",
+      "text": "•᷄ ρ•᷅",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1292",
+      "text": "( ≧Д≦)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1293",
+      "text": "(∩︵∩)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1294",
+      "text": "⊛ठ̯⊛",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1295",
+      "text": "ಠ╭╮ಠ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1296",
+      "text": "( ◞᷄દ◟᷅ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1297",
+      "text": "ಗಾ ﹏ ಗಾ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1298",
+      "text": "(⋅⃘˕̭⋅⃘)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1299",
+      "text": "(　-。-)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1300",
+      "text": "（ー△ー；）",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1301",
+      "text": "(ﾉ_ _)ﾉ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1302",
+      "text": "(ﾉ´ｰ`)ﾉ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1303",
+      "text": "ƪ(‾_‾)ʃ",
+      "tags": [
+        "sad",
+        "shrug"
+      ]
+    },
+    {
+      "id": "sad_1304",
+      "text": "ﾍ(;´Д｀ﾍ)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1305",
+      "text": "彡(-_-;)彡",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1306",
+      "text": "˄̞⁽⁽⚑(꒪ͦᴗ̵̍꒪ͦ=͟͟͞͞ ꒪ͦ ˈ̫̮ ꒪ͦ)⚑⁾⁾˄̩̞",
+      "tags": [
+        "running",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1307",
+      "text": "(oT-T)尸~~",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1308",
+      "text": "(⌯˃̶᷄ ﹏ ˂̶᷄⌯)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1309",
+      "text": "（（●´∧｀●））",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1310",
+      "text": "(;*△*;)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1311",
+      "text": "(´；ω；`)",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1312",
+      "text": "(⌯͒⁍̩̩᷄ ɪ ⁍̩̩᷄ฅ͒)",
+      "tags": [
+        "animal",
+        "cat",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1313",
+      "text": "(´;ω;｀)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1314",
+      "text": "゜．(つx･｡`*)゜．・",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1315",
+      "text": "(╯︵╰,)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1316",
+      "text": "((T.T； )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1317",
+      "text": "(Ｔ▽Ｔ)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1318",
+      "text": "（πーπ）",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1319",
+      "text": "ヽ(T-T )ノ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1320",
+      "text": "(ᵒ̴̶̷᷄ωᵒ̴̶̷᷅*•) )੭⁾⁾",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1321",
+      "text": "⚲_⚲",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1322",
+      "text": "(-̩̩-̩̩͡_-̩̩-̩̩͡)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1323",
+      "text": "( o̴̶̷̥᷅︿o̴̶̷᷄ )",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1324",
+      "text": "૮(꒦ິཅ꒦ິ)ა",
+      "tags": [
+        "animal",
+        "crying",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1325",
+      "text": "( '́⌣'̀)/(˘̩̩ε˘̩ƪ)㌧㌧",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1326",
+      "text": "(ꈨຶꎁꈨຶ)۶",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1327",
+      "text": "(●̥ε●̥̀๑)))",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1328",
+      "text": "（˘̩̩̩ε˘̩̩̩）",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1329",
+      "text": "ᴛ.ᴛ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1330",
+      "text": "•͈_•͈",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1331",
+      "text": "( ˃̣̣o˂̣̣ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1332",
+      "text": "(˃̣̣̣̣︿˂̣̣̣̣ )",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1333",
+      "text": "（ ᐡ ߹ 𖥦 ߹ ᐡ ）",
+      "tags": [
+        "flower",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1334",
+      "text": "(ဝ့ 𐭃ဝ့)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1335",
+      "text": "ꈍㅅꈍ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1336",
+      "text": "(•̥̀ ̫ •̥́)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1337",
+      "text": "(ᐡ •̥ ̫ •̥ ᐡ)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1338",
+      "text": "o̴̶̷᷄ ̫ o̴̶̷̥᷅",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1339",
+      "text": "૮꒰ ⑅ ›̥̥̥ ༝ ‹̥̥̥ ꒱ა",
+      "tags": [
+        "animal",
+        "dog",
+        "ribbon",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1340",
+      "text": "( o̴̶̷̥᷅. o̴̶̷̥᷅ )",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1341",
+      "text": "( •̥ ˍ •̥ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1342",
+      "text": "(๑ ⁍̥̥̥᷅ ᴈ⁍̥̥̥᷅)人(⁌̥̥̥᷄ε ⁌̥̥̥᷄ ๑)ｰ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1343",
+      "text": "( ĭ ⩊ ĭ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1344",
+      "text": "(◡ฺ‿ฺ◡ฺ)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1345",
+      "text": "(ʚ̴̶̷́ .̠ ʚ̴̶̷̥̀)",
+      "tags": [
+        "sad",
+        "wings"
+      ]
+    },
+    {
+      "id": "sad_1346",
+      "text": "(͘๑̊ ⸝⸝ >﹏ɞ̴̶̷)⁺‧˚",
+      "tags": [
+        "blush",
+        "sad",
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "sad_1347",
+      "text": "₍ᐢ˵• ࿁ กᐢ₎︎",
+      "tags": [
+        "animal",
+        "rabbit",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1348",
+      "text": "( •ᴗ•̥ ˳ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1349",
+      "text": "˃̣̣̥᷄ ᴖ ˂̣̣̥᷅",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1350",
+      "text": "(´•̥̥̥д•̥̥̥`)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1351",
+      "text": "(｡º̩̩́⌓º̩̩̀).゜",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1352",
+      "text": "ᔪ( ᐪᐤᐪ )ᔭᐤᑋ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1353",
+      "text": "( ´ ᐞ ` )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1354",
+      "text": "( ¯ ¨̯ ¯̥̥ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1355",
+      "text": "｡ﾟ(ﾟ ˙-˙ ﾟ )ﾟ｡",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1356",
+      "text": "｡ﾟ(´つω•`｡)ﾟ｡",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1357",
+      "text": "(˚ ˃̣̣̥⌓˂̣̣̥ ) ‧º",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1358",
+      "text": "( •̥́ ᦷ •̀ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1359",
+      "text": "o̴̶̷̥᷅ ɞ o̴̶̷̥᷅",
+      "tags": [
+        "sad",
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "sad_1360",
+      "text": "ू(ʚ̴̶̷́ .̠ ʚ̴̶̷̥̀ ू)",
+      "tags": [
+        "sad",
+        "wings"
+      ]
+    },
+    {
+      "id": "sad_1361",
+      "text": "(๑´• .̫ •ू`๑)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1362",
+      "text": "ଘ(੭*◕ฺω◕ฺ)੭",
+      "tags": [
+        "sad",
+        "wings"
+      ]
+    },
+    {
+      "id": "sad_1363",
+      "text": "(๑⃙⃘ ˃̶͈̀ロ˂̶͈́)੭ु⁾⁾",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1364",
+      "text": "(⁎ְְ⁍̴ ॄְְ⁍̴⁎)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1365",
+      "text": "(๑මั‸මั๑)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1366",
+      "text": "˞̣̣̣̀ ᶿ᷄ ˈ̯̥̮ ᶿ᷅",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1367",
+      "text": "*⁎ά⁎́ ॄཻ͡⁎̀ूॽ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1368",
+      "text": "ₒ˛˚̣⁽⁽(˃ᾓॄ˂⁎)",
+      "tags": [
+        "dancing",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1369",
+      "text": "ƈ ͡ (ुŏ̥̥̥̥ ‸ ŏ̥̥̥̥) ु",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1370",
+      "text": "…(•̩̩̩̩＿•̩̩̩̩)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1371",
+      "text": "(´•̥̥̥д•̥̥̥`̀ू๑)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1372",
+      "text": "ᴵˈᵐ ᵒᵏ(ᵕ̣̣̣̣̣ ͜ ᵕ̣̣̣̣̣ ˶ )♡",
+      "tags": [
+        "love",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1373",
+      "text": "( つ᷄.̯σ̣̥᷅ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1374",
+      "text": "૮꒰ ⸝⸝ ◞ ˬ ◟ ꒱ა",
+      "tags": [
+        "animal",
+        "blush",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1375",
+      "text": "ᨦʕ •̥ ˕ ก ʔᨩ",
+      "tags": [
+        "animal",
+        "bear",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1376",
+      "text": "⁽⁽(ཀ д ཀ)⁾⁾",
+      "tags": [
+        "dancing",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1377",
+      "text": "( ¨̯ )",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1378",
+      "text": "ᵕ_ᵕ̥̥",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1379",
+      "text": "⁄⁄ ⁄ ⁄⁄⁄ ⁄⁄( ꈨຶꎁꈨຶ)⁄⁄ ⁄ ⁄⁄⁄ ⁄⁄",
+      "tags": [
+        "blush",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1380",
+      "text": "٩(இ ⌓ இ๑)۶",
+      "tags": [
+        "crying",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1381",
+      "text": "૮ ྀི◞͈ ˔ ◟͈ ྀིა ✧˚⋆ ˖ ࣪ .",
+      "tags": [
+        "animal",
+        "dog",
+        "sad",
+        "star"
+      ]
+    },
+    {
+      "id": "sad_1382",
+      "text": "໒꒰ྀི •̥ ̫ •̥ ꒱ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1383",
+      "text": "૮₍ ྀི ⸝⸝ ◞ ˬ ◟ ྀི₎ა",
+      "tags": [
+        "animal",
+        "blush",
+        "dog",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1384",
+      "text": "ᐡඉ́ ̫ ඉ̀ᐡ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1385",
+      "text": "ᐡඉ́ ̯ ඉ̀ᐡ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1386",
+      "text": "｡ﾟ(ﾟ∩´ㅅ`∩ﾟ)ﾟ｡ﾟ",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1387",
+      "text": ".•°(° ＞⌓＜°)°•.",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1388",
+      "text": "•° •° •°(°`ㅁ´ °)°• °•°••° •° •",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1389",
+      "text": "༼ ˃ɷ˂ഃ༽",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1390",
+      "text": "૮₍๑o̴̶̷̥᷅︿o̴̶̷᷄๑₎ა",
+      "tags": [
+        "animal",
+        "dog",
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1391",
+      "text": "(๑o̴̶̷᷄᎔o̴̶̷̥᷅๑)✧",
+      "tags": [
+        "sad",
+        "sparkling-eyes",
+        "star"
+      ]
+    },
+    {
+      "id": "sad_1392",
+      "text": "₍๐o̴̶̷̥᷅ࡇo̴̶̷᷄๐₎ꔪ",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1393",
+      "text": "~( o̴̶̷̥᷅︿o̴̶̷᷄ ~)(~ o̴̶̷̥᷅︿o̴̶̷᷄ )~",
+      "tags": [
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1394",
+      "text": "｡° ૮₍ o̴̶̷᷄⤙o̴̶̷̥᷅ ₎ა °｡",
+      "tags": [
+        "animal",
+        "dog",
+        "sad",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "sad_1395",
+      "text": "( ͒ ඉ .̫ ඉ ͒)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1396",
+      "text": "(꒷ຶ⚇̯ ꒷ຶ)",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1397",
+      "text": "₍ᐢ •᷄- •᷅ ྀིᐢ₎",
+      "tags": [
+        "animal",
+        "rabbit",
+        "sad"
+      ]
+    },
+    {
+      "id": "sad_1398",
+      "text": "(˘•̥⧿•̥˘)",
+      "tags": [
+        "sad"
       ]
     }
   ]

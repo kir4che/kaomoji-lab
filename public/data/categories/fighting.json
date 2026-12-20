@@ -4,8 +4,8 @@
     "en": "fighting",
     "zh-tw": "加油"
   },
-  "preview": "",
-  "lastUpdated": "2026-04-15",
+  "preview": "╭( ･ㅂ･)و )))",
+  "lastUpdated": "2026-12-20",
   "items": [
     {
       "id": "fighting_001",
@@ -204,7 +204,7 @@
     },
     {
       "id": "fighting_043",
-      "text": "٩(｡・ω・｡)﻿و",
+      "text": "٩(｡・ω・｡)و",
       "tags": ["cheer-up", "cute"]
     },
     {
@@ -255,7 +255,7 @@
     {
       "id": "fighting_055",
       "text": "٩(˙ᵕ˙⑅๑)",
-      "tags": ["cheer-up", "smile"]
+      "tags": ["cheer-up", "ribbon", "smile"]
     },
     {
       "id": "fighting_056",
@@ -275,7 +275,7 @@
     {
       "id": "fighting_059",
       "text": "٩꒰ ˘ ³˘꒱۶~♡",
-      "tags": ["cheer-up", "love", "pouting"]
+      "tags": ["cheer-up", "kiss", "love", "pouting"]
     },
     {
       "id": "fighting_060",
@@ -295,7 +295,7 @@
     {
       "id": "fighting_063",
       "text": "((( งᵒ̴̶̷᷅ᐜᵒ̴̶̷᷄)ง三",
-      "tags": ["cheer-up", "motivated"]
+      "tags": ["cheer-up", "motivated", "sparkling-eyes"]
     },
     {
       "id": "fighting_064",
@@ -345,7 +345,7 @@
     {
       "id": "fighting_073",
       "text": "٩(♡ε♡ )۶",
-      "tags": ["cheer-up", "love", "pouting", "thrilled"]
+      "tags": ["cheer-up", "kiss", "love", "pouting", "thrilled"]
     },
     {
       "id": "fighting_074",
@@ -395,7 +395,482 @@
     {
       "id": "fighting_083",
       "text": "꒰𑁬👊⸝⸝＞ヮ＜)꒱",
-      "tags": ["fighting", "attack"]
+      "tags": ["attack", "blush", "fighting"]
+    },
+    {
+      "id": "fighting_084",
+      "text": "ϵ( ‘◇’ )϶🗡️",
+      "tags": ["animal", "bird", "fighting"]
+    },
+    {
+      "id": "fighting_085",
+      "text": "( •̀∀•́ )✧",
+      "tags": ["cheer-up", "fighting", "star"]
+    },
+    {
+      "id": "fighting_086",
+      "text": "(ര̀ᴗര́)و ̑̑",
+      "tags": ["cheer-up", "fighting"]
+    },
+    {
+      "id": "fighting_087",
+      "text": "٩( ′ㅂ`)و ̑̑",
+      "tags": ["cheer-up", "fighting"]
+    },
+    {
+      "id": "fighting_088",
+      "text": "٩(*•̀ᴗ•́*)و",
+      "tags": ["cheer-up", "fighting"]
+    },
+    {
+      "id": "fighting_089",
+      "text": "ೕ(•̀ㅂ•́ )",
+      "tags": ["cheer-up", "fighting"]
+    },
+    {
+      "id": "fighting_090",
+      "text": "ᕦ( •ᗜ•)ᕤ",
+      "tags": ["cheer-up", "fighting"]
+    },
+    {
+      "id": "fighting_091",
+      "text": "ᕦ༼ ˵ ◯ ਊ ◯ ˵ ༽ᕤ",
+      "tags": ["cheer-up", "fighting"]
+    },
+    {
+      "id": "fighting_092",
+      "text": "(*•̀ㅂ•́)و",
+      "tags": ["cheer-up", "fighting"]
+    },
+    {
+      "id": "fighting_093",
+      "text": "\\\\( •̀ω•́ )//",
+      "tags": ["blush", "cheer-up", "fighting"]
+    },
+    {
+      "id": "fighting_094",
+      "text": "٩(๑•̀o•́๑)و FIGHT☆",
+      "tags": ["cheer-up", "fighting", "star"]
+    },
+    {
+      "id": "fighting_095",
+      "text": "٩(๑•̀ㅂ•́)و",
+      "tags": ["cheer-up", "fighting"]
+    },
+    {
+      "id": "fighting_096",
+      "text": "(ര̀⍨ര́)و ̑̑༉",
+      "tags": ["cheer-up", "fighting"]
+    },
+    {
+      "id": "fighting_097",
+      "text": "(ง ͠° ͟ʖ ͡°)ง",
+      "tags": ["cheer-up", "dancing", "fighting"]
+    },
+    {
+      "id": "fighting_098",
+      "text": "(ง •̀ω•́)ง✧",
+      "tags": ["cheer-up", "dancing", "fighting", "star"]
+    },
+    {
+      "id": "fighting_099",
+      "text": "(ง•̀ө•́)ง✧",
+      "tags": ["cheer-up", "dancing", "fighting", "star"]
+    },
+    {
+      "id": "fighting_100",
+      "text": "(ง🔥Д🔥)ง",
+      "tags": ["cheer-up", "dancing", "fighting", "flower", "love"]
+    },
+    {
+      "id": "fighting_101",
+      "text": "(๑•̀ω•́)۶",
+      "tags": ["cheer-up", "fighting"]
+    },
+    {
+      "id": "fighting_102",
+      "text": "ᔦ๑•̀ㅂ•́ᔨو✧",
+      "tags": ["cheer-up", "fighting", "star"]
+    },
+    {
+      "id": "fighting_103",
+      "text": "ᕦ(๑•̀o•́๑)ᕤ",
+      "tags": ["cheer-up", "fighting"]
+    },
+    {
+      "id": "fighting_104",
+      "text": "( •̀ω•́ )✧",
+      "tags": ["cheer-up", "fighting", "star"]
+    },
+    {
+      "id": "fighting_105",
+      "text": "‾͟͟͞(((ꎤ°᷄д°᷅)و ̑̑༉☆))Д´)",
+      "tags": ["cheer-up", "fighting", "star"]
+    },
+    {
+      "id": "fighting_106",
+      "text": "( ◡̀_◡́)ᕤ",
+      "tags": ["cheer-up", "fighting"]
+    },
+    {
+      "id": "fighting_107",
+      "text": "(˵ᕦ﹃ ᕤ ᷅˵)",
+      "tags": ["cheer-up", "fighting"]
+    },
+    {
+      "id": "fighting_108",
+      "text": "(੭•̀ω•́)੭̸*⁺˚",
+      "tags": ["cheer-up", "fighting"]
+    },
+    {
+      "id": "fighting_109",
+      "text": "(੭•̀ω•́)੭̸*✩⁺˚",
+      "tags": ["cheer-up", "fighting", "star"]
+    },
+    {
+      "id": "fighting_110",
+      "text": "(๑و•̀Δ•́)و♡♡(๑•̀o•́๑)۶ FIGHT☆ͦ",
+      "tags": ["cheer-up", "fighting", "love", "star"]
+    },
+    {
+      "id": "fighting_111",
+      "text": "ω･)و ̑̑༉⑩",
+      "tags": ["cheer-up", "fighting"]
+    },
+    {
+      "id": "fighting_112",
+      "text": "ᕦ[ •́ ﹏ •̀ ]⊃¤=[]::::::::>",
+      "tags": ["cheer-up", "fighting"]
+    },
+    {
+      "id": "fighting_113",
+      "text": "│ꒉ:)و ̑̑♡",
+      "tags": ["cheer-up", "fighting", "love"]
+    },
+    {
+      "id": "fighting_114",
+      "text": "( งʺᵒ̴̶̷᷅༬ᵒ̴̶̷᷄)ง ̵͞͞꜆ ̳͞꜄̵̹͟͟ ͟͞ ꜆̠̠̚꜄̹͇͟ᘆ̶̵̹",
+      "tags": ["attack", "fighting", "sparkling-eyes"]
+    },
+    {
+      "id": "fighting_115",
+      "text": "(꜆꜄ `ㆆ⩊ㆆ)꜆꜄꜆",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_116",
+      "text": "=͟͟͞͞(⊃=͟͟͞͞⊃＾o＾)⊃=͟͟͞͞⊃",
+      "tags": ["attack", "fighting", "running"]
+    },
+    {
+      "id": "fighting_117",
+      "text": "ʕ꜆꜄•ᴥ•ʔ꜆꜄꜆",
+      "tags": ["animal", "attack", "bear", "fighting"]
+    },
+    {
+      "id": "fighting_118",
+      "text": "((꜆꜄•ω•)꜆꜄꜆",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_119",
+      "text": "( ･ᯅ･ (🤛🏻",
+      "tags": ["attack", "fighting", "flower", "music"]
+    },
+    {
+      "id": "fighting_120",
+      "text": "( ∩'-' )=͟͟͞͞⊃",
+      "tags": ["attack", "fighting", "running"]
+    },
+    {
+      "id": "fighting_121",
+      "text": "(ᐡ´• ·̫•)꜆))- ₃•)",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_122",
+      "text": "(∩`-´ )⊃))",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_123",
+      "text": "=͟͟͞͞๑و•̀ω•́)‾͟͟͞ว)",
+      "tags": ["attack", "fighting", "running"]
+    },
+    {
+      "id": "fighting_124",
+      "text": "( 　'-' )╮💥)`-' )",
+      "tags": ["attack", "fighting", "flower", "love"]
+    },
+    {
+      "id": "fighting_125",
+      "text": "(๑ ･᷄൧̑ ･᷅๑(🤛🏻",
+      "tags": ["attack", "fighting", "flower", "music"]
+    },
+    {
+      "id": "fighting_126",
+      "text": "‾͟͟͞(੭ ᐕ)=͟͟͞͞⊃)`дﾟ)･;’.",
+      "tags": ["attack", "fighting", "running"]
+    },
+    {
+      "id": "fighting_127",
+      "text": "=͟͟͞͞⊂( ‘ω’∩ )",
+      "tags": ["attack", "fighting", "running"]
+    },
+    {
+      "id": "fighting_128",
+      "text": "(っ>ω･)つ)oﾟ)∵",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_129",
+      "text": "( ˘•ω•˘ )ง⁽˙³˙⁾",
+      "tags": ["attack", "fighting", "kiss"]
+    },
+    {
+      "id": "fighting_130",
+      "text": "ᕙ( \"̮ )ᕗ",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_131",
+      "text": "💪( ・▷・ )",
+      "tags": ["attack", "fighting", "flower", "love"]
+    },
+    {
+      "id": "fighting_132",
+      "text": "👊🏻 ᷇ᵕ ᷆ )？",
+      "tags": ["attack", "fighting", "flower", "love", "music", "question"]
+    },
+    {
+      "id": "fighting_133",
+      "text": "(ง ⁼̴̀꒫⁼̴́)ง ✧ ‧₊˚",
+      "tags": ["attack", "fighting", "star"]
+    },
+    {
+      "id": "fighting_134",
+      "text": "=͟͟͞͞๑و•̀o•́)‾͟͟͞ว)Д´);､;’.･",
+      "tags": ["attack", "fighting", "running"]
+    },
+    {
+      "id": "fighting_135",
+      "text": "(๑•̀༚•́)ฅ",
+      "tags": ["animal", "attack", "cat", "fighting"]
+    },
+    {
+      "id": "fighting_136",
+      "text": "ฅ(๑•̀⩊•́๑)ฅ",
+      "tags": ["animal", "attack", "cat", "fighting"]
+    },
+    {
+      "id": "fighting_137",
+      "text": "٩(˙ ˆ ˙ )۶",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_138",
+      "text": "‹^› ‹(•_•)› ‹^›",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_139",
+      "text": "(づᵔ.ᵔ)づᕦ(ᵔUᵔᕦ)",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_140",
+      "text": "٩(͡๏̯͡๏)۶",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_141",
+      "text": "٩(｡͡•‿•｡)۶",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_142",
+      "text": "Σ(๑꒪⃙⃚᷄ꑣ꒪⃚⃙᷅๑۶)۶",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_143",
+      "text": "✧⁺⸜(･ ᗜ ･ )⸝⁺✧",
+      "tags": ["attack", "fighting", "star"]
+    },
+    {
+      "id": "fighting_144",
+      "text": ".˚ * ⊹ • (๑・▿・๑) • ⊹ * ˚.",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_145",
+      "text": "☆(๑˙꒳˙)ฅ(ʾ˘ʿ๑)\"",
+      "tags": ["animal", "attack", "cat", "fighting", "star"]
+    },
+    {
+      "id": "fighting_146",
+      "text": "( ˙º̬˙ )و",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_147",
+      "text": "٩˙ヘ˙و",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_148",
+      "text": "٩(๑❛◡❛๑)۶",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_149",
+      "text": "=͟͟͞͞(๑•̀ㅁ•́ฅ✧.",
+      "tags": ["animal", "attack", "cat", "fighting", "star"]
+    },
+    {
+      "id": "fighting_150",
+      "text": "꒰๑͒•̀ुꇵ͒•꒱و ̑̑",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_151",
+      "text": "(ง⌐□ل͜□)ง",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_152",
+      "text": "(งಠل͜ಠ)ง",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_153",
+      "text": "(ง ° ͜ ʖ °)ง",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_154",
+      "text": "(ง ͠ ͠° ل͜ °)ง",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_155",
+      "text": "Ｃ≡(・。・Ｃ≡)≡≡≡",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_156",
+      "text": "༼ง’̀-‘́༽ง",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_157",
+      "text": "༼ง ͠ຈ ͟ل͜ ͠ຈ༽ง",
+      "tags": ["attack", "fighting", "lenny-face"]
+    },
+    {
+      "id": "fighting_158",
+      "text": "୧༼◔益◔୧ ༽",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_159",
+      "text": "ᕙﾉ•̀ʖ•́ﾉ୨",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_160",
+      "text": "ϱ(`ન̇´)⁼³̳",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_161",
+      "text": "٩(`･ω･´)و ҉*",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_162",
+      "text": "\\(`•ω•´)/*҉",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_163",
+      "text": "٩( 'ω' )و ٩( 'ω' )و",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_164",
+      "text": "✧ ☆ ٩(`･ω･´)",
+      "tags": ["attack", "fighting", "star"]
+    },
+    {
+      "id": "fighting_165",
+      "text": "▄︻̷̿┻̿═━一",
+      "tags": ["attack", "fighting", "gun"]
+    },
+    {
+      "id": "fighting_166",
+      "text": "⌐╦╦═─",
+      "tags": ["attack", "fighting", "gun"]
+    },
+    {
+      "id": "fighting_167",
+      "text": "━╤デ╦︻(▀̿̿Ĺ̯̿̿▀̿ ̿)",
+      "tags": ["attack", "fighting", "gun"]
+    },
+    {
+      "id": "fighting_168",
+      "text": "(⌐■_■)–︻╦╤─",
+      "tags": ["attack", "fighting", "gun", "sunglasses"]
+    },
+    {
+      "id": "fighting_169",
+      "text": "ᕕ╏ ͡ᵔ ‸ ͡ᵔ ╏و︻̷┻̿═━一",
+      "tags": ["attack", "fighting", "gun"]
+    },
+    {
+      "id": "fighting_170",
+      "text": "┌( ͝° ͜ʖ͡°)=ε/̵͇̿̿/’̿’̿ ̿ └། ๑ _ ๑ །┘",
+      "tags": ["attack", "fighting", "lenny-face"]
+    },
+    {
+      "id": "fighting_171",
+      "text": "╰༼.◕ヮ◕.༽つ¤=[]————",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_172",
+      "text": "༼ง ͠ຈ ͟ل͜ ͠ຈ༽o:[]:::::::>",
+      "tags": ["attack", "fighting", "lenny-face"]
+    },
+    {
+      "id": "fighting_173",
+      "text": "(╯°□°)ຈ҉̛༽̨҉҉ﾉ̨",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_174",
+      "text": "ヾ(;ﾟ⊿ﾟ)ﾉ *～●…",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_175",
+      "text": "!!( ･_･)r鹵~<巛巛巛",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_176",
+      "text": "(૭ ｡•̀ ᵕ •́｡ )૭",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_177",
+      "text": "=͟͟͞͞=͟͟͞͞三❆)’дº);,’:",
+      "tags": ["attack", "fighting"]
+    },
+    {
+      "id": "fighting_178",
+      "text": "=͟͟͞͞(๑•̀=͟͟͞͞(๑•̀д•́=͟͟͞͞(๑•̀д•́๑)=͟͟͞͞(๑•̀д•́)))",
+      "tags": ["attack", "fighting"]
     }
   ]
 }

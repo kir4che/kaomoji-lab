@@ -4,8 +4,8 @@
     "en": "speechless",
     "zh-tw": "無言"
   },
-  "preview": "無言",
-  "lastUpdated": "2026-07-17",
+  "preview": "(¬_¬)ﾉ",
+  "lastUpdated": "2026-12-20",
   "items": [
     {
       "id": "speechless_002",
@@ -21,36 +21,6 @@
       "tags": [
         "speechless",
         "waving"
-      ]
-    },
-    {
-      "id": "speechless_006",
-      "text": "(ノ-_-)ノ ~┻━┻",
-      "tags": [
-        "closed-eyes",
-        "hands-up",
-        "speechless",
-        "table-flip"
-      ]
-    },
-    {
-      "id": "speechless_007",
-      "text": "(._.) ~ ︵ ┻━┻",
-      "tags": [
-        "neutral",
-        "speechless",
-        "table-flip"
-      ]
-    },
-    {
-      "id": "speechless_008",
-      "text": "(/#-_-)/~┻┻〃",
-      "tags": [
-        "closed-eyes",
-        "displeased",
-        "hands-up",
-        "speechless",
-        "table-flip"
       ]
     },
     {
@@ -93,6 +63,7 @@
       "tags": [
         "closed-eyes",
         "displeased",
+        "middle-finger",
         "speechless"
       ]
     },
@@ -488,6 +459,7 @@
       "id": "speechless_135",
       "text": "( ³⌓³)",
       "tags": [
+        "kiss",
         "speechless"
       ]
     },
@@ -497,6 +469,7 @@
       "tags": [
         "cute",
         "dazed",
+        "ribbon",
         "speechless"
       ]
     },
@@ -776,15 +749,6 @@
       ]
     },
     {
-      "id": "speechless_194",
-      "text": "(＃￣□￣)o━∈・・━━━━☆",
-      "tags": [
-        "attack",
-        "closed-eyes",
-        "speechless"
-      ]
-    },
-    {
       "id": "speechless_195",
       "text": "ヾ(。￣□￣)ﾂ",
       "tags": [
@@ -879,172 +843,6 @@
       ]
     },
     {
-      "id": "speechless_215",
-      "text": "(〜￣▽￣)〜",
-      "tags": [
-        "closed-eyes",
-        "confident",
-        "dancing",
-        "happy"
-      ]
-    },
-    {
-      "id": "speechless_216",
-      "text": "└(￣-￣└))",
-      "tags": [
-        "closed-eyes",
-        "confident",
-        "dancing"
-      ]
-    },
-    {
-      "id": "speechless_217",
-      "text": "((┘￣ω￣)┘",
-      "tags": [
-        "closed-eyes",
-        "confident",
-        "dancing"
-      ]
-    },
-    {
-      "id": "speechless_218",
-      "text": "√(￣‥￣√)",
-      "tags": [
-        "closed-eyes",
-        "confident",
-        "dancing"
-      ]
-    },
-    {
-      "id": "speechless_219",
-      "text": "＼(￣▽￣)＼",
-      "tags": [
-        "closed-eyes",
-        "confident",
-        "dancing",
-        "happy"
-      ]
-    },
-    {
-      "id": "speechless_220",
-      "text": "／(￣▽￣)／",
-      "tags": [
-        "closed-eyes",
-        "confident",
-        "dancing",
-        "happy"
-      ]
-    },
-    {
-      "id": "speechless_221",
-      "text": "(〜￣△￣)〜",
-      "tags": [
-        "closed-eyes",
-        "dancing",
-        "helpless"
-      ]
-    },
-    {
-      "id": "speechless_222",
-      "text": "(￣(ｴ)￣)ﾉ",
-      "tags": [
-        "animal",
-        "bear"
-      ]
-    },
-    {
-      "id": "speechless_224",
-      "text": "(￣(エ)￣)ゞ",
-      "tags": [
-        "animal",
-        "bear",
-        "closed-eyes",
-        "scratch",
-        "speechless"
-      ]
-    },
-    {
-      "id": "speechless_225",
-      "text": "(*￣(ｴ)￣*)",
-      "tags": [
-        "bear",
-        "confident",
-        "happiness"
-      ]
-    },
-    {
-      "id": "speechless_226",
-      "text": "ヽ(￣(ｴ)￣)ﾉ",
-      "tags": [
-        "bear"
-      ]
-    },
-    {
-      "id": "speechless_227",
-      "text": "(／￣(ｴ)￣)／",
-      "tags": [
-        "bear"
-      ]
-    },
-    {
-      "id": "speechless_228",
-      "text": "(￣(ｴ)￣)",
-      "tags": [
-        "bear",
-        "cute"
-      ]
-    },
-    {
-      "id": "speechless_229",
-      "text": "⊂(￣(ｴ)￣)⊃",
-      "tags": [
-        "bear",
-        "happiness",
-        "hug"
-      ]
-    },
-    {
-      "id": "speechless_230",
-      "text": "∪￣-￣∪",
-      "tags": [
-        "confident",
-        "dog"
-      ],
-      "similarityDetails": [
-        "字元分佈相似"
-      ]
-    },
-    {
-      "id": "speechless_231",
-      "text": "(￣(ω)￣)",
-      "tags": [
-        "cute",
-        "happiness"
-      ]
-    },
-    {
-      "id": "speechless_232",
-      "text": "ヾ(￣◇￣)ノ〃",
-      "tags": [
-        "surprised"
-      ]
-    },
-    {
-      "id": "speechless_233",
-      "text": "√(￣‥￣√",
-      "tags": [
-        "confident"
-      ]
-    },
-    {
-      "id": "speechless_234",
-      "text": "m(￣ｰ￣)m",
-      "tags": [
-        "confident",
-        "grateful"
-      ]
-    },
-    {
       "id": "speechless_235",
       "text": "（*￣‥￣*）ゝ",
       "tags": [
@@ -1068,37 +866,6 @@
         "closed-eyes",
         "hands-up",
         "speechless"
-      ]
-    },
-    {
-      "id": "speechless_239",
-      "text": "“Φ(￣▽￣Φ)",
-      "tags": [
-        "confident",
-        "dancing"
-      ]
-    },
-    {
-      "id": "speechless_243",
-      "text": "(￣▽￣)ノ",
-      "tags": [
-        "confident",
-        "happy"
-      ]
-    },
-    {
-      "id": "speechless_244",
-      "text": "(￣▽￣)/",
-      "tags": [
-        "happy",
-        "smile"
-      ]
-    },
-    {
-      "id": "speechless_245",
-      "text": "＼(o￣∇￣o)/",
-      "tags": [
-        "closed-eyes"
       ]
     },
     {
@@ -1190,48 +957,6 @@
       ]
     },
     {
-      "id": "speechless_256",
-      "text": "(~￣³￣)~",
-      "tags": [
-        "closed-eyes",
-        "dancing",
-        "helpless",
-        "pouting"
-      ]
-    },
-    {
-      "id": "speechless_257",
-      "text": "(*￣ii￣)",
-      "tags": [
-        "closed-eyes",
-        "thrilled"
-      ]
-    },
-    {
-      "id": "speechless_258",
-      "text": "(￣ ¨ヽ￣)",
-      "tags": [
-        "closed-eyes",
-        "thrilled"
-      ]
-    },
-    {
-      "id": "speechless_259",
-      "text": "(￣ﾊ￣*)",
-      "tags": [
-        "closed-eyes",
-        "thrilled"
-      ]
-    },
-    {
-      "id": "speechless_260",
-      "text": "(\\(￣ﾊ￣))",
-      "tags": [
-        "closed-eyes",
-        "thrilled"
-      ]
-    },
-    {
       "id": "speechless_263",
       "text": "(((￣(￣(￣▽￣)￣)￣)))",
       "tags": [
@@ -1311,6 +1036,118 @@
       "tags": [
         "dazed",
         "serious",
+        "speechless"
+      ]
+    },
+    {
+      "id": "speechless_273",
+      "text": "( ˙σ-˙ )ﾎｼﾞﾎｼﾞ",
+      "tags": [
+        "neutral",
+        "speechless"
+      ]
+    },
+    {
+      "id": "speechless_274",
+      "text": "(ꏿ᷄ωꏿ᷅)",
+      "tags": [
+        "big-eyes",
+        "speechless",
+        "watching"
+      ]
+    },
+    {
+      "id": "speechless_275",
+      "text": "「 -ㅅ-「",
+      "tags": [
+        "cute",
+        "neutral",
+        "speechless"
+      ]
+    },
+    {
+      "id": "speechless_276",
+      "text": "(⌐▨_▨)",
+      "tags": [
+        "speechless",
+        "sunglasses"
+      ]
+    },
+    {
+      "id": "speechless_277",
+      "text": "(￣ー￣(｡-_-｡*)ゝ",
+      "tags": [
+        "closed-eyes",
+        "group",
+        "scratch",
+        "speechless"
+      ]
+    },
+    {
+      "id": "speechless_278",
+      "text": "( ･̆-･̆ )",
+      "tags": [
+        "neutral",
+        "speechless"
+      ]
+    },
+    {
+      "id": "speechless_279",
+      "text": "( – ⌓ – )",
+      "tags": [
+        "neutral",
+        "speechless"
+      ]
+    },
+    {
+      "id": "speechless_280",
+      "text": "._.",
+      "tags": [
+        "neutral",
+        "speechless"
+      ]
+    },
+    {
+      "id": "speechless_281",
+      "text": "【=◈︿◈=】",
+      "tags": [
+        "dazed",
+        "neutral",
+        "speechless"
+      ]
+    },
+    {
+      "id": "speechless_282",
+      "text": "( ̳- · - ̳)",
+      "tags": [
+        "cute",
+        "neutral",
+        "speechless"
+      ]
+    },
+    {
+      "id": "speechless_283",
+      "text": "𝚼_𝚼",
+      "tags": [
+        "neutral",
+        "speechless"
+      ]
+    },
+    {
+      "id": "speechless_284",
+      "text": "(థฺˇ౪ˇథ)",
+      "tags": [
+        "mock",
+        "naughty",
+        "scheming"
+      ]
+    },
+    {
+      "id": "speechless_285",
+      "text": "¯﹃¯",
+      "tags": [
+        "dazed",
+        "drooling",
         "speechless"
       ]
     }

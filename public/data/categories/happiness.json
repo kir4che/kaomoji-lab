@@ -5,7 +5,7 @@
     "zh-tw": "幸福"
   },
   "preview": "ᜊ(꒪ˊ꒳ˋ꒪)ᜊ",
-  "lastUpdated": "2026-07-17",
+  "lastUpdated": "2026-12-20",
   "items": [
     {
       "id": "happiness_001",
@@ -19,6 +19,7 @@
       "id": "happiness_002",
       "text": "꒰ঌ*´◒`*໒꒱",
       "tags": [
+        "angel",
         "happiness",
         "wings"
       ]
@@ -47,7 +48,8 @@
       "tags": [
         "eating",
         "happiness",
-        "舔"
+        "lick",
+        "tongue-out"
       ]
     },
     {
@@ -181,6 +183,7 @@
       "tags": [
         "happiness",
         "love",
+        "ribbon",
         "smile"
       ]
     },
@@ -325,6 +328,7 @@
       "id": "happiness_042",
       "text": "(♡´艸`)",
       "tags": [
+        "giggle",
         "happiness",
         "love",
         "shy"
@@ -343,6 +347,7 @@
       "id": "happiness_044",
       "text": "₍₍ (̨̡⸝⸝´꒳`⸝⸝)̧̢ ₎₎ﾃﾚﾃﾚ…♡",
       "tags": [
+        "blush",
         "happiness",
         "love",
         "shy",
@@ -400,6 +405,7 @@
       "tags": [
         "closed-eyes",
         "hands-up",
+        "kiss",
         "pouting"
       ]
     },
@@ -517,6 +523,7 @@
       "id": "happiness_067",
       "text": "(〃´∀｀)",
       "tags": [
+        "blush",
         "happiness",
         "happy",
         "shy"
@@ -555,6 +562,7 @@
       "id": "happiness_072",
       "text": "<(〃´∀｀〃)>",
       "tags": [
+        "blush",
         "happiness",
         "happy",
         "shy"
@@ -630,6 +638,7 @@
       "id": "happiness_081",
       "text": "(*´∀`艸)",
       "tags": [
+        "giggle",
         "happiness",
         "happy",
         "shy"
@@ -819,6 +828,7 @@
       "id": "happiness_103",
       "text": "૮꒰ ྀི〃´꒳〃꒱ა",
       "tags": [
+        "blush",
         "happiness",
         "sheep",
         "shy"
@@ -912,136 +922,137 @@
       "id": "happiness_114",
       "text": "ヾ(´∀`♡)ﾉ♬",
       "tags": [
-        "happiness",
-        "cheers"
+        "cheers",
+        "happiness"
       ]
     },
     {
       "id": "happiness_115",
       "text": "(♡'ᵕ'♡)らん",
       "tags": [
-        "happiness",
-        "cheers"
+        "cheers",
+        "happiness"
       ]
     },
     {
       "id": "happiness_116",
       "text": "ヽ( ・▽・ )ﾉ ﾗｧｰﾝ♪",
       "tags": [
-        "happiness",
-        "cheers"
+        "cheers",
+        "happiness"
       ]
     },
     {
       "id": "happiness_117",
       "text": "(♡'ᵕ'♡)ʖˋƕʖˋƕ✩⃛˖°",
       "tags": [
-        "happiness",
-        "cheers"
+        "cheers",
+        "happiness"
       ]
     },
     {
       "id": "happiness_118",
       "text": "ヾ(´︶`♡)ﾉ ʖˋƕʖˋƕ~✩⃛˖°",
       "tags": [
-        "happiness",
-        "cheers"
+        "cheers",
+        "happiness"
       ]
     },
     {
       "id": "happiness_119",
       "text": "˛˛ꉂ ೭(˵¯̴͒ꇴ¯̴͒˵)౨” ʖˋƕʖˋƕʓ~✩⃛˖°",
       "tags": [
-        "happiness",
-        "cheers"
+        "cheers",
+        "happiness"
       ]
     },
     {
       "id": "happiness_120",
       "text": "( ˙³˙)ﾗﾝﾗﾝ( ˙³˙)ﾙｰ",
       "tags": [
+        "cheers",
         "happiness",
-        "cheers"
+        "kiss"
       ]
     },
     {
       "id": "happiness_121",
       "text": "(∩*｡･∀･)∩ﾗｧｰﾝ",
       "tags": [
-        "happiness",
-        "cheers"
+        "cheers",
+        "happiness"
       ]
     },
     {
       "id": "happiness_122",
       "text": "(*'∀'*)ﾗﾝ🎶",
       "tags": [
-        "happiness",
-        "cheers"
+        "cheers",
+        "happiness"
       ]
     },
     {
       "id": "happiness_123",
       "text": "ʖˋƕ⸜(☆'ᵕ'☆)⸝ʖˋƕ~✩⃛˖°♪",
       "tags": [
-        "happiness",
-        "cheers"
+        "cheers",
+        "happiness"
       ]
     },
     {
       "id": "happiness_124",
       "text": "⌒Y⌒Y⌒Y⌒ヾ(´ω` )ﾉ ﾗﾝﾗﾝ♪",
       "tags": [
-        "happiness",
-        "cheers"
+        "cheers",
+        "happiness"
       ]
     },
     {
       "id": "happiness_125",
       "text": "( ・▽・ ) ﾗﾝ🎶",
       "tags": [
-        "happiness",
-        "cheers"
+        "cheers",
+        "happiness"
       ]
     },
     {
       "id": "happiness_126",
       "text": "(´・ω・｀)らんらん♪",
       "tags": [
-        "happiness",
-        "cheers"
+        "cheers",
+        "happiness"
       ]
     },
     {
       "id": "happiness_127",
       "text": "ヽ(o･ω･o)ﾉ ﾗﾝﾗﾝ♪",
       "tags": [
-        "happiness",
-        "cheers"
+        "cheers",
+        "happiness"
       ]
     },
     {
       "id": "happiness_128",
       "text": "(乂'ω')ﾗﾝ (〈'ω')〉ﾗﾝ ＼( 'ω')／ ﾙ-",
       "tags": [
-        "happiness",
-        "cheers"
+        "cheers",
+        "happiness"
       ]
     },
     {
       "id": "happiness_129",
-      "text": "\"(♪(o´v'o)♪)ﾗﾝﾗﾝ♪\"",
+      "text": "(♪(o´v'o)♪)ﾗﾝﾗﾝ♪",
       "tags": [
-        "happiness",
-        "cheers"
+        "cheers",
+        "happiness"
       ]
     },
     {
       "id": "happiness_130",
       "text": "♬*(*'v'*)ﾗﾝﾗﾝ♪",
       "tags": [
-        "happiness",
-        "cheers"
+        "cheers",
+        "happiness"
       ]
     },
     {
@@ -1085,14 +1096,6 @@
       ]
     },
     {
-      "id": "happiness_136",
-      "text": "_(;ω;`」_)",
-      "tags": [
-        "sad",
-        "crying"
-      ]
-    },
-    {
       "id": "happiness_137",
       "text": "┏○┓",
       "tags": [
@@ -1120,8 +1123,9 @@
       "id": "happiness_140",
       "text": "꒰՞⸝⸝ᴗ ·̫ ⊂՞꒱♩♡",
       "tags": [
-        "happy",
+        "blush",
         "cute",
+        "happy",
         "sparkle"
       ]
     },
@@ -1129,24 +1133,25 @@
       "id": "happiness_141",
       "text": "っ ᴗ^❤",
       "tags": [
-        "happy",
-        "cute"
+        "cute",
+        "happy"
       ]
     },
     {
       "id": "happiness_142",
       "text": "ᖛ ᖛ )⟡",
       "tags": [
-        "decoration",
-        "cute"
+        "cute",
+        "decoration"
       ]
     },
     {
       "id": "happiness_143",
       "text": "꒰՞⸝⸝ᴗ ·̫ ⊂՞꒱◝✩",
       "tags": [
-        "happy",
+        "blush",
         "cute",
+        "happy",
         "sparkle"
       ]
     },
@@ -1162,33 +1167,34 @@
       "id": "happiness_145",
       "text": "Ò ·̫ Ó",
       "tags": [
-        "happy",
-        "cute"
+        "cute",
+        "happy"
       ]
     },
     {
       "id": "happiness_146",
       "text": "(ˆ꜆ᵒ̴̷͈ · ᵒ̴̷͈ )♡",
       "tags": [
+        "cute",
         "happy",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_147",
       "text": "è ·̫ é",
       "tags": [
-        "happy",
-        "cute"
+        "cute",
+        "happy"
       ]
     },
     {
       "id": "happiness_148",
       "text": "꒰՞⸝⸝⊃ ·̫ <՞꒱❤",
       "tags": [
-        "happy",
+        "blush",
         "cute",
+        "happy",
         "love"
       ]
     },
@@ -1196,25 +1202,16 @@
       "id": "happiness_149",
       "text": "ⁿ›̥̥̥ ⩊ ‹ⁿ♥",
       "tags": [
-        "happy",
-        "cute"
+        "cute",
+        "happy"
       ]
     },
     {
       "id": "happiness_150",
       "text": "^ っ <^⊃━♡.*･ﾟ",
       "tags": [
-        "happy",
         "cute",
-        "love"
-      ]
-    },
-    {
-      "id": "happiness_151",
-      "text": "‎｡꒰ˆִっ. ɞ̴̶̷̥ˆ꒱֯♡⃟",
-      "tags": [
         "happy",
-        "cute",
         "love"
       ]
     },
@@ -1222,8 +1219,8 @@
       "id": "happiness_152",
       "text": "( ៸៸ › ⩊ ‹ ៸៸)♡",
       "tags": [
-        "happy",
         "cute",
+        "happy",
         "love"
       ]
     },
@@ -1231,25 +1228,27 @@
       "id": "happiness_153",
       "text": "ᐢɞ̴̶̷ ·̫ ɞ̴̶̷ᐢ⊃━💕",
       "tags": [
-        "happy",
         "cute",
-        "love"
+        "happy",
+        "love",
+        "sparkling-eyes"
       ]
     },
     {
       "id": "happiness_154",
       "text": "꒰ᐢ っ· ᴗ⸝⸝ᐢ꒱",
       "tags": [
-        "happy",
-        "cute"
+        "blush",
+        "cute",
+        "happy"
       ]
     },
     {
       "id": "happiness_155",
       "text": "ᖛ ᖛ )⟡💕",
       "tags": [
-        "decoration",
         "cute",
+        "decoration",
         "love"
       ]
     },
@@ -1257,8 +1256,8 @@
       "id": "happiness_156",
       "text": "(ˆ⩌⩊⩌ˆ)💘★",
       "tags": [
-        "happy",
         "cute",
+        "happy",
         "love"
       ]
     },
@@ -1266,90 +1265,95 @@
       "id": "happiness_157",
       "text": "( ^ > < )b♡",
       "tags": [
-        "happy",
+        "cool",
         "cute",
-        "cool"
+        "happy"
       ]
     },
     {
       "id": "happiness_159",
       "text": "(´ര ര )",
       "tags": [
-        "happy",
-        "cute"
+        "cute",
+        "happy"
       ]
     },
     {
       "id": "happiness_160",
       "text": "( ᴖ ·̫ ᴖ )💮",
       "tags": [
-        "happy",
+        "cool",
         "cute",
-        "cool"
+        "happy"
       ]
     },
     {
       "id": "happiness_161",
       "text": "𐐃 ·̫ 𐐃",
       "tags": [
-        "happy",
-        "cute"
+        "cute",
+        "happy"
       ]
     },
     {
       "id": "happiness_162",
-      "text": "´ᴗ⸝⸝⸝ᴗ`):",
+      "text": "(´ᴗ⸝⸝⸝ᴗ`):",
       "tags": [
-        "happy",
-        "cute"
+        "blush",
+        "cute",
+        "happy"
       ]
     },
     {
       "id": "happiness_163",
       "text": "っ ᴗ⸝⸝˘ ⸝⸝",
       "tags": [
-        "happy",
-        "cute"
+        "blush",
+        "cute",
+        "happy"
       ]
     },
     {
       "id": "happiness_164",
       "text": "> ·̫ <⸝⸝",
       "tags": [
-        "happy",
-        "cute"
+        "blush",
+        "cute",
+        "happy"
       ]
     },
     {
       "id": "happiness_165",
       "text": "꒰՞っ· ᴗ⸝⸝՞꒱",
       "tags": [
-        "happy",
-        "cute"
+        "blush",
+        "cute",
+        "happy"
       ]
     },
     {
       "id": "happiness_166",
       "text": "(⌯⩌˛⩌⌯)",
       "tags": [
-        "happy",
-        "cute"
+        "cute",
+        "happy"
       ]
     },
     {
       "id": "happiness_167",
       "text": "꒰ᐡ-⸝⸝-ᐡ꒱",
       "tags": [
-        "happy",
-        "cute"
+        "blush",
+        "cute",
+        "happy"
       ]
     },
     {
       "id": "happiness_168",
       "text": "(ᐢ∩ <ᐢ)❤",
       "tags": [
-        "happy",
         "cute",
+        "happy",
         "love"
       ]
     },
@@ -1357,8 +1361,8 @@
       "id": "happiness_169",
       "text": "(՞っ _՞)♡",
       "tags": [
-        "happy",
         "cute",
+        "happy",
         "love"
       ]
     },
@@ -1366,18 +1370,19 @@
       "id": "happiness_170",
       "text": "(ˆ╷ ╷ˆ)🎵💕",
       "tags": [
-        "happy",
         "cute",
-        "music",
-        "love"
+        "happy",
+        "love",
+        "music"
       ]
     },
     {
       "id": "happiness_171",
       "text": "꒰՞⸝⸝ᴗ ·̫ ⊂՞꒱♩",
       "tags": [
-        "happy",
+        "blush",
         "cute",
+        "happy",
         "sparkle"
       ]
     },
@@ -1385,17 +1390,19 @@
       "id": "happiness_172",
       "text": "ˆ⸝⸝> ·̫ <⸝⸝ˆ",
       "tags": [
-        "happy",
-        "cute"
+        "blush",
+        "cute",
+        "happy"
       ]
     },
     {
       "id": "happiness_173",
       "text": "꒰∪ɞ̴̶̷ ·̫ ɞ̴̶̷ ꒱💘⭐",
       "tags": [
-        "happy",
         "cute",
+        "happy",
         "love",
+        "sparkling-eyes",
         "star"
       ]
     },
@@ -1403,8 +1410,8 @@
       "id": "happiness_174",
       "text": "♡ ·̫ ♡",
       "tags": [
-        "happy",
         "cute",
+        "happy",
         "love"
       ]
     },
@@ -1412,26 +1419,28 @@
       "id": "happiness_175",
       "text": "꒰ᐡ⸝⸝ᴗ̤ ɞ̴̶̷⸝⸝꒱♡",
       "tags": [
-        "happy",
+        "blush",
         "cute",
-        "love"
+        "happy",
+        "love",
+        "sparkling-eyes"
       ]
     },
     {
       "id": "happiness_176",
       "text": "( σ̴̶̷̤ . σ̴̶̷̤ )💘",
       "tags": [
-        "happy",
         "cute",
+        "happy",
         "love"
       ]
     },
     {
       "id": "happiness_177",
-      "text": "⊂˙꒳​˙)💕💕",
+      "text": "⊂˙꒳˙)💕💕",
       "tags": [
-        "happy",
         "cute",
+        "happy",
         "love"
       ]
     },
@@ -1439,72 +1448,71 @@
       "id": "happiness_178",
       "text": "＞₃＜",
       "tags": [
-        "happy",
-        "cute"
+        "cute",
+        "happy"
       ]
     },
     {
       "id": "happiness_179",
       "text": "＞ ·̫ ｑ",
       "tags": [
-        "happy",
-        "cute"
+        "cute",
+        "happy"
       ]
     },
     {
       "id": "happiness_180",
       "text": "(♥_♥)",
       "tags": [
-        "happiness",
-        "love",
-        "cute",
         "big-eyes",
-        "sad"
+        "cute",
+        "happiness",
+        "love"
       ]
     },
     {
       "id": "happiness_181",
       "text": "(♥o♥)",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_182",
       "text": "(♥_♥/)",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_183",
       "text": "(•♥•)",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_184",
       "text": "(♥_♥∥)",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_185",
       "text": "(♥ε♥)",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
@@ -1521,73 +1529,74 @@
       "id": "happiness_187",
       "text": "(✧♥✧)",
       "tags": [
+        "excited",
         "happiness",
-        "love",
-        "excited"
+        "love"
       ]
     },
     {
       "id": "happiness_188",
       "text": "(♥◡♥)",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_189",
       "text": "(˶♥˙ω˙♥˶)",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_190",
       "text": "♥(^♥^)♥",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_191",
       "text": "(♥∀♥)",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_192",
       "text": "(^♥^)v",
       "tags": [
+        "cheers",
         "happiness",
-        "love",
-        "cheers"
+        "love"
       ]
     },
     {
       "id": "happiness_193",
       "text": "(✧∀✧)/♥",
       "tags": [
-        "happiness",
-        "love",
         "cheers",
-        "excited"
+        "excited",
+        "happiness",
+        "love"
       ]
     },
     {
       "id": "happiness_194",
       "text": "♥( ˘ ³˘)",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "kiss",
+        "love"
       ]
     },
     {
@@ -1595,53 +1604,53 @@
       "text": "( ˘⌣˘)♡(˘⌣˘ )",
       "tags": [
         "happiness",
-        "love",
-        "holding-hands"
+        "holding-hands",
+        "love"
       ]
     },
     {
       "id": "happiness_196",
       "text": "(♡_♡)",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_197",
       "text": "(♥‿♥)",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_198",
       "text": "(>.♥)",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_200",
       "text": "(♡o♡)",
       "tags": [
+        "excited",
         "happiness",
-        "love",
-        "excited"
+        "love"
       ]
     },
     {
       "id": "happiness_201",
       "text": "(♥-♥)",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
@@ -1657,238 +1666,239 @@
       "id": "happiness_203",
       "text": "(✿♥‿♥✿)",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_205",
       "text": "(♥♡♥)",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_206",
       "text": "(^♡^)",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_207",
       "text": "( >.< )♥",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_208",
       "text": "(♥_♥♡)",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_209",
       "text": "(♥^♥)",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_210",
       "text": "(♡♥♡)",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_211",
       "text": "(♡^^♡)",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_212",
       "text": "(♥.♥)",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_213",
       "text": "{♡_♡}",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_214",
       "text": "[♥♥]",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_215",
       "text": "(♥‿♡)",
       "tags": [
+        "cute",
         "happiness",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_216",
       "text": "٩(♥ω♥)۶",
       "tags": [
-        "happiness",
-        "love",
         "big-eyes",
-        "excited"
+        "excited",
+        "happiness",
+        "love"
       ]
     },
     {
       "id": "happiness_217",
       "text": "(•♡_♡•)",
       "tags": [
+        "big-eyes",
         "happiness",
-        "love",
-        "big-eyes"
+        "love"
       ]
     },
     {
       "id": "happiness_218",
       "text": "(♥_♥✿)",
       "tags": [
+        "big-eyes",
         "happiness",
-        "love",
-        "big-eyes"
+        "love"
       ]
     },
     {
       "id": "happiness_219",
       "text": "(♥♥_♥♥)",
       "tags": [
+        "big-eyes",
         "happiness",
-        "love",
-        "big-eyes"
+        "love"
       ]
     },
     {
       "id": "happiness_220",
       "text": "ლ(♥_♥ლ)",
       "tags": [
+        "big-eyes",
         "happiness",
-        "love",
-        "big-eyes"
+        "love"
       ]
     },
     {
       "id": "happiness_222",
       "text": "(✿♥_♥)",
       "tags": [
+        "big-eyes",
         "happiness",
-        "love",
-        "big-eyes"
+        "love"
       ]
     },
     {
       "id": "happiness_223",
       "text": "(•♥_♥•)",
       "tags": [
+        "big-eyes",
         "happiness",
-        "love",
-        "big-eyes"
+        "love"
       ]
     },
     {
       "id": "happiness_224",
       "text": "(♥♥o♥♥)",
       "tags": [
+        "big-eyes",
         "happiness",
-        "love",
-        "big-eyes"
+        "love"
       ]
     },
     {
       "id": "happiness_225",
       "text": "(^♡_♡^)",
       "tags": [
+        "big-eyes",
         "happiness",
-        "love",
-        "big-eyes"
+        "love"
       ]
     },
     {
       "id": "happiness_226",
       "text": "(♥〃♥)",
       "tags": [
+        "big-eyes",
+        "blush",
         "happiness",
-        "love",
-        "big-eyes"
+        "love"
       ]
     },
     {
       "id": "happiness_227",
       "text": "(´♡_♡`)",
       "tags": [
+        "big-eyes",
         "happiness",
-        "love",
-        "big-eyes"
+        "love"
       ]
     },
     {
       "id": "happiness_228",
       "text": "(♥_♥)ノ",
       "tags": [
-        "happiness",
-        "love",
+        "action",
         "big-eyes",
-        "action"
+        "happiness",
+        "love"
       ]
     },
     {
       "id": "happiness_229",
       "text": "(♡>ω<♡)ｽｷﾀﾞﾖ",
       "tags": [
+        "excited",
         "happiness",
-        "love",
         "like",
-        "excited"
+        "love"
       ]
     },
     {
       "id": "happiness_230",
       "text": "(･ω･)つ♡ｽｷﾃﾞｽ",
       "tags": [
+        "action",
         "happiness",
-        "love",
         "like",
-        "action"
+        "love"
       ]
     },
     {
@@ -1896,18 +1906,19 @@
       "text": "♡(˘ε˘)ﾉｽｷ♡",
       "tags": [
         "happiness",
-        "love",
-        "like"
+        "kiss",
+        "like",
+        "love"
       ]
     },
     {
       "id": "happiness_232",
       "text": "(♥ω♥*)ﾓｯﾄｽｷ♡",
       "tags": [
+        "cute",
         "happiness",
-        "love",
         "like",
-        "cute"
+        "love"
       ]
     },
     {
@@ -1915,38 +1926,38 @@
       "text": "(･ω･)♡すーきー!",
       "tags": [
         "happiness",
-        "love",
-        "like"
+        "like",
+        "love"
       ]
     },
     {
       "id": "happiness_234",
       "text": "(♡-ω-)ｽｷｽｷﾋﾞｰﾑ!!",
       "tags": [
+        "beam",
         "happiness",
-        "love",
         "like",
-        "beam"
+        "love"
       ]
     },
     {
       "id": "happiness_235",
       "text": "♡(>ᴗ<)♡だいすき!",
       "tags": [
+        "excited",
         "happiness",
-        "love",
         "like",
-        "excited"
+        "love"
       ]
     },
     {
       "id": "happiness_236",
       "text": "(๑˃̵ᴗ˂̵)♡ｽｷﾃﾞｽ♡",
       "tags": [
+        "excited",
         "happiness",
-        "love",
         "like",
-        "excited"
+        "love"
       ]
     },
     {
@@ -1954,59 +1965,59 @@
       "text": "(*´з｀)ﾉ⋆ｽｷ♡⋆",
       "tags": [
         "happiness",
-        "love",
+        "hug",
         "like",
-        "hug"
+        "love"
       ]
     },
     {
       "id": "happiness_238",
       "text": "(♡˙︶˙♡)ｽｷｽｷ",
       "tags": [
+        "cute",
         "happiness",
-        "love",
         "like",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_239",
       "text": "♡(´ｪ｀♡)ゼッタイｽｷ♡",
       "tags": [
+        "cute",
         "happiness",
-        "love",
         "like",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "happiness_240",
       "text": "(♡-ω-♡)ﾉｽｷﾃﾞｽ♡",
       "tags": [
+        "action",
         "happiness",
-        "love",
         "like",
-        "action"
+        "love"
       ]
     },
     {
       "id": "happiness_241",
       "text": "♡(･ε･)つｱｲｽｷ♡",
       "tags": [
+        "action",
         "happiness",
-        "love",
         "like",
-        "action"
+        "love"
       ]
     },
     {
       "id": "happiness_242",
       "text": "(♥_♥)ｽｷｽｷﾀﾞｰ!!",
       "tags": [
+        "excited",
         "happiness",
-        "love",
         "like",
-        "excited"
+        "love"
       ]
     },
     {
@@ -2014,9 +2025,9 @@
       "text": "♡( ´∀｀ )人( ´∀｀ )♡",
       "tags": [
         "happiness",
-        "love",
         "holding-hands",
-        "like"
+        "like",
+        "love"
       ]
     },
     {
@@ -2024,9 +2035,10 @@
       "text": "♡ﾀﾞｲﾁｭｷ(*˘³(˘ ˘๑)",
       "tags": [
         "happiness",
-        "love",
         "hug",
-        "like"
+        "kiss",
+        "like",
+        "love"
       ]
     },
     {
@@ -2034,8 +2046,8 @@
       "text": "(♡ω♡ )～♪ｱｲｼﾃﾙ",
       "tags": [
         "happiness",
-        "love",
         "like",
+        "love",
         "sing"
       ]
     },
@@ -2044,9 +2056,9 @@
       "text": "(*＾3＾)/～♡ｽｷ♡",
       "tags": [
         "happiness",
-        "love",
         "like",
-        "throwing"
+        "love",
+        "throw"
       ]
     },
     {
@@ -2054,8 +2066,8 @@
       "text": "(♥ω♥ )ﾉｽｷﾃﾞｽｶ?",
       "tags": [
         "happiness",
-        "love",
         "like",
+        "love",
         "question"
       ]
     },
@@ -2063,51 +2075,44 @@
       "id": "happiness_248",
       "text": "(♡˘︶˘♡)ｽｷｽｷﾃﾞｽ",
       "tags": [
+        "cute",
         "happiness",
-        "love",
         "like",
-        "cute"
-      ]
-    },
-    {
-      "id": "happiness_249",
-      "text": "よしよしヾ(◕◡◕*)関連の顔文字一覧153個(コピペ無料)",
-      "tags": [
-        "happiness",
-        "greeting"
+        "love"
       ]
     },
     {
       "id": "happiness_250",
       "text": "( *ˊᵕˋ)ﾉˊᵕˋ*)",
       "tags": [
-        "happiness",
-        "comfort"
+        "comfort",
+        "happiness"
       ]
     },
     {
       "id": "happiness_251",
       "text": "(*´ㅅ`)ﾉ´ㅅ`*)",
       "tags": [
-        "happiness",
-        "comfort"
+        "comfort",
+        "happiness"
       ]
     },
     {
       "id": "happiness_252",
       "text": "(๑´ ³`)ﾉ(´ω` *)◌ ｡˚✩",
       "tags": [
-        "happiness",
         "comfort",
-        "cute"
+        "cute",
+        "happiness",
+        "kiss"
       ]
     },
     {
       "id": "happiness_253",
       "text": "(*´ ˘ `)ﾉﾉ‘‘♡",
       "tags": [
-        "happiness",
         "comfort",
+        "happiness",
         "love"
       ]
     },
@@ -2115,17 +2120,17 @@
       "id": "happiness_254",
       "text": "ヾ(•̑д•̑ ๑ )",
       "tags": [
-        "happiness",
         "comfort",
-        "cute"
+        "cute",
+        "happiness"
       ]
     },
     {
       "id": "happiness_255",
-      "text": "(‪  ˘ω˘ )ヾ(*ˊ˘ˋ*)",
+      "text": "(  ˘ω˘ )ヾ(*ˊ˘ˋ*)",
       "tags": [
-        "happiness",
         "comfort",
+        "happiness",
         "sleepy"
       ]
     },
@@ -2133,26 +2138,26 @@
       "id": "happiness_256",
       "text": "(＊´︶`)ﾉ๑˃꒳˂)",
       "tags": [
-        "happiness",
         "comfort",
-        "excited"
+        "excited",
+        "happiness"
       ]
     },
     {
       "id": "happiness_257",
       "text": "(❁´ω`❁) ﾉ“(´˘`＊)",
       "tags": [
-        "happiness",
         "comfort",
-        "cute"
+        "cute",
+        "happiness"
       ]
     },
     {
       "id": "happiness_258",
       "text": "( ˆᴗˆ )ヾ(ˊᗜˋ*)",
       "tags": [
-        "happiness",
         "comfort",
+        "happiness",
         "happy"
       ]
     },
@@ -2160,52 +2165,53 @@
       "id": "happiness_260",
       "text": "( ﹡ˊᵕˋ)ﾉ( ˶´⚰︎`˵ )",
       "tags": [
-        "happiness",
         "comfort",
-        "cute"
+        "cute",
+        "fainted",
+        "happiness"
       ]
     },
     {
       "id": "happiness_261",
       "text": "( *´꒳`*)੭⁾⁾",
       "tags": [
-        "happiness",
         "comfort",
-        "cute"
+        "cute",
+        "happiness"
       ]
     },
     {
       "id": "happiness_262",
       "text": "⸜(๑’ᵕ’๑)⸝ヾ(´∀｀*)",
       "tags": [
-        "happiness",
         "comfort",
-        "cute"
+        "cute",
+        "happiness"
       ]
     },
     {
       "id": "happiness_263",
       "text": "˄•༝•˄₎٩(´༥`*)",
       "tags": [
-        "happiness",
+        "animal",
         "cute",
-        "animal"
+        "happiness"
       ]
     },
     {
       "id": "happiness_264",
       "text": "(＊´︶`)۶”",
       "tags": [
-        "happiness",
-        "comfort"
+        "comfort",
+        "happiness"
       ]
     },
     {
       "id": "happiness_265",
       "text": "(๑´∀`)ﾉ(´˘`*)",
       "tags": [
-        "happiness",
         "comfort",
+        "happiness",
         "happy"
       ]
     },
@@ -2213,120 +2219,708 @@
       "id": "happiness_266",
       "text": "U•ω•Uヾ( ∀`♡)",
       "tags": [
-        "happiness",
+        "animal",
         "cute",
-        "animal"
+        "happiness"
       ]
     },
     {
       "id": "happiness_267",
       "text": "(♡>ω<)ヾ( ∀`♡)",
       "tags": [
-        "happiness",
         "comfort",
-        "cute"
-      ]
-    },
-    {
-      "id": "happiness_268",
-      "text": "（●´∀）ﾉ”｡ﾟ（ﾟﾉД｀●ﾟ）ﾟ｡",
-      "tags": [
-        "happiness",
-        "crying",
-        "comfort"
+        "cute",
+        "happiness"
       ]
     },
     {
       "id": "happiness_269",
       "text": "(*´ `)ﾉ´ `*)",
       "tags": [
+        "comfort",
+        "happiness"
+      ]
+    },
+    {
+      "id": "happiness_270",
+      "text": "૮꒰ ˶ ˘ ᵕ ˘ ˶ ꒱ა",
+      "tags": [
+        "cute",
         "happiness",
-        "comfort"
+        "smile"
       ]
     },
     {
       "id": "happiness_271",
-      "text": "今日はとても楽しかったね₍ ᐢ. .ᐢ ₎",
+      "text": "꒰ঌ(⃔ ⌯' '⌯)⃕໒꒱",
       "tags": [
-        "happy",
-        "cute"
+        "angel",
+        "cute",
+        "happiness",
+        "wings"
       ]
     },
     {
       "id": "happiness_272",
-      "text": "来週遊びたいな〜ᕱ⑅ᕱ",
+      "text": "˚ʚ(˶˃ᆺ˂˶)ɞ˚",
       "tags": [
-        "happy",
-        "cute"
+        "angel",
+        "cute",
+        "happiness",
+        "wings"
       ]
     },
     {
       "id": "happiness_273",
-      "text": "やっほー！今日会えるの楽しみᐢ⸝⸝•⩊•⸝⸝ᐡ",
+      "text": "(∴´⌒`∴)",
       "tags": [
-        "happy",
-        "cute",
-        "greeting"
+        "happiness"
       ]
     },
     {
       "id": "happiness_274",
-      "text": "今日はちょっと疲れちゃった₍꜆꜄ᐢ⑅ • ༝ • ᐢ₎꜆꜄꜆",
+      "text": "(๑˘ᵕ˘)",
       "tags": [
-        "tired",
-        "cute"
+        "happiness",
+        "smile",
+        "wings"
       ]
     },
     {
       "id": "happiness_275",
-      "text": "プレゼン頑張ったけどうまくいかなかったんだ￣( ´•̥×•̥` )￣",
+      "text": "(*´ω`)人(´ω`*)",
       "tags": [
-        "cute",
-        "sad"
+        "group",
+        "happiness",
+        "holding-hands"
       ]
     },
     {
       "id": "happiness_276",
-      "text": "新しい服を着てみたけどどうだった꒰ᐢ⸝⸝•༝•⸝⸝ᐢ꒱？",
+      "text": "( ´͈ ꇴ  `͈)੭⁾⁾·°˖✧˖°",
       "tags": [
         "cute",
-        "question"
+        "happiness",
+        "star"
       ]
     },
     {
       "id": "happiness_277",
-      "text": "そばにいてくれるだけで元気が出るよ！ありがとう(꜆՞_ _՞꜀)",
+      "text": "( ๑‾̀◡‾́)✨",
       "tags": [
         "cute",
-        "grateful"
+        "happiness",
+        "star"
       ]
     },
     {
       "id": "happiness_278",
-      "text": "ʜɪ⚞₍⑅ᐢ.ˬ.ᐢ₎♡元気そうで良かったよ！",
+      "text": "( •⌄• ू )✧",
       "tags": [
-        "greeting",
         "cute",
-        "happy"
+        "happiness",
+        "star"
       ]
     },
     {
       "id": "happiness_279",
-      "text": "天気がいいから遊びに行かない？ꪔꪔꪔ",
+      "text": "((๑✧ꈊ✧๑))",
       "tags": [
         "cute",
-        "play",
-        "question"
+        "happiness",
+        "star"
       ]
     },
     {
       "id": "happiness_280",
-      "text": "テストが近くて忙しいんだ₍ᐢ;௰;ᐢ₎",
+      "text": "(*'▽')ノ ^一〓〓ΞΞΞ☆",
       "tags": [
         "cute",
-        "nervous",
-        "sad",
-        "tired"
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_281",
+      "text": "(*˙︶˙*)☆*°",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_282",
+      "text": "(*❛ั∀❛ั * )✧",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_283",
+      "text": "(>́ꇴ<̀)ᵍᵒᵒᵈᵎᵎ",
+      "tags": [
+        "cute",
+        "happiness"
+      ]
+    },
+    {
+      "id": "happiness_284",
+      "text": "(^▽^)/ ʸᵉᔆᵎ",
+      "tags": [
+        "cute",
+        "happiness"
+      ]
+    },
+    {
+      "id": "happiness_285",
+      "text": "(˵ •̀ ᴗ - ˵ ) ✧",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_286",
+      "text": "(ͼ̤͂ ͜ ͽ̤͂)✧",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_287",
+      "text": "(ؑᵒᵕؑ̇ᵒ)◞✧",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_288",
+      "text": "(ؑ⸍⸍ᵕؑ̇⸍⸍)◞✧",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_289",
+      "text": "(ू•‧̫•ू⑅)oh",
+      "tags": [
+        "cute",
+        "happiness",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "happiness_290",
+      "text": "(୨୧ •͈ᴗ•͈)",
+      "tags": [
+        "cute",
+        "happiness",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "happiness_291",
+      "text": "(๑ᵒ ᗜ ᵒ)و ̑✧",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_292",
+      "text": "(๑•᎑<๑)ｰ☆",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_293",
+      "text": "(ᵒ̴̶̷̤ ꇴ ᵒ̴̶̷̤)✧",
+      "tags": [
+        "cute",
+        "happiness",
+        "sparkling-eyes",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_294",
+      "text": "(⁎⁍̴̛͂▿⁍̴̛͂⁎)*✲ﾟ*｡⋆",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_295",
+      "text": "(⋆ૢʾ ˙̫̮ ʿ⋆ૢ)",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_296",
+      "text": "(⑅´•⌔•`)*✲ﾟ*｡",
+      "tags": [
+        "cute",
+        "happiness",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "happiness_297",
+      "text": "(⑅˘͈ ᵕ ˘͈ )",
+      "tags": [
+        "cute",
+        "happiness",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "happiness_298",
+      "text": "(⑅⚈᷀᷁⌔⚈᷀᷁⑅)",
+      "tags": [
+        "cute",
+        "happiness",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "happiness_299",
+      "text": "(✧˃̶͈̀ロ˂̶͈́)੭ु⁾⁾",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_300",
+      "text": "(🎀ॣ•͈з•͈ ॣ)",
+      "tags": [
+        "cute",
+        "flower",
+        "happiness",
+        "music",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "happiness_301",
+      "text": "(｡•̀ᴗ-)✧₊˚",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_302",
+      "text": "(ﾉ☉ヮ⚆)ﾉ ⌒*:･ﾟ✧",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_303",
+      "text": "*(*´∀｀*)☆",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_304",
+      "text": "*.⋆ʚ(╹U╹)ɞ☆*.",
+      "tags": [
+        "cute",
+        "happiness",
+        "star",
+        "wings"
+      ]
+    },
+    {
+      "id": "happiness_305",
+      "text": "*:･ﾟ✧(ꈍᴗꈍ)✧･ﾟ:*",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_306",
+      "text": "*ପ꒰⑅•ᴗ•｡꒱໊੭*",
+      "tags": [
+        "cute",
+        "happiness",
+        "ribbon",
+        "wings"
+      ]
+    },
+    {
+      "id": "happiness_307",
+      "text": "*✲ﾟ*｡✧٩(･ิᴗ･ิ๑)۶*✲ﾟ*｡✧",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_308",
+      "text": ":: ೖ(⑅σ̑ᴗσ̑)ೖ ::",
+      "tags": [
+        "cute",
+        "happiness",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "happiness_309",
+      "text": "_(≥∇≤)ﾉミ☆",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_310",
+      "text": "v(°∇^*)⌒☆",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_311",
+      "text": "°✧(◍´ω`◍)✧。",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_312",
+      "text": "·˚*୨୧꒰∗ɞ̴̶̷ ·̮ ɞ̴̶̷∗꒱୨୧*˚·",
+      "tags": [
+        "cute",
+        "happiness",
+        "ribbon",
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "happiness_313",
+      "text": "ʢٛ•ꇵٛ•ʡ*✲ﾟ*｡ʚɞ⋆ྉ",
+      "tags": [
+        "cute",
+        "happiness",
+        "star",
+        "wings"
+      ]
+    },
+    {
+      "id": "happiness_314",
+      "text": "˃̵ ᴗ ˂̵✦",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_315",
+      "text": "٩(⑅´◡` )۶٩( ´◡`⑅)۶ᵋᵎᵌ⁎४*✧",
+      "tags": [
+        "cute",
+        "happiness",
+        "ribbon",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_316",
+      "text": "ଘ(੭*ˊᵕˋ)੭* ੈ✩‧₊˚",
+      "tags": [
+        "cute",
+        "happiness",
+        "star",
+        "wings"
+      ]
+    },
+    {
+      "id": "happiness_317",
+      "text": "ପ꒰*⑅ ॢ˘͈ꀧ˘͈ ॢ⑅꒱✩.*˚",
+      "tags": [
+        "cute",
+        "happiness",
+        "ribbon",
+        "star",
+        "wings"
+      ]
+    },
+    {
+      "id": "happiness_318",
+      "text": "ପ꒰⑅°͈꒳°͈꒱੭ु⁾⁾",
+      "tags": [
+        "cute",
+        "happiness",
+        "ribbon",
+        "wings"
+      ]
+    },
+    {
+      "id": "happiness_319",
+      "text": "୧( “̮ )୨✧",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_320",
+      "text": "୧(⑅˃ᗜ˂⑅)୨",
+      "tags": [
+        "cute",
+        "happiness",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "happiness_321",
+      "text": "୧꒰*´꒳`*꒱૭✧",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_322",
+      "text": "ೖ(⑅σ̑ᴗσ̑)ೖ",
+      "tags": [
+        "cute",
+        "happiness",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "happiness_323",
+      "text": "⋆*✩⑅◡̈⃝*",
+      "tags": [
+        "cute",
+        "happiness",
+        "ribbon",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_324",
+      "text": "⋆ᗰદ૨૨ʏ⋆ᐠ₍⁽˚⑅̆˚⁾₎ᐟ⋆ᘓમ૨ıડτന੨ડ⋆",
+      "tags": [
+        "cute",
+        "happiness",
+        "ribbon",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_325",
+      "text": "⋆⑅˚₊*୧⃛꒰ɞ̴̶̷◟◞ʚ̴̶̷̷꒱୨⃛*₊˚",
+      "tags": [
+        "cute",
+        "happiness",
+        "ribbon",
+        "sparkling-eyes",
+        "star",
+        "wings"
+      ]
+    },
+    {
+      "id": "happiness_326",
+      "text": "◌ ｡˚✩(  ›   ̫ ‹ )✩˚ ｡◌",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_327",
+      "text": "◡̈⋆*",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_328",
+      "text": "☆*:.｡. o(≧▽≦)o .｡.:*☆",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_329",
+      "text": "☆٩(｡•ω<｡)و",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_330",
+      "text": "☆｡(ˊωˋ)｡☆",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_331",
+      "text": "☆ﾟ°˖* ᕕ( ᐛ )ᕗ",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_332",
+      "text": "☆ﾟ･*:.｡.☆†_(ﾟ▽ﾟ*)β",
+      "tags": [
+        "angel",
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_333",
+      "text": "♝ཻ༨͜♝ཻ)✩⃛",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_334",
+      "text": "✦ ̮ ✦",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_335",
+      "text": "✧+⸜(● ̇▾ ̇●)⸝+✧yay",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_336",
+      "text": "✧ฺ･｡(✪▽✪*)･｡✧",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_337",
+      "text": "✧⁺ᇮ(･ ᗜ ･ )ᇮ⁺✧",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_338",
+      "text": "✧⁺⸜( ´꒵` )⸝⁺✧",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_339",
+      "text": "✩*॰ ( ¨̮ ) ॰*✩",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_340",
+      "text": "⸝₍̗⁽ˆ⁰ˆ⁾₎͕⸍∘˚˳°✧",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_341",
+      "text": "꒰⑅•ᴗ•⑅꒱ ୭̥*ﾞ̥",
+      "tags": [
+        "cute",
+        "happiness",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "happiness_342",
+      "text": "（◍●◡ु‹◍)☆",
+      "tags": [
+        "cute",
+        "happiness",
+        "star"
+      ]
+    },
+    {
+      "id": "happiness_343",
+      "text": "｟❛◡❛ॣॣ｠*.･｡╟╢ᎯƤƤᎽ*.･｡",
+      "tags": [
+        "cute",
+        "happiness"
       ]
     }
   ]

@@ -5,7 +5,7 @@
     "zh-tw": "生氣"
   },
   "preview": "(*｀へ´*)",
-  "lastUpdated": "2026-04-17",
+  "lastUpdated": "2026-12-20",
   "items": [
     {
       "id": "angry_001",
@@ -365,6 +365,7 @@
       "text": "凸(｀0´)凸",
       "tags": [
         "angry",
+        "middle-finger",
         "shout"
       ]
     },
@@ -373,6 +374,7 @@
       "text": "凸(｀△´＋）",
       "tags": [
         "angry",
+        "middle-finger",
         "shout"
       ]
     },
@@ -380,7 +382,8 @@
       "id": "angry_124",
       "text": "凸(｀ι _´メ）",
       "tags": [
-        "angry"
+        "angry",
+        "middle-finger"
       ]
     },
     {
@@ -389,11 +392,6 @@
       "tags": [
         "angry"
       ]
-    },
-    {
-      "id": "angry_126",
-      "text": "(",
-      "tags": []
     },
     {
       "id": "angry_127",
@@ -594,7 +592,10 @@
     {
       "id": "angry_159",
       "text": "ヾ(｀⌒´メ)ノ″",
-      "tags": []
+      "tags": [
+        "angry",
+        "hands-up"
+      ]
     },
     {
       "id": "angry_160",
@@ -865,7 +866,7 @@
     },
     {
       "id": "angry_215",
-      "text": "ꉂ `o´ )",
+      "text": "ꉂ( `o´ )",
       "tags": [
         "displeased",
         "shout"
@@ -989,7 +990,7 @@
     },
     {
       "id": "angry_247",
-      "text": "(ꐦ•\" ຼ•)",
+      "text": "(ꐦ• ຼ•)",
       "tags": [
         "angry"
       ]
@@ -1362,7 +1363,8 @@
       "id": "angry_311",
       "text": "凸(｀⌒´メ)凸",
       "tags": [
-        "angry"
+        "angry",
+        "middle-finger"
       ]
     },
     {
@@ -1465,51 +1467,2715 @@
       ]
     },
     {
-      "id": "angry_323",
-      "text": "( ఠ‿ఠ )",
-      "tags": [
-        "angry",
-        "smile"
-      ]
-    },
-    {
-      "id": "angry_324",
-      "text": "( ^ิω^ิ)",
-      "tags": [
-        "angry",
-        "smile"
-      ]
-    },
-    {
-      "id": "angry_325",
-      "text": "(* Ŏ∀Ŏ)･",
-      "tags": [
-        "angry",
-        "surprised"
-      ]
-    },
-    {
-      "id": "angry_326",
-      "text": "(∴◎∀◎∴)",
-      "tags": [
-        "angry",
-        "surprised"
-      ]
-    },
-    {
-      "id": "angry_328",
-      "text": "+.ﾟ(o☻ܫ☻o)ﾟ+",
-      "tags": [
-        "angry",
-        "smile"
-      ]
-    },
-    {
       "id": "angry_329",
       "text": "(#)’3`;;)・;’.、",
       "tags": [
         "angry",
-        "lol"
+        "attack"
+      ]
+    },
+    {
+      "id": "angry_330",
+      "text": "(╬⓪益⓪)🔪",
+      "tags": [
+        "angry",
+        "fighting"
+      ]
+    },
+    {
+      "id": "angry_331",
+      "text": "( ⌯′-′⌯)",
+      "tags": [
+        "angry",
+        "cute",
+        "pouting"
+      ]
+    },
+    {
+      "id": "angry_332",
+      "text": "⌌⌈╹므╹⌉⌏",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_333",
+      "text": "꒰ঌ`ᝫ´໒꒱",
+      "tags": [
+        "angel",
+        "angry",
+        "wings"
+      ]
+    },
+    {
+      "id": "angry_334",
+      "text": "( ° ͜ʖ͡°)╭∩╮",
+      "tags": [
+        "angry",
+        "lenny-face",
+        "middle-finger",
+        "scheming",
+        "smile"
+      ]
+    },
+    {
+      "id": "angry_335",
+      "text": "( ⁀⤚⁀)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_336",
+      "text": "ಠ ּ͜೦",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_337",
+      "text": "(/ ´ ~ `)/┻",
+      "tags": [
+        "angry",
+        "table-flip"
+      ]
+    },
+    {
+      "id": "angry_338",
+      "text": "!!(ꐦ°꒫°)”",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_339",
+      "text": "(*`ω´*)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_340",
+      "text": "(*`н´*)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_341",
+      "text": "(*｀･へ･´*)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_342",
+      "text": "( ,,-`_´-)੭",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_343",
+      "text": "-(`෴´)-",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_344",
+      "text": "(.﹒︣︿﹒︣.)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_345",
+      "text": "=͟͟͞͞(๑•̀д•́๑)",
+      "tags": [
+        "angry",
+        "running"
+      ]
+    },
+    {
+      "id": "angry_346",
+      "text": "(=｀ω´=)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_347",
+      "text": "( `-´ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_348",
+      "text": "(`ヘ´*)ノ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_349",
+      "text": "(dДb)☞⤵",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_350",
+      "text": "o(-`д´- ｡)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_351",
+      "text": "(((o(｀･∧･´)o)))",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_352",
+      "text": "s(・｀ヘ´・ ;)ゞ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_353",
+      "text": "~(｡☉︵ ಠ@)>",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_354",
+      "text": "( ఠ ⚇̭ ఠ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_355",
+      "text": "( ｰ̀εｰ́ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_356",
+      "text": "(°ㅂ° ╬)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_357",
+      "text": "(´• ꘍ •`) ♡",
+      "tags": [
+        "angry",
+        "love"
+      ]
+    },
+    {
+      "id": "angry_358",
+      "text": "(· ` ω ´ . )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_359",
+      "text": "( ·•︡_•︠)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_360",
+      "text": "¸◕ˇ‸ˇ◕˛",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_361",
+      "text": "(ʘ言ʘ╬)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_362",
+      "text": "(ʾ̌ˆʿ̌)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_363",
+      "text": "(˘̀^˘́҂)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_364",
+      "text": "(˘̶̀• ̯•˘̶́)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_365",
+      "text": "( ˘•~•˘ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_366",
+      "text": "˛˛ꉂ ◞•̀︷•́)੭̸",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_367",
+      "text": "˭̡̞(◞⁎˃ᆺ˂)◞*✰",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_368",
+      "text": "ρ(￣ﾍ￣ ﾒ)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_369",
+      "text": "(ּ⌔̀௰ּ⌔́)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_370",
+      "text": "٩'へ'و",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_371",
+      "text": "٩(°̀ᗝ°́)و",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_372",
+      "text": "٩(๑ `н´๑)۶",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_373",
+      "text": "٩(๑˃̌ۿ˂̌๑)۶",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_374",
+      "text": "٩(๑•̀o•́๑)و",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_375",
+      "text": "٩(◦`꒳´◦)۶",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_376",
+      "text": "۹(ÒہÓ)۶",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_377",
+      "text": "५✍(ಠ益ಠ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_378",
+      "text": "୧(-᷅ہ-᷄)୨",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_379",
+      "text": "୧( ˙Ⱉ˙⠕)୨",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_380",
+      "text": "୧༼ಠ益ಠ╭∩╮༽",
+      "tags": [
+        "angry",
+        "middle-finger"
+      ]
+    },
+    {
+      "id": "angry_381",
+      "text": "୧༼◔益◔╭∩╮༽",
+      "tags": [
+        "angry",
+        "middle-finger"
+      ]
+    },
+    {
+      "id": "angry_382",
+      "text": "ఠࡇఠ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_383",
+      "text": "ಠoಠ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_384",
+      "text": "ಠ ɞ ಠ",
+      "tags": [
+        "angry",
+        "wings"
+      ]
+    },
+    {
+      "id": "angry_385",
+      "text": "ಠωಠ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_386",
+      "text": "ಠಿ_ಠ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_387",
+      "text": "ಠ‸ಠ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_388",
+      "text": "ಠ益ಠ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_389",
+      "text": "ෆ`꒳´ෆ",
+      "tags": [
+        "angry",
+        "love"
+      ]
+    },
+    {
+      "id": "angry_390",
+      "text": "(ง •̀灬•́)-•",
+      "tags": [
+        "angry",
+        "dancing"
+      ]
+    },
+    {
+      "id": "angry_391",
+      "text": "๑ `⌃´ ๑",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_392",
+      "text": "(๑ŏ╻ŏ๑)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_393",
+      "text": "(๑و•̀Δ•́)و",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_394",
+      "text": "(๑•̀.•́๑)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_395",
+      "text": "( ๑• ₃ั•๑)♡",
+      "tags": [
+        "angry",
+        "love"
+      ]
+    },
+    {
+      "id": "angry_396",
+      "text": "(๑⁼̴̀д⁼̴́๑)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_397",
+      "text": "๑◔ˇ‸ˇ◔๑",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_398",
+      "text": "(๑･̆⍛･̆๑)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_399",
+      "text": "໒(•න꒶̭න•)७",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_400",
+      "text": "໒( ⇀ ‸ ↼ )७",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_401",
+      "text": "໒꒰ྀི -᷅ ⤙ -᷄ ꒱ྀི১",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_402",
+      "text": "໒꒰ྀི•ू⁼̴̶̤̀༥⁼̴̶̤́•ू ꒱ྀི১",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_403",
+      "text": "༼ง=ಠ益ಠ=༽ง",
+      "tags": [
+        "angry",
+        "dancing"
+      ]
+    },
+    {
+      "id": "angry_404",
+      "text": "༽◺_◿༼",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_405",
+      "text": "ი⁽͑˙˚̀༡̇˚́˙⁾̉ჟ ˒˒⁼³",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_406",
+      "text": "(ᓀ‸ᓂ)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_407",
+      "text": "ᕕ༼✿•̀︿•́༽ᕗ",
+      "tags": [
+        "angry",
+        "flower"
+      ]
+    },
+    {
+      "id": "angry_408",
+      "text": "ᕕ(ꐦ°᷄д°᷅)ᕗ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_409",
+      "text": "ᕙ(`▽´)ᕗ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_410",
+      "text": "ᕙ(•̀‸•́‶)ᕗ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_411",
+      "text": "ᕙ(⩾﹏⩽‶)ᕗ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_412",
+      "text": "ᕙ( ︡'︡益'︠)ง",
+      "tags": [
+        "angry",
+        "dancing"
+      ]
+    },
+    {
+      "id": "angry_413",
+      "text": "ᵋ* ूི-̭͡- ૂ ྀᵌ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_414",
+      "text": "ᵟຶᴖ ᵟຶ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_415",
+      "text": "( •̀_•́ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_416",
+      "text": "•̀ɞ•́",
+      "tags": [
+        "angry",
+        "wings"
+      ]
+    },
+    {
+      "id": "angry_417",
+      "text": "(•̀⌓•́)シ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_418",
+      "text": "•̀ㅅ•́",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_419",
+      "text": "•̆₃•̑",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_420",
+      "text": "•᷄ࡇ•᷅",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_421",
+      "text": "•᷅ࡇ•᷄",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_422",
+      "text": "‾͟͟͞(((ꎤ ✧曲✧)̂—̳͟͞͞o",
+      "tags": [
+        "angry",
+        "star"
+      ]
+    },
+    {
+      "id": "angry_423",
+      "text": "(⁽ؔ˙⁾⊝⁽ؔ˙⁾)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_424",
+      "text": "⁽⁽(੭ꐦ •̀Д•́ )੭*⁾⁾ ᑦᵒᔿᵉ ᵒᐢᵎᵎ",
+      "tags": [
+        "angry",
+        "dancing"
+      ]
+    },
+    {
+      "id": "angry_425",
+      "text": "⁽⁽꜂(꜀(⑉ˎДˏ⑉)꜆₎₎",
+      "tags": [
+        "angry",
+        "dancing"
+      ]
+    },
+    {
+      "id": "angry_426",
+      "text": "₍₍ ( ‾᷄꒫‾᷅ ) ₎₎",
+      "tags": [
+        "angry",
+        "dancing"
+      ]
+    },
+    {
+      "id": "angry_427",
+      "text": "₍𝆥ﮦﮧﮦ₎𝆥",
+      "tags": [
+        "angry",
+        "music"
+      ]
+    },
+    {
+      "id": "angry_428",
+      "text": "↜(͛ ꒪͒৫̈́꒪͒)͛⌰",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_429",
+      "text": "(∘⁼̴⃙̀˘︷˘⁼̴⃙́∘)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_430",
+      "text": "∙̆.̯∙̆",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_431",
+      "text": "(≡•̀·̯•́≡)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_432",
+      "text": "(≧ヘ≦　)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_433",
+      "text": "⊂(˃̶͈̀ε ˂̶͈́ ⊂ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_434",
+      "text": "⎝༼¸◕ˇ‸ˇ◕˛ ༽⎠",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_435",
+      "text": "⎝ᑒ⎠",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_436",
+      "text": "(⑉･̆༥･̆⑉)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_437",
+      "text": "Ⓦⓗⓐⓣ(☉൧ ಠ ꐦ)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_438",
+      "text": "(╭•̀ﮧ •́╮)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_439",
+      "text": "╭∩╮（︶_︶）╭∩╮",
+      "tags": [
+        "angry",
+        "middle-finger"
+      ]
+    },
+    {
+      "id": "angry_440",
+      "text": "(╭☞•̀ o•́)╭☞",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_441",
+      "text": "(╯°□°)╯︵ ┻━┻",
+      "tags": [
+        "angry",
+        "table-flip"
+      ]
+    },
+    {
+      "id": "angry_442",
+      "text": "◕̀ω◕́",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_443",
+      "text": "(◟‸◞)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_444",
+      "text": "◥◣‸◢◤",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_445",
+      "text": "♡ •̀_ ູ॒•́ ♡",
+      "tags": [
+        "angry",
+        "love"
+      ]
+    },
+    {
+      "id": "angry_446",
+      "text": "⚈₃⚈",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_447",
+      "text": "✧ `↼´˵",
+      "tags": [
+        "angry",
+        "star"
+      ]
+    },
+    {
+      "id": "angry_448",
+      "text": "(⩺︷⩹)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_449",
+      "text": "ヽ(｀⌒´)ノ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_450",
+      "text": "ヾ(*`Д´*)ﾉ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_451",
+      "text": "(ヾﾉ•᷅ ༬•᷄ )ꐦ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_452",
+      "text": "凸ಠ益ಠ)凸",
+      "tags": [
+        "angry",
+        "middle-finger"
+      ]
+    },
+    {
+      "id": "angry_453",
+      "text": "凸(￣ヘ￣)",
+      "tags": [
+        "angry",
+        "middle-finger"
+      ]
+    },
+    {
+      "id": "angry_454",
+      "text": "(ꐦ ◣‸◢)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_455",
+      "text": "(ꐦಠہಠ)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_456",
+      "text": "( ꒪҇൧̑ ꒪҄ꐦ)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_457",
+      "text": "꒰ఎ(^ . ֑ .^)໒꒱",
+      "tags": [
+        "angel",
+        "angry",
+        "wings"
+      ]
+    },
+    {
+      "id": "angry_458",
+      "text": "꒰(๑•᷅ﮧ•᷄ )꒱ว⊹",
+      "tags": [
+        "angry",
+        "dancing"
+      ]
+    },
+    {
+      "id": "angry_459",
+      "text": "꒰⑅ᵕ̆‧̯ᵕ̆⑅꒱₊୭*ˈ",
+      "tags": [
+        "angry",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "angry_460",
+      "text": "꒰╬•᷅д•᷄╬꒱",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_461",
+      "text": "꜡( ˃ ﹆̬ ˂꜡)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_462",
+      "text": "( ︶︿︶)_╭∩╮",
+      "tags": [
+        "angry",
+        "middle-finger"
+      ]
+    },
+    {
+      "id": "angry_463",
+      "text": "＼＼\\\\٩(๑`^´๑)۶//／／",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_464",
+      "text": "(｀ڼ´)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_465",
+      "text": "(｡•ˇ‸ˇ•｡)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_466",
+      "text": "･̀Ⱉ･́",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_467",
+      "text": "( ͝ಠ ʖ ಠ)=ε/̵͇̿̿/’̿’̿ ̿",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_468",
+      "text": "( ｡•̀_•́｡)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_469",
+      "text": "(;¬_¬)",
+      "tags": [
+        "angry",
+        "sweat-drop"
+      ]
+    },
+    {
+      "id": "angry_470",
+      "text": "(ಠ .̫.̫ ಠ)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_471",
+      "text": "(╬ಠิ益ಠิ)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_472",
+      "text": "੧〳 ˵ ಠ ᴥ ಠ ˵ 〵ノ⌒.",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_473",
+      "text": "ಠಿ ˑ̫ ಠಿ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_474",
+      "text": "༼ ಠ ͟ʖ ಠ ༽",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_475",
+      "text": "༼ ಠل͟ಠ༽ ̿ ̿ ̿ ̿’̿’̵з=༼ຈل͜ຈ༽ﾉ",
+      "tags": [
+        "angry",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "angry_476",
+      "text": "༼つಠ₍₍ළ₎₎ಠ༽つ",
+      "tags": [
+        "angry",
+        "dancing",
+        "hug"
+      ]
+    },
+    {
+      "id": "angry_477",
+      "text": "ヽ༼ ☯‿☯༼ ಠ益ಠ༽◕ل͜◕༽つ",
+      "tags": [
+        "angry",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "angry_478",
+      "text": "(ᓀ‸ᓂ)💻",
+      "tags": [
+        "angry",
+        "displeased",
+        "watching"
+      ]
+    },
+    {
+      "id": "angry_479",
+      "text": "┻━┻︵└(՞▽՞)┘┻━┻",
+      "tags": [
+        "angry",
+        "hands-up",
+        "table-flip"
+      ]
+    },
+    {
+      "id": "angry_480",
+      "text": "╭( ･۝･)╯︵ ┻━┻",
+      "tags": [
+        "angry",
+        "hands-up",
+        "table-flip"
+      ]
+    },
+    {
+      "id": "angry_481",
+      "text": "┻━┻ミ┌(ಠ益ಠ)┘ミ┻━┻",
+      "tags": [
+        "angry",
+        "table-flip"
+      ]
+    },
+    {
+      "id": "angry_482",
+      "text": "¯\\_(ツ)_/¯ ⌒┻━┻",
+      "tags": [
+        "angry",
+        "shrug",
+        "table-flip"
+      ]
+    },
+    {
+      "id": "angry_483",
+      "text": "ʕ ᖛ˛ᖛ ʔ",
+      "tags": [
+        "angry",
+        "animal",
+        "bear"
+      ]
+    },
+    {
+      "id": "angry_484",
+      "text": "⸜( ‵′ )⸝",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_485",
+      "text": "( Ꙩᾥꙩ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_486",
+      "text": "( •̀₍•́ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_487",
+      "text": "⁽͑˙˚̀ⅈ˚́˙⁾̉",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_488",
+      "text": "૮⁔⌯‸⌯ꐦ⁔ა",
+      "tags": [
+        "angry",
+        "animal",
+        "dog"
+      ]
+    },
+    {
+      "id": "angry_489",
+      "text": "૮ ⸝⸝ -᷅ ·̭ -᷄ ྀིა",
+      "tags": [
+        "angry",
+        "animal",
+        "blush",
+        "dog"
+      ]
+    },
+    {
+      "id": "angry_490",
+      "text": "(੭`꒫´ꐦ)੭",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_491",
+      "text": "໒꒰ྀི ･`⌓´･꒱ྀིა",
+      "tags": [
+        "angry",
+        "animal",
+        "dog"
+      ]
+    },
+    {
+      "id": "angry_492",
+      "text": "(`¤´;)ヾ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_493",
+      "text": "=͟͟͞͞(๑ •̀д•́๑)=͟͟͞͞𖣘",
+      "tags": [
+        "angry",
+        "flower",
+        "running"
+      ]
+    },
+    {
+      "id": "angry_494",
+      "text": "( ꐦ ･֊･ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_495",
+      "text": "૮ •̀ o •́ ྀིა=",
+      "tags": [
+        "angry",
+        "animal",
+        "dog"
+      ]
+    },
+    {
+      "id": "angry_496",
+      "text": "•̀-•́",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_497",
+      "text": "(っ •̀ ̫•́ )︎っ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_498",
+      "text": "💪🏻(  •͡˘_ •͡ )💢",
+      "tags": [
+        "angry",
+        "flower",
+        "love",
+        "music"
+      ]
+    },
+    {
+      "id": "angry_499",
+      "text": "(   ꒪⃙⃚᷄꒳꒪⃚⃙᷅⸝⸝)੭)ˋ꒳°｡ )",
+      "tags": [
+        "angry",
+        "blush"
+      ]
+    },
+    {
+      "id": "angry_500",
+      "text": "꒰ 💢 ˑ ˔ ˑ ⑅ ꒱",
+      "tags": [
+        "angry",
+        "flower",
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "angry_501",
+      "text": "꒰ ᐥ ˑ ࡀ ˑ ꒱",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_502",
+      "text": "꒰ ⳻ ‸ ⳺ 💢 ꒱",
+      "tags": [
+        "angry",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "angry_503",
+      "text": "꒰ ꐦ › ﾛ ‹ ꒱",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_504",
+      "text": "꒰ ᐥ •̀ ⎚ •́ ꒱ ੭",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_505",
+      "text": "ᐢ⩌⌯⩌ᐢ💢",
+      "tags": [
+        "angry",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "angry_506",
+      "text": "↯↯ฅ૮((ྀིꐦ〃`･н･´〃ꐦྀི ))აฅ↯↯",
+      "tags": [
+        "angry",
+        "animal",
+        "cat",
+        "dog"
+      ]
+    },
+    {
+      "id": "angry_507",
+      "text": "( ˉ ˓_ ˉ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_508",
+      "text": "ꉂꉂ ฅ(ˋ͈ 𐂮 ˊ͈ฅ)‼️",
+      "tags": [
+        "angry",
+        "animal",
+        "cat",
+        "flower"
+      ]
+    },
+    {
+      "id": "angry_509",
+      "text": "ƪ(\"╰ _ ╯ )ʃ",
+      "tags": [
+        "angry",
+        "shrug"
+      ]
+    },
+    {
+      "id": "angry_510",
+      "text": "(ꐦU•̀ﻌ•́ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_511",
+      "text": "( -᷅ ·̫ -᷄ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_512",
+      "text": "( ˘ ^˘ )💨",
+      "tags": [
+        "angry",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "angry_513",
+      "text": "૮(っ `O´  c)ა",
+      "tags": [
+        "angry",
+        "animal",
+        "dog"
+      ]
+    },
+    {
+      "id": "angry_514",
+      "text": "( ･`⌓´･)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_515",
+      "text": "(ò_óˇ)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_516",
+      "text": "૮(¬ ‸ ¬𑁬 )੭",
+      "tags": [
+        "angry",
+        "animal",
+        "dog"
+      ]
+    },
+    {
+      "id": "angry_517",
+      "text": "ς(ꐦ◺˰◿)_凸",
+      "tags": [
+        "angry",
+        "middle-finger"
+      ]
+    },
+    {
+      "id": "angry_518",
+      "text": "(  -᷅ ⤙ -᷄ )=3",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_519",
+      "text": "(¬‸¬ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_520",
+      "text": "(-`‸-\")",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_521",
+      "text": "¬_¬",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_522",
+      "text": "૮  ྀི •̀ ﻌ  •́  ྀིა",
+      "tags": [
+        "angry",
+        "animal",
+        "dog"
+      ]
+    },
+    {
+      "id": "angry_523",
+      "text": "ᜊ₍,, ˋᯅˊ ,,₎ ᜊ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_524",
+      "text": "(စ__စ#)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_525",
+      "text": "꒰૮  ° д  °꒱ა?",
+      "tags": [
+        "angry",
+        "animal",
+        "dog",
+        "question"
+      ]
+    },
+    {
+      "id": "angry_526",
+      "text": "໒꒰ྀི˶ •ࡇ• ꒱ྀི১",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_527",
+      "text": "❨\"﹁ _﹁ ❩  。。。",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_528",
+      "text": "̿’ ̿’\\̵͇̿̿\\з=( ͡ °_̯͡° )=ε/̵͇̿̿/’̿’̿ ̿",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_529",
+      "text": "( ,,•̀⤙•́,, )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_530",
+      "text": "( ò_ó)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_531",
+      "text": "૮꒰ `•˕•´꒱ა",
+      "tags": [
+        "angry",
+        "animal",
+        "dog"
+      ]
+    },
+    {
+      "id": "angry_532",
+      "text": "૮(•᷄ࡇ•᷅ )ა",
+      "tags": [
+        "angry",
+        "animal",
+        "dog"
+      ]
+    },
+    {
+      "id": "angry_533",
+      "text": "𓁹_𓁹",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_534",
+      "text": "ᕕ(°□°)–Ɛ/̵͇̿̿/’̿’̿ ̿ ̿̿ ̿̿ ̿̿",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_535",
+      "text": "╭∩╮(►˛◄’!)",
+      "tags": [
+        "angry",
+        "middle-finger"
+      ]
+    },
+    {
+      "id": "angry_536",
+      "text": "/ᐠ-༝-ᐟ\\",
+      "tags": [
+        "angry",
+        "animal",
+        "cat"
+      ]
+    },
+    {
+      "id": "angry_537",
+      "text": "໒( ｡ •̀ ᴖ •́ ｡)ა",
+      "tags": [
+        "angry",
+        "animal",
+        "dog"
+      ]
+    },
+    {
+      "id": "angry_538",
+      "text": "(Ò囗Óױ)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_539",
+      "text": "(╯` ∆ ‘)╯︵ ┻━┻",
+      "tags": [
+        "angry",
+        "table-flip"
+      ]
+    },
+    {
+      "id": "angry_540",
+      "text": "(   ꐦ •̀ ⤙ •́ )  =3",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_541",
+      "text": "⁽⁽(૭ꐦ •̀Д•́ )૭*⁾⁾",
+      "tags": [
+        "angry",
+        "dancing"
+      ]
+    },
+    {
+      "id": "angry_542",
+      "text": "(  •̀ ⤙ •́  )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_543",
+      "text": "•`_´•",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_544",
+      "text": "(۶ૈ ᵒ _ᵒ)۶ૈ=͟͟͞͞",
+      "tags": [
+        "angry",
+        "running"
+      ]
+    },
+    {
+      "id": "angry_545",
+      "text": "(ভ_ ভ) ރ ／/ ┊ \\\\＼",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_546",
+      "text": "(。･`з･)ﾉ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_547",
+      "text": "(ะ`♔´ะ)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_548",
+      "text": "𝓋𝓋𝓋(艸ˋ͈ ⌳ˊ͈) 𝓋𝓋𝓋",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_549",
+      "text": "( ᵕᾥᵕ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_550",
+      "text": "ﾟ(ﾟ`罒´ ﾟ)ﾟ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_551",
+      "text": ":( ˘̀ᾥ ˘́ ୧):",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_552",
+      "text": "₍ᐢ › 𛱊 ‹ ྀིᐢ₎",
+      "tags": [
+        "angry",
+        "animal",
+        "rabbit"
+      ]
+    },
+    {
+      "id": "angry_553",
+      "text": "₍ᐢ≍ ·̫ ≍ᐢ₎",
+      "tags": [
+        "angry",
+        "animal",
+        "rabbit"
+      ]
+    },
+    {
+      "id": "angry_554",
+      "text": "( ･᷅-･᷄ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_555",
+      "text": "₍ᐢ -ࡇ- ᐢ₎",
+      "tags": [
+        "angry",
+        "animal",
+        "rabbit"
+      ]
+    },
+    {
+      "id": "angry_556",
+      "text": "( ᴖ_ᴖ )💢",
+      "tags": [
+        "angry",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "angry_557",
+      "text": "💢𐔌˘- · -˘𐦯",
+      "tags": [
+        "angry",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "angry_558",
+      "text": "ᐡ ᵒ̴ – ᵒ̴ ᐡ💢",
+      "tags": [
+        "angry",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "angry_559",
+      "text": "( ˃` ⩌ ´˂ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_560",
+      "text": "╱(・-・ꐦ)👂╲",
+      "tags": [
+        "angry",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "angry_561",
+      "text": "( 　*'-' ))`-' )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_562",
+      "text": "・:*三(　ε:)`дﾟ)･;\"",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_563",
+      "text": "(∩ˋ͈ ̯ ˊ͈ ∩)\"🔥",
+      "tags": [
+        "angry",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "angry_564",
+      "text": "( ⋅̜̜́  ͓ ⋅̜̜̀) ̵͞͞꜆ ͞꜄͟͟ ͟͞ ꜆ ̱͞꜄ᘆ));ˋд´ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_565",
+      "text": "꒰(՞•̀⊇•́՞)꒱",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_566",
+      "text": "(¬`‸´¬)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_567",
+      "text": "ᕙ(  •̀ ᗜ •́  )ᕗ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_568",
+      "text": "🔥(∴🕶∴)🔥",
+      "tags": [
+        "angry",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "angry_569",
+      "text": "ଘ꒰ྀི  -᷅ ⤙ິ  -᷄  ྀི꒱",
+      "tags": [
+        "angry",
+        "wings"
+      ]
+    },
+    {
+      "id": "angry_570",
+      "text": "( ⸝⸝⸝⩌⤚⩌*)",
+      "tags": [
+        "angry",
+        "blush"
+      ]
+    },
+    {
+      "id": "angry_571",
+      "text": "(̨̡　`ᾥ´　)̧̢",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_572",
+      "text": "٩(ꐦ๑-͈᷅ ̯ -͈᷄๑）۶",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_573",
+      "text": "(̨̡  #`꒳´ )̧̢",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_574",
+      "text": "/ᐠ •̀ ˕ •́ マ",
+      "tags": [
+        "angry",
+        "animal",
+        "cat"
+      ]
+    },
+    {
+      "id": "angry_575",
+      "text": "(ꐦÒ‸Ó)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_576",
+      "text": "ʕ•̀ ω •́ʔ.:",
+      "tags": [
+        "angry",
+        "animal",
+        "bear"
+      ]
+    },
+    {
+      "id": "angry_577",
+      "text": "🌩⚡︎⚡︎٩*`꒳´*)۶ ⚡︎⚡︎🌩",
+      "tags": [
+        "angry",
+        "flower",
+        "music"
+      ]
+    },
+    {
+      "id": "angry_578",
+      "text": "( ꐦ◜ᴗ◝)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_579",
+      "text": "(ꐦᵔᗜᵔ)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_580",
+      "text": "⳻_⳺",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_581",
+      "text": "(ꐦ · ₋ · )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_582",
+      "text": "૮₍ ･᷅o･᷄ ₎ა",
+      "tags": [
+        "angry",
+        "animal",
+        "dog"
+      ]
+    },
+    {
+      "id": "angry_583",
+      "text": "( ง ˃̶͈o˂̶́)ง⁼³₌₃",
+      "tags": [
+        "angry",
+        "running"
+      ]
+    },
+    {
+      "id": "angry_584",
+      "text": "ฅ(ٛ •ɷ•´ ٛ )꒭！",
+      "tags": [
+        "angry",
+        "animal",
+        "cat"
+      ]
+    },
+    {
+      "id": "angry_585",
+      "text": "꒰ง'̀꒳'́꒱ง ✧",
+      "tags": [
+        "angry",
+        "star"
+      ]
+    },
+    {
+      "id": "angry_586",
+      "text": "‹( ｡ •̀ ᴖ •́ ｡ )›",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_587",
+      "text": "\\(๑ -`. ‘- ๑)/",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_588",
+      "text": "(  •̀ - •́  )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_589",
+      "text": "( ◺˰◿ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_590",
+      "text": "(｡•̀ ⤙ •́ ｡ꐦ)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_591",
+      "text": "（ꐦ𝅒_𝅒）",
+      "tags": [
+        "angry",
+        "music"
+      ]
+    },
+    {
+      "id": "angry_592",
+      "text": "໒꒱ྀི - ⤙ - ꒱ྀི১",
+      "tags": [
+        "angel",
+        "angry",
+        "wings"
+      ]
+    },
+    {
+      "id": "angry_593",
+      "text": "໒꒰ྀི ง`0´ ꒱ྀིง",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_594",
+      "text": "໒꒰ྀི  ` Д ´  ꒱ྀི੭",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_595",
+      "text": "໒꒰ྀི ٥↼_↼ ꒱ྀི১",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_596",
+      "text": "໒꒰ྀི⸝⸝ -᷅ ⤙ -᷄ ⸝⸝꒱ྀི১",
+      "tags": [
+        "angry",
+        "blush"
+      ]
+    },
+    {
+      "id": "angry_597",
+      "text": "໒꒰ྀི⸝⸝•᷅ࡇ•᷄⸝⸝꒱ྀི১",
+      "tags": [
+        "angry",
+        "blush"
+      ]
+    },
+    {
+      "id": "angry_598",
+      "text": "໒꒰ྀི ಠ ᎔ ಠ ꒱ྀི১",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_599",
+      "text": "໒꒰ྀི⇀ ㅁ ↼‶ ꒱ྀི১",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_600",
+      "text": "໒꒰ྀི  ੭-ࡇ-꒱ྀི੭",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_601",
+      "text": "໒꒰ྀི⸝⸝ •̀ _ •́⸝⸝꒱ྀི১",
+      "tags": [
+        "angry",
+        "blush"
+      ]
+    },
+    {
+      "id": "angry_602",
+      "text": "໒꒰ྀི⸝⸝≖⃙⃚᷅ ⤙≖⃙⃚᷄⸝⸝꒱ྀི১",
+      "tags": [
+        "angry",
+        "blush"
+      ]
+    },
+    {
+      "id": "angry_603",
+      "text": "(◦`~´◦)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_604",
+      "text": "ʕòꙪóʔ",
+      "tags": [
+        "angry",
+        "animal",
+        "bear"
+      ]
+    },
+    {
+      "id": "angry_605",
+      "text": "(ꐦ ´͈ ᗨ `͈ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_606",
+      "text": "( ｡ •̀ ⤙ •́ ｡ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_607",
+      "text": "ʕ•̀⤙•́ ʔ",
+      "tags": [
+        "angry",
+        "animal",
+        "bear"
+      ]
+    },
+    {
+      "id": "angry_608",
+      "text": "૮^˶•̀д•́˶^ა",
+      "tags": [
+        "angry",
+        "animal",
+        "dog"
+      ]
+    },
+    {
+      "id": "angry_609",
+      "text": "૮ ⸌̣ ﻌ ⸍̣ ა",
+      "tags": [
+        "angry",
+        "animal",
+        "dog"
+      ]
+    },
+    {
+      "id": "angry_610",
+      "text": "(  '-'  ꐦ)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_611",
+      "text": "･̀߸･́",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_612",
+      "text": "( ง⁼̴̀ω⁼̴ )ง⁼³₌₃",
+      "tags": [
+        "angry",
+        "running"
+      ]
+    },
+    {
+      "id": "angry_613",
+      "text": "໒꒰ྀི⸝⸝≖⃙⃚᷅ ᎔ ≖⃙⃚᷄⸝⸝꒱ྀི১",
+      "tags": [
+        "angry",
+        "blush"
+      ]
+    },
+    {
+      "id": "angry_614",
+      "text": "૮˚•᷅ࡇ•᷄ ྀིྀིა",
+      "tags": [
+        "angry",
+        "animal",
+        "dog"
+      ]
+    },
+    {
+      "id": "angry_615",
+      "text": "♡̷꒰｡•ỏ•｡꒱۶",
+      "tags": [
+        "angry",
+        "love"
+      ]
+    },
+    {
+      "id": "angry_616",
+      "text": "꒰✿⸱̼꒶̯⸱̼꒱ ⁼³₌₃",
+      "tags": [
+        "angry",
+        "flower",
+        "running"
+      ]
+    },
+    {
+      "id": "angry_617",
+      "text": "(ꐦ •᷄ࡇ•᷅)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_618",
+      "text": "(\"˘̶̀• ̯•˘̶́ )--☞•( ˘̶̀ ̯ ˘̶́ \")",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_619",
+      "text": "ಠ𐩅ಠ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_620",
+      "text": "ฅ(ˆ ･᷅ ꘍ ･᷄ ˆ)ฅ",
+      "tags": [
+        "angry",
+        "animal",
+        "cat"
+      ]
+    },
+    {
+      "id": "angry_621",
+      "text": "₍̫̫  ˲᭯   ̭ ˱᭯ ₎ ̫̫",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_622",
+      "text": "๛ก( ’-’* ก)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_623",
+      "text": "(ꐦ°᷄▿°᷅)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_624",
+      "text": "ʰᵘʰ (ꐦ○_○）✧",
+      "tags": [
+        "angry",
+        "star"
+      ]
+    },
+    {
+      "id": "angry_625",
+      "text": "ᕙ( ︡’︡益’︠)ง",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_626",
+      "text": "٩(`ω´٩ꐦ)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_627",
+      "text": "█▬▬ ◟(`ﮧ´ ◟ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_628",
+      "text": "ᕙ( ︡’︡ 益 ’︠)ง▬▬█",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_629",
+      "text": "( ◡̀_◡́)▬▬█",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_630",
+      "text": "₍ᐡ-᷅ ·̫ -᷄ᐡ₎",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_631",
+      "text": "͡ ͜ʖ ͡ ╭∩╮",
+      "tags": [
+        "angry",
+        "lenny-face",
+        "middle-finger"
+      ]
+    },
+    {
+      "id": "angry_632",
+      "text": "( ‾᷅ᾥ‾᷄ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_633",
+      "text": "๛∙᷅῞ॄ∙᷄",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_634",
+      "text": "(ꐦ°꒫°)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_635",
+      "text": "╭( •̀ •́ )╮",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_636",
+      "text": "( • ˃̶͈̀□˂̶͈́)੭ु⁾⁾",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_637",
+      "text": "凸(¬‿¬)",
+      "tags": [
+        "angry",
+        "middle-finger"
+      ]
+    },
+    {
+      "id": "angry_638",
+      "text": "(；￣Д￣）",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_639",
+      "text": "t(=n=)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_640",
+      "text": "(⌣̯̀ ⌣́)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_641",
+      "text": "(ு⁎ு)྆྆",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_642",
+      "text": "( ｰ̀εｰ́ )✧*⁎",
+      "tags": [
+        "angry",
+        "star"
+      ]
+    },
+    {
+      "id": "angry_643",
+      "text": "(๑ӦㅅӦ๑)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_644",
+      "text": "s(・｀ヘ´・；)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_645",
+      "text": "(¬､¬)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_646",
+      "text": "(¬▂¬)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_647",
+      "text": "（＞д＜）",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_648",
+      "text": "(ಥ⌣ಥ)",
+      "tags": [
+        "angry",
+        "crying"
+      ]
+    },
+    {
+      "id": "angry_649",
+      "text": "( ‾᷅⚰‾᷄ )",
+      "tags": [
+        "angry",
+        "fainted"
+      ]
+    },
+    {
+      "id": "angry_650",
+      "text": "(۶ૈ ᵒ̌ Дᵒ̌)۶ૈ=͟͟͞͞ ⌨",
+      "tags": [
+        "angry",
+        "running"
+      ]
+    },
+    {
+      "id": "angry_651",
+      "text": "ᕙ(⇀‸↼‵‵)ᕗ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_652",
+      "text": "⁽͑˙˚̀བ̇˚́˙⁾̉",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_653",
+      "text": "ˁ⁽͑˙˚̀ˆ̇˚́˙⁾̉ˀ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_654",
+      "text": "ค(⸝⸝･0･⸝⸝)ค",
+      "tags": [
+        "angry",
+        "blush"
+      ]
+    },
+    {
+      "id": "angry_655",
+      "text": "ค(⸝⸝ʚ̴̶̷̆0ʚ̴̶̷̆⸝⸝)ค",
+      "tags": [
+        "angry",
+        "blush",
+        "wings"
+      ]
+    },
+    {
+      "id": "angry_656",
+      "text": "•̀ᵕ•́",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_657",
+      "text": "･̀ᵕ･́",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_658",
+      "text": "(っ｀ᾥ ´ c)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_659",
+      "text": "o(｀ᾥ´)o",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_660",
+      "text": "◟(`ﮧ´ ◟ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_661",
+      "text": "(ฅｰ̀ ̫ｰ́ฅ)",
+      "tags": [
+        "angry",
+        "animal",
+        "cat"
+      ]
+    },
+    {
+      "id": "angry_662",
+      "text": "(ꐦ ¯−¯ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_663",
+      "text": "( ˘-˘)ว",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_664",
+      "text": "ꐦ•̑ ᴥ •̑",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_665",
+      "text": "凸( •̀_•́ )凸",
+      "tags": [
+        "angry",
+        "middle-finger"
+      ]
+    },
+    {
+      "id": "angry_666",
+      "text": "( •̀ o •́ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_667",
+      "text": "⸜( ‵_′ )⸝",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_668",
+      "text": "( ｡ •̀ ᴖ •́ ｡)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_669",
+      "text": "･ꪷω･ꪰ ;",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_670",
+      "text": "ヾ( ·`⌓´·)ﾉﾞ",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_671",
+      "text": "•̀ . •́",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_672",
+      "text": "(ง︡'-'︠)ง",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_673",
+      "text": "(๑•̀ㅁ•́๑)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_674",
+      "text": "(๑•̀ᗢ•́๑)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_675",
+      "text": "໒꒰ྀི -᷅ ⤙ -᷄ ꒱ྀིა",
+      "tags": [
+        "angry",
+        "animal",
+        "dog"
+      ]
+    },
+    {
+      "id": "angry_676",
+      "text": "⸝⸝⸝•︡ˍ•︠⸝⸝⸝",
+      "tags": [
+        "angry",
+        "blush"
+      ]
+    },
+    {
+      "id": "angry_677",
+      "text": "૮( ˀ ་𓄧་)੭",
+      "tags": [
+        "angry",
+        "animal",
+        "dog"
+      ]
+    },
+    {
+      "id": "angry_678",
+      "text": "( `ε´ )",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_679",
+      "text": "ε-(‘ﾍ´○)┓",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_680",
+      "text": "(-、-)",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_681",
+      "text": "꒰(ꐦ •᷅ (ｪ)•᷄ )꒱",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_682",
+      "text": "꒰(⌯)` з' )꒱",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_683",
+      "text": "꒰(๑•᷅Ⱉ•᷄ )꒱و ̑̑",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_684",
+      "text": "⎛⎝O⏝⏝O⎛⎝",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_685",
+      "text": "•°⎝(°`ㅅ´ °)⎠°•",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_686",
+      "text": "•°⎝(°`ㅁ´ °)⎠°•",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_687",
+      "text": "⁽͑ʺ˚̀˙̪̺˚́ʺ⁾̉",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "angry_688",
+      "text": "૮₍ꐦ ˃ ⤙ ˂ ₎ა",
+      "tags": [
+        "angry",
+        "animal",
+        "dog"
+      ]
+    },
+    {
+      "id": "angry_689",
+      "text": "( •̀ ̫•́ )",
+      "tags": [
+        "angry"
       ]
     }
   ]

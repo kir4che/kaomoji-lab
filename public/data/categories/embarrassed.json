@@ -5,7 +5,7 @@
     "zh-tw": "尷尬"
   },
   "preview": "•﹏•",
-  "lastUpdated": "2026-07-17",
+  "lastUpdated": "2026-12-20",
   "items": [
     {
       "id": "embarrassed_011",
@@ -165,6 +165,7 @@
       "id": "embarrassed_047",
       "text": "ｰ(°◇°〃)",
       "tags": [
+        "blush",
         "dazed",
         "embarrassed"
       ]
@@ -206,7 +207,7 @@
     },
     {
       "id": "embarrassed_061",
-      "text": "( ˙꒳​˙ ٥)",
+      "text": "( ˙꒳˙ ٥)",
       "tags": [
         "embarrassed",
         "sweat-drop"
@@ -422,6 +423,7 @@
       "id": "embarrassed_093",
       "text": "⁄(⁄ ⁄´⁄-⁄`⁄ ⁄)⁄",
       "tags": [
+        "blush",
         "embarrassed",
         "shy"
       ]
@@ -438,8 +440,9 @@
       "id": "embarrassed_095",
       "text": "(ᐡ •⁄⁄⁄• ᐡ)♩♡",
       "tags": [
-        "embarrassed",
+        "blush",
         "cute",
+        "embarrassed",
         "music"
       ]
     },
@@ -447,8 +450,8 @@
       "id": "embarrassed_096",
       "text": "(៸៸›⩊‹៸៸)꒱♡",
       "tags": [
-        "embarrassed",
         "cute",
+        "embarrassed",
         "happy"
       ]
     },
@@ -456,6 +459,7 @@
       "id": "embarrassed_097",
       "text": "///Σ(//ロ// )",
       "tags": [
+        "blush",
         "embarrassed",
         "shy"
       ]
@@ -464,6 +468,7 @@
       "id": "embarrassed_098",
       "text": "(((〃>Д<〃)))",
       "tags": [
+        "blush",
         "embarrassed",
         "shout"
       ]
@@ -472,6 +477,7 @@
       "id": "embarrassed_099",
       "text": "(⁄ ⁄•⁄ω⁄•⁄ ⁄)",
       "tags": [
+        "blush",
         "embarrassed",
         "shy"
       ]
@@ -480,24 +486,129 @@
       "id": "embarrassed_100",
       "text": "(///´ㅂ`///)",
       "tags": [
-        "embarrassed",
-        "eating"
+        "blush",
+        "eating",
+        "embarrassed"
       ]
     },
     {
       "id": "embarrassed_101",
       "text": "( ///༥/////)ŧ‹”ŧ‹”",
       "tags": [
-        "embarrassed",
-        "eating"
+        "blush",
+        "eating",
+        "embarrassed"
       ]
     },
     {
       "id": "embarrassed_102",
       "text": "（*´・∀＜）ﾃﾍﾍﾟﾛ",
       "tags": [
+        "cute",
         "embarrassed",
-        "cute"
+        "tongue-out"
+      ]
+    },
+    {
+      "id": "embarrassed_103",
+      "text": "( ˙▿˙ ;)",
+      "tags": [
+        "embarrassed",
+        "smile",
+        "sweat-drop"
+      ]
+    },
+    {
+      "id": "embarrassed_104",
+      "text": "(；￣ー￣A",
+      "tags": [
+        "embarrassed",
+        "sweat-drop"
+      ]
+    },
+    {
+      "id": "embarrassed_105",
+      "text": "(；´∀｀)",
+      "tags": [
+        "embarrassed",
+        "smile",
+        "sweat-drop"
+      ]
+    },
+    {
+      "id": "embarrassed_106",
+      "text": "(；^ω^)",
+      "tags": [
+        "embarrassed",
+        "smile",
+        "sweat-drop"
+      ]
+    },
+    {
+      "id": "embarrassed_107",
+      "text": "(;^_^A",
+      "tags": [
+        "embarrassed",
+        "smile",
+        "sweat-drop"
+      ]
+    },
+    {
+      "id": "embarrassed_108",
+      "text": "(  ;  ᷄ᾥ ᷅ )",
+      "tags": [
+        "embarrassed",
+        "sweat-drop"
+      ]
+    },
+    {
+      "id": "embarrassed_109",
+      "text": "(;•͈́༚•͈̀)",
+      "tags": [
+        "embarrassed",
+        "sweat-drop"
+      ]
+    },
+    {
+      "id": "embarrassed_110",
+      "text": "(´-﹏-`；)",
+      "tags": [
+        "embarrassed",
+        "sweat-drop"
+      ]
+    },
+    {
+      "id": "embarrassed_111",
+      "text": "(•́ε•̀;ก)💦",
+      "tags": [
+        "embarrassed",
+        "flower",
+        "love",
+        "sweat-drop"
+      ]
+    },
+    {
+      "id": "embarrassed_112",
+      "text": "(•﹏•ั;ก)",
+      "tags": [
+        "embarrassed",
+        "sweat-drop"
+      ]
+    },
+    {
+      "id": "embarrassed_113",
+      "text": "อิ_อี;",
+      "tags": [
+        "embarrassed",
+        "sweat-drop"
+      ]
+    },
+    {
+      "id": "embarrassed_114",
+      "text": "⊂(‘ω’⊂ )))Σ≡=─༄༅༄༅༄༅༄༅༄༅",
+      "tags": [
+        "embarrassed",
+        "sweat-drop"
       ]
     }
   ]

@@ -5,7 +5,7 @@
     "zh-tw": "驚訝"
   },
   "preview": "Σ(°Д°;)",
-  "lastUpdated": "2026-07-17",
+  "lastUpdated": "2026-12-20",
   "items": [
     {
       "id": "surprised_004",
@@ -654,7 +654,7 @@
     },
     {
       "id": "surprised_122",
-      "text": "´ ˙○˙ ",
+      "text": "´ ˙○˙",
       "tags": [
         "surprised"
       ]
@@ -1127,8 +1127,11 @@
     },
     {
       "id": "surprised_204",
-      "text": "ヾ(◎o◎",
-      "tags": []
+      "text": "ヾ(◎o◎)ﾉ",
+      "tags": [
+        "hands-up",
+        "surprised"
+      ]
     },
     {
       "id": "surprised_205",
@@ -1294,6 +1297,7 @@
       "id": "surprised_238",
       "text": "(〃ﾟдﾟ〃)",
       "tags": [
+        "blush",
         "dazed",
         "shout",
         "shy",
@@ -1384,7 +1388,7 @@
     },
     {
       "id": "surprised_288",
-      "text": ";◉∀◉)オッ",
+      "text": "(;◉∀◉)オッ",
       "tags": [
         "big-eyes",
         "surprised",
@@ -1621,7 +1625,7 @@
     },
     {
       "id": "surprised_328",
-      "text": "(*ﾟДﾟ)・:∴(吐血)",
+      "text": "(*ﾟДﾟ)・:∴",
       "tags": [
         "dazed",
         "shout",
@@ -1644,6 +1648,7 @@
       "text": ".ﾌﾞﾊｯ(๑°Д°).∴",
       "tags": [
         "dazed",
+        "giggle",
         "surprised",
         "vomiting-blood"
       ]
@@ -1831,6 +1836,7 @@
       "text": "(⑅ 「O_o)「",
       "tags": [
         "pointing",
+        "ribbon",
         "speechless",
         "surprised"
       ]
@@ -1847,7 +1853,7 @@
     },
     {
       "id": "surprised_389",
-      "text": "(((0へ0))]",
+      "text": "(((0へ0)))",
       "tags": [
         "dazed",
         "scared",
@@ -2064,124 +2070,620 @@
       ]
     },
     {
-      "id": "surprised_413",
-      "text": "( ⸝⸝>⤚",
-      "tags": [
-        "surprised",
-        "shocked"
-      ]
-    },
-    {
-      "id": "surprised_414",
-      "text": "(^ ̥> ̫",
-      "tags": [
-        "surprised",
-        "shocked"
-      ]
-    },
-    {
       "id": "surprised_415",
       "text": "(ٛ০◦০ٛ⌯)໊",
       "tags": [
-        "surprised",
-        "dazed"
+        "dazed",
+        "surprised"
       ]
     },
     {
       "id": "surprised_416",
       "text": "˚‧·(´ฅω•ฅ)‧",
       "tags": [
-        "surprised",
-        "cute"
+        "cute",
+        "surprised"
       ]
     },
     {
       "id": "surprised_417",
       "text": "(⁎⁍̴̛ ₃ ⁍̴̛⁎)!!",
       "tags": [
-        "surprised",
-        "shocked"
+        "shocked",
+        "surprised"
       ]
     },
     {
       "id": "surprised_418",
       "text": "୧(๑•̀ᗝ•́)७",
       "tags": [
-        "surprised",
-        "angry"
+        "angry",
+        "surprised"
       ]
     },
     {
       "id": "surprised_419",
       "text": "(๑⊙д⊙๑)",
       "tags": [
-        "surprised",
-        "big-eyes"
+        "big-eyes",
+        "surprised"
       ]
     },
     {
       "id": "surprised_420",
       "text": "(⊙∀☉)",
       "tags": [
-        "surprised",
-        "big-eyes"
+        "big-eyes",
+        "surprised"
       ]
     },
     {
       "id": "surprised_421",
       "text": "(๑⊙▿⊙๑)",
       "tags": [
-        "surprised",
-        "big-eyes"
+        "big-eyes",
+        "surprised"
       ]
     },
     {
       "id": "surprised_422",
       "text": "(*´°皿°)",
       "tags": [
-        "surprised",
-        "eating"
+        "eating",
+        "surprised"
       ]
     },
     {
       "id": "surprised_423",
       "text": "(*´Дﾟ｀)p(▲)q",
       "tags": [
-        "surprised",
-        "eating"
-      ]
-    },
-    {
-      "id": "surprised_424",
-      "text": "(༎ຶ_༎ຶ)ヽ(・ω・*)ﾅﾃﾞﾅﾃﾞ",
-      "tags": [
-        "surprised",
-        "crying",
-        "comfort"
+        "eating",
+        "surprised"
       ]
     },
     {
       "id": "surprised_425",
       "text": "(´*´◉ᾥ◉)ヾ(◉ᾥ◉｀)",
       "tags": [
-        "surprised",
-        "shocked"
+        "shocked",
+        "surprised"
       ]
     },
     {
       "id": "surprised_426",
       "text": "ꉂ(´>ω<`)",
       "tags": [
-        "surprised",
-        "shout"
+        "shout",
+        "surprised"
       ]
     },
     {
       "id": "surprised_428",
       "text": "ド━━m9(ﾟДﾟ)━━ン！！！",
       "tags": [
+        "shout",
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_429",
+      "text": "᚜ ⊙ ㅁ ⊙ ᚛",
+      "tags": [
+        "big-eyes",
+        "shocked",
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_430",
+      "text": "=(´◔ਊ◔`=´◔ਊ◔` =)=",
+      "tags": [
+        "breakdown",
+        "shocked",
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_431",
+      "text": "( Ꙭ )",
+      "tags": [
+        "big-eyes",
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_432",
+      "text": "(∴◎∀◎∴)",
+      "tags": [
+        "big-eyes",
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_433",
+      "text": "g˙Ꙫ˙d",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_434",
+      "text": "ے( Ö )ص",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_435",
+      "text": "y( ꒪◊꒪)y",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_436",
+      "text": "(●゜□゜)人(゜□゜○)",
+      "tags": [
+        "dazed",
+        "group",
+        "holding-hands",
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_437",
+      "text": "( ´∀`);y=ｰ(ﾟдﾟ)･∵. ﾀｰﾝ",
+      "tags": [
+        "dazed",
+        "group",
+        "happiness",
+        "happy",
+        "nervous",
+        "shout",
         "surprised",
-        "shout"
+        "sweat-drop",
+        "text"
+      ]
+    },
+    {
+      "id": "surprised_438",
+      "text": "!!Σ(ﾟДﾟ;≡≡≡≡≡ヾ(;ﾟдﾟ)/",
+      "tags": [
+        "dazed",
+        "excited",
+        "group",
+        "hands-up",
+        "nervous",
+        "running",
+        "shout",
+        "surprised",
+        "sweat-drop"
+      ]
+    },
+    {
+      "id": "surprised_439",
+      "text": "(＾ω＾ ≡ °д°)",
+      "tags": [
+        "dazed",
+        "group",
+        "happy",
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_440",
+      "text": "(◕ㅁ◕✿)",
+      "tags": [
+        "big-eyes",
+        "flower",
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_441",
+      "text": "(◕д◕✿)",
+      "tags": [
+        "big-eyes",
+        "flower",
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_442",
+      "text": "ヾ(￣◇￣)ノ〃",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_443",
+      "text": "!(ᵒ̤̑ ◁ ᵒ̤̑)wow!৹ᢄᵍᵎᵎ",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_444",
+      "text": "(  ꃼᯅꃼ )",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_445",
+      "text": "(ʘ̥ᨉʘ̥)",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_446",
+      "text": "(˵ˊᯅˋ˵)",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_447",
+      "text": "ʘ̥_ʘ",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_448",
+      "text": "ʘ̥ꀾʘ̥",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_449",
+      "text": "ʘ̥﹏ʘ",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_450",
+      "text": "˵ˊᯅˋ˵",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_451",
+      "text": "₍₍ (̨̡ ;ᯅ;  )̧̢ ₎₎",
+      "tags": [
+        "dancing",
+        "surprised",
+        "sweat-drop"
+      ]
+    },
+    {
+      "id": "surprised_452",
+      "text": "꒰˵ˊᯅˋ˵꒱",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_453",
+      "text": "Ꙭ̯",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_454",
+      "text": "𖦹 ´ ᯅ ` 𖦹",
+      "tags": [
+        "flower",
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_455",
+      "text": "｡°(°.◜ᯅ◝°)°｡",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_456",
+      "text": "( ꙭ )",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_457",
+      "text": "( ꩜ ᯅ ꩜;)  ᶻ 𝘇 𐰁",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_458",
+      "text": "(*ﾟﾛﾟ*)",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_459",
+      "text": "(o_O) !",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_460",
+      "text": "(°Д°)",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_461",
+      "text": "(´⊙o⊙`；)",
+      "tags": [
+        "surprised",
+        "sweat-drop"
+      ]
+    },
+    {
+      "id": "surprised_462",
+      "text": "(ᵒ̤̑ ₀̑ ᵒ̤̑)wow!*✰",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_463",
+      "text": "(⊙⊙)‼",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_464",
+      "text": "*Ꙩꙻ₀Ꙩꙻ)！",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_465",
+      "text": "\\( ö )/♡",
+      "tags": [
+        "love",
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_466",
+      "text": "\\(⊙⊙;)/",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_467",
+      "text": "ʘ ̫ ʘ",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_468",
+      "text": "ʸᵉᵃʰᵎᵎ े ̡̡⍤⃝  ̢̢ेे ꒳ᵒ꒳ᵎᵎ",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_469",
+      "text": "ː̗̀(ꙨꙨ)ː̖́",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_470",
+      "text": "˶⍤⃝˶꒳ᵒ꒳ᵎᵎᵎ",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_471",
+      "text": "Σ( Д )ﻌﻌﻌﻌ⊙ ⊙",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_472",
+      "text": "Σ(´⊙ω⊙`)",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_473",
+      "text": "Σ(º ﾛ º๑)",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_474",
+      "text": "Σ(ﾟ∀ﾟﾉ)ﾉ",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_475",
+      "text": "ς( .⚯ )",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_476",
+      "text": "ς(ᐡ-ﻌ•.ᐡ)",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_477",
+      "text": "٩꒰ʘʚʘ๑꒱۶",
+      "tags": [
+        "surprised",
+        "wings"
+      ]
+    },
+    {
+      "id": "surprised_478",
+      "text": "ଲ༼Ꙩ Ꙩ ଲ༽",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_479",
+      "text": "୧⍤⃝🍗",
+      "tags": [
+        "eating",
+        "flower",
+        "music",
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_480",
+      "text": "༼⍤༽",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_481",
+      "text": "ᖰ·:·ʘ̅͜ʘ̅·:·ᖳ",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_482",
+      "text": "ᯅ̈",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_483",
+      "text": "ܸܸ ꙭ̱ ܸܸ",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_484",
+      "text": "∑( ◦д⊙)‼",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_485",
+      "text": "∑(;°Д°)",
+      "tags": [
+        "surprised",
+        "sweat-drop"
+      ]
+    },
+    {
+      "id": "surprised_486",
+      "text": "⍤⃝",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_487",
+      "text": "◎︥_◎︥",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_488",
+      "text": "Ꙩ_Ꙩ",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_489",
+      "text": "ꙩ_ꙩ",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_490",
+      "text": "꧁⍤⃝꧂",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_491",
+      "text": "︵‿︵‿︵‿ヽ(゜□゜ )ノ︵‿︵",
+      "tags": [
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_492",
+      "text": "૮₍ ˶°ㅁ° ₎ა",
+      "tags": [
+        "animal",
+        "cute",
+        "dog",
+        "surprised"
+      ]
+    },
+    {
+      "id": "surprised_493",
+      "text": "╏ *﹏* ╏",
+      "tags": [
+        "nervous",
+        "surprised",
+        "trembling"
+      ]
+    },
+    {
+      "id": "surprised_494",
+      "text": "Σ(°△°|||)︴",
+      "tags": [
+        "shocked",
+        "surprised",
+        "sweat-drop"
+      ]
+    },
+    {
+      "id": "surprised_495",
+      "text": "((⊙﹏⊙))",
+      "tags": [
+        "nervous",
+        "shocked",
+        "surprised",
+        "trembling"
       ]
     }
   ]

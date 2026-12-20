@@ -5,14 +5,16 @@
     "zh-tw": "裝飾"
   },
   "preview": "♥･*:.｡ ｡.:*･ﾟ♡･*:.｡ ｡",
-  "lastUpdated": "2026-07-17",
+  "lastUpdated": "2026-12-20",
   "items": [
     {
       "id": "decoration_001",
       "text": "ଘ♡ଓ*:ﾟ+｡.໒꒱°*。⋈｡♡:* :ﾟ+｡ଘ☆:ﾟ+｡⋈｡",
       "tags": [
+        "angel",
         "decoration",
         "love",
+        "ribbon",
         "star"
       ]
     },
@@ -75,7 +77,8 @@
       "id": "decoration_009",
       "text": "୨୧･･･････････････････････････････୨୧",
       "tags": [
-        "decoration"
+        "decoration",
+        "ribbon"
       ]
     },
     {
@@ -89,21 +92,24 @@
       "id": "decoration_011",
       "text": "･･⋈･-･･--･⋈･-･･--･⋈･-･･--･⋈･-･･--･⋈･･",
       "tags": [
-        "decoration"
+        "decoration",
+        "ribbon"
       ]
     },
     {
       "id": "decoration_012",
       "text": "୨୧┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈୨୧",
       "tags": [
-        "decoration"
+        "decoration",
+        "ribbon"
       ]
     },
     {
       "id": "decoration_013",
       "text": "୨୧⌒⌒⌒⌒⌒⌒⌒⌒⌒⌒⌒⌒⌒⌒⌒୨୧",
       "tags": [
-        "decoration"
+        "decoration",
+        "ribbon"
       ]
     },
     {
@@ -111,28 +117,32 @@
       "text": "୨୧ ⑅ ୨୧ ⑅ ୨୧ ⑅ ୨୧ ⑅ ୨୧ ⑅ ୨୧ ⑅ ୨୧ ⑅ ୨୧ ⑅ ୨୧",
       "tags": [
         "cute",
-        "decoration"
+        "decoration",
+        "ribbon"
       ]
     },
     {
       "id": "decoration_015",
       "text": "⋈・。・。⋈・。・。⋈・。・。⋈",
       "tags": [
-        "decoration"
+        "decoration",
+        "ribbon"
       ]
     },
     {
       "id": "decoration_016",
       "text": "୨୧‥∵‥‥∵‥‥∵‥‥∵‥‥∵‥‥∵‥୨୧",
       "tags": [
-        "decoration"
+        "decoration",
+        "ribbon"
       ]
     },
     {
       "id": "decoration_017",
       "text": "୨୧：：：：：：：：：：：：：：：：୨୧",
       "tags": [
-        "decoration"
+        "decoration",
+        "ribbon"
       ]
     },
     {
@@ -278,7 +288,8 @@
       "tags": [
         "cute",
         "decoration",
-        "rabbit"
+        "rabbit",
+        "ribbon"
       ]
     },
     {
@@ -292,6 +303,7 @@
       "id": "decoration_038",
       "text": "˚ʚ♡ɞ˚",
       "tags": [
+        "angel",
         "love",
         "wings"
       ]
@@ -322,14 +334,6 @@
     {
       "id": "decoration_042",
       "text": "˗ˏˋ ˎˊ˗",
-      "tags": [
-        "decoration",
-        "sparkle"
-      ]
-    },
-    {
-      "id": "decoration_043",
-      "text": "\\  /",
       "tags": [
         "decoration",
         "sparkle"
@@ -372,6 +376,7 @@
       "text": "⑅",
       "tags": [
         "decoration",
+        "ribbon",
         "sparkle"
       ]
     },
@@ -380,14 +385,7 @@
       "text": "⑅ ◎",
       "tags": [
         "decoration",
-        "sparkle"
-      ]
-    },
-    {
-      "id": "decoration_053",
-      "text": ".｡oO( {…",
-      "tags": [
-        "decoration",
+        "ribbon",
         "sparkle"
       ]
     },
@@ -411,8 +409,8 @@
       "id": "decoration_056",
       "text": "🐹ྀི",
       "tags": [
-        "decoration",
-        "cute"
+        "cute",
+        "decoration"
       ]
     },
     {
@@ -426,24 +424,26 @@
       "id": "decoration_058",
       "text": "✿𓂃 ⸜₍ ᐢ. ̫ .ᐢ₎⸝⸜₍ᐢ. ̫ .ᐢ ₎⸝⸜₍ᐢ. ̫ .ᐢ ₎⸝ ☆",
       "tags": [
-        "decoration",
-        "cute"
+        "cute",
+        "decoration"
       ]
     },
     {
       "id": "decoration_059",
       "text": "｡꒰ˆִっ. ɞ̴̶̷̥ˆ꒱֯♡⃟",
       "tags": [
+        "cute",
         "decoration",
-        "cute"
+        "sparkling-eyes"
       ]
     },
     {
       "id": "decoration_060",
       "text": "✧ ݂Ꮚ݁ ⷭ⸝⸝ʚ̴̶̷̷ · ʚ̴̶̷̷⸝⸝՞𐦯˚ ݂𓂂",
       "tags": [
-        "decoration",
-        "cute"
+        "blush",
+        "cute",
+        "decoration"
       ]
     },
     {
@@ -458,151 +458,81 @@
       "id": "decoration_062",
       "text": "˳໒ ͚.ིྀ ݂ . ͚১֯݀♡⃟",
       "tags": [
-        "decoration",
-        "cute"
+        "cute",
+        "decoration"
       ]
     },
     {
       "id": "decoration_063",
       "text": "ഒٜ ྀི ͚ɞ̴̶̷ ·̮ ɞ̴̶̷ ͚ ྀིᡘ݂❤︎",
       "tags": [
+        "cute",
         "decoration",
-        "cute"
+        "sparkling-eyes"
       ]
     },
     {
       "id": "decoration_064",
       "text": "しྀིʚ̴̶̷ .̥ ʚ̴̶̷♡֯১יִ",
       "tags": [
-        "decoration",
-        "cute"
+        "cute",
+        "decoration"
       ]
     },
     {
       "id": "decoration_065",
-      "text": "‎໒꒰ྀི ॱ꒳ॱ ִ❀ ꒱ྀི১",
-      "tags": [
-        "decoration",
-        "cute"
-      ]
-    },
-    {
-      "id": "decoration_066",
-      "text": "יִ ᱒ᐢ ܸ. . .ྀིܸ ᐢ১ཾ♡",
-      "tags": [
-        "decoration",
-        "cute"
-      ]
-    },
-    {
-      "id": "decoration_067",
-      "text": "𝄞 ૮ੑ𓈒 ᩙ𑁦 𑁦ୄྀི𑁬֯♡",
-      "tags": [
-        "decoration",
-        "cute"
-      ]
-    },
-    {
-      "id": "decoration_068",
-      "text": "♡ཾֻ𑙕 . ᩙ.𓈒ꛒྀི۶ৎ יִ",
-      "tags": [
-        "decoration",
-        "cute"
-      ]
-    },
-    {
-      "id": "decoration_069",
-      "text": "♡ྀི՞𓈒. .𓈒՞𑁩۶ৎ",
-      "tags": [
-        "decoration",
-        "cute"
-      ]
-    },
-    {
-      "id": "decoration_070",
-      "text": "໒݂𓍼ིྀ݀𓈒݂. .݂𓈒𓍼ིྀ݀১֯♡",
-      "tags": [
-        "decoration",
-        "cute"
-      ]
-    },
-    {
-      "id": "decoration_071",
-      "text": ".ﾟ*♡ꕤ⸜(⸝⸝º ^ º⸝⸝ )⸝ꕤ♡*.ﾟ",
-      "tags": [
-        "decoration",
-        "cute"
-      ]
-    },
-    {
-      "id": "decoration_072",
-      "text": "めƷɭ ɿ ㄘゅ ₹ ㄘゅ💋",
+      "text": "໒꒰ྀི ॱ꒳ॱ ִ❀ ꒱ྀི১",
       "tags": [
         "cute",
         "decoration"
       ]
     },
     {
-      "id": "decoration_073",
-      "text": "ⳣ₹ⳣ₹ †=ﾞ⇂ι",
+      "id": "decoration_066",
+      "text": "יִ ᱒ᐢ ܸ. . .ྀིܸ ᐢ১ཾ♡",
       "tags": [
-        "decoration",
-        "cute"
-      ]
-    },
-    {
-      "id": "decoration_074",
-      "text": "Ⳣ ₹ ㄘょーかわƖ ıƖ ıー ιϯ⊃こխ𐒿꒭",
-      "tags": [
-        "decoration",
-        "cute"
-      ]
-    },
-    {
-      "id": "decoration_075",
-      "text": "క”ꌧゅꩢ💘",
-      "tags": [
-        "decoration",
         "cute",
-        "love"
+        "decoration"
       ]
     },
     {
-      "id": "decoration_076",
-      "text": "めƷ Ⴑゅ₹ ₹ゅƕ",
+      "id": "decoration_067",
+      "text": "𝄞 ૮ੑ𓈒 ᩙ𑁦 𑁦ୄྀི𑁬֯♡",
       "tags": [
-        "decoration",
-        "cute"
+        "cute",
+        "decoration"
       ]
     },
     {
-      "id": "decoration_077",
-      "text": "ゎ‹ゎ‹ゎ‹",
+      "id": "decoration_068",
+      "text": "♡ཾֻ𑙕 . ᩙ.𓈒ꛒྀི۶ৎ יִ",
       "tags": [
-        "decoration",
-        "cute"
+        "cute",
+        "decoration"
       ]
     },
     {
-      "id": "decoration_078",
-      "text": "₺ƾ₺ƾ",
+      "id": "decoration_069",
+      "text": "♡ྀི՞𓈒. .𓈒՞𑁩۶ৎ",
       "tags": [
-        "decoration",
-        "cute"
+        "cute",
+        "decoration"
       ]
     },
     {
-      "id": "decoration_079",
-      "text": "ㄑƕ ㄘゃƕ",
+      "id": "decoration_070",
+      "text": "໒݂𓍼ིྀ݀𓈒݂. .݂𓈒𓍼ིྀ݀১֯♡",
       "tags": [
-        "decoration",
-        "cute"
+        "cute",
+        "decoration"
       ]
     },
     {
-      "id": "decoration_080",
-      "text": "* ¨)* ¨)",
+      "id": "decoration_071",
+      "text": ".ﾟ*♡ꕤ⸜(⸝⸝º ^ º⸝⸝ )⸝ꕤ♡*.ﾟ",
       "tags": [
+        "blush",
+        "cute",
         "decoration"
       ]
     },
@@ -611,8 +541,8 @@
       "text": "( ◔◡◔) ( ◔◡◔)",
       "tags": [
         "decoration",
-        "repetition",
-        "happy"
+        "happy",
+        "repetition"
       ]
     },
     {
@@ -628,8 +558,8 @@
       "id": "decoration_093",
       "text": "(*p･ωq)",
       "tags": [
-        "decoration",
-        "cute"
+        "cute",
+        "decoration"
       ]
     },
     {
@@ -644,9 +574,9 @@
       "id": "decoration_095",
       "text": "(´∩ω•｀´∩ω•｀)",
       "tags": [
+        "cute",
         "decoration",
-        "repetition",
-        "cute"
+        "repetition"
       ]
     },
     {
@@ -678,6 +608,7 @@
       "text": "☆.。.:*・(●Ő艸Ő●).*・°☆",
       "tags": [
         "decoration",
+        "giggle",
         "sparkle"
       ]
     },
@@ -884,6 +815,2032 @@
       "tags": [
         "decoration",
         "sparkle"
+      ]
+    },
+    {
+      "id": "decoration_123",
+      "text": "꒰ა ♡ ໒꒱",
+      "tags": [
+        "angel",
+        "decoration",
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "decoration_124",
+      "text": "˚₊‧꒰ა ☆ ໒꒱‧₊˚",
+      "tags": [
+        "angel",
+        "decoration",
+        "sparkle",
+        "star",
+        "wings"
+      ]
+    },
+    {
+      "id": "decoration_125",
+      "text": "⋆｡ﾟ☁︎｡ﾟ｡ﾟ☁︎｡ﾟ⋆",
+      "tags": [
+        "decoration",
+        "sparkle"
+      ]
+    },
+    {
+      "id": "decoration_126",
+      "text": "✧ ─── ･ ｡ﾟ☆: *.☽ .* :☆ﾟ. ─── ✧",
+      "tags": [
+        "decoration",
+        "line",
+        "star"
+      ]
+    },
+    {
+      "id": "decoration_127",
+      "text": "° 𖥧𖡆𖦥⠱ꎺ⠜° 𖥧𖡆𖦥⠱ꎺ⠜°",
+      "tags": [
+        "decoration",
+        "flower",
+        "line"
+      ]
+    },
+    {
+      "id": "decoration_128",
+      "text": "♥‧ ₊˚ * .⋆ ·ฺ⁺˚ ᘏ⑅ᘏ ₊ * ⋆ ·ฺ",
+      "tags": [
+        "decoration",
+        "love",
+        "rabbit",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "decoration_129",
+      "text": "₊ ˚‧ ♡̷̷̷ ₊ ˚‧ ♡̷̷̷ ₊ ˚‧ ♡̷̷̷",
+      "tags": [
+        "decoration",
+        "line",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_130",
+      "text": "ʚ ɞ",
+      "tags": [
+        "decoration",
+        "wings"
+      ]
+    },
+    {
+      "id": "decoration_131",
+      "text": "⚚",
+      "tags": [
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_132",
+      "text": "ଲ",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_133",
+      "text": "✿ യ ꕤ",
+      "tags": [
+        "decoration",
+        "flower"
+      ]
+    },
+    {
+      "id": "decoration_134",
+      "text": "𖠚ᐝ",
+      "tags": [
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_135",
+      "text": "ᯤ",
+      "tags": [
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_136",
+      "text": "𓌉◯𓇋",
+      "tags": [
+        "decoration",
+        "eating"
+      ]
+    },
+    {
+      "id": "decoration_137",
+      "text": "𖥧𓇣",
+      "tags": [
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_138",
+      "text": "𖢔꙳𐂂𖥧𖥧",
+      "tags": [
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_139",
+      "text": "±",
+      "tags": [
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_140",
+      "text": ".ᐟ.ᐟ",
+      "tags": [
+        "decoration",
+        "surprised"
+      ]
+    },
+    {
+      "id": "decoration_141",
+      "text": "`⎚⩊⎚´ -✧",
+      "tags": [
+        "decoration",
+        "star"
+      ]
+    },
+    {
+      "id": "decoration_143",
+      "text": "Ϛ⃘๑•͡ .̫•๑꒜✧",
+      "tags": [
+        "decoration",
+        "star"
+      ]
+    },
+    {
+      "id": "decoration_144",
+      "text": "⋆ටᆼට⋆",
+      "tags": [
+        "decoration",
+        "star"
+      ]
+    },
+    {
+      "id": "decoration_145",
+      "text": "⍨⃝︎ 𖥾",
+      "tags": [
+        "decoration",
+        "flower"
+      ]
+    },
+    {
+      "id": "decoration_146",
+      "text": "✧ٛ˃̶̨̡˙ˣੰ͚˙͚ٛ˂̶̧̢༿˒˒",
+      "tags": [
+        "decoration",
+        "star"
+      ]
+    },
+    {
+      "id": "decoration_147",
+      "text": "⟆͟ ͠・𖥦・𑁤",
+      "tags": [
+        "decoration",
+        "flower"
+      ]
+    },
+    {
+      "id": "decoration_148",
+      "text": "⠒̫⃝*｡೨⋆*✩",
+      "tags": [
+        "decoration",
+        "star"
+      ]
+    },
+    {
+      "id": "decoration_149",
+      "text": "𐔌՞⁔•͈ ·̫ •͈⁔՞𐦯⋆",
+      "tags": [
+        "decoration",
+        "star"
+      ]
+    },
+    {
+      "id": "decoration_150",
+      "text": "𖦹 ·̫ 𖦹",
+      "tags": [
+        "decoration",
+        "flower"
+      ]
+    },
+    {
+      "id": "decoration_151",
+      "text": "𖦹ࡇ𖦹",
+      "tags": [
+        "decoration",
+        "flower"
+      ]
+    },
+    {
+      "id": "decoration_152",
+      "text": "𓂃 𓈒𓏸𑁍",
+      "tags": [
+        "decoration",
+        "flower"
+      ]
+    },
+    {
+      "id": "decoration_153",
+      "text": "𓇠 𓆸",
+      "tags": [
+        "decoration",
+        "flower"
+      ]
+    },
+    {
+      "id": "decoration_154",
+      "text": "𓍯𓂃𓈒𓏸",
+      "tags": [
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_155",
+      "text": "𓌉 𓇋",
+      "tags": [
+        "decoration",
+        "eating"
+      ]
+    },
+    {
+      "id": "decoration_156",
+      "text": "𖤣𖥧𖥣｡",
+      "tags": [
+        "decoration",
+        "flower"
+      ]
+    },
+    {
+      "id": "decoration_157",
+      "text": "➶ ➴ ➶",
+      "tags": [
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_158",
+      "text": "𖥧 𖧧 ˒˒",
+      "tags": [
+        "decoration",
+        "flower"
+      ]
+    },
+    {
+      "id": "decoration_159",
+      "text": "ꪔ̤̥ ꪔ̤̮ ꪔ̤̱",
+      "tags": [
+        "animal",
+        "cute",
+        "decoration",
+        "rabbit"
+      ]
+    },
+    {
+      "id": "decoration_160",
+      "text": "ς꒰ ˊ˘ ˁ ⑅ ꒱ა",
+      "tags": [
+        "animal",
+        "cute",
+        "decoration",
+        "dog",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "decoration_161",
+      "text": "૮꒰૮⸝⸝´  `⸝⸝꒱੭",
+      "tags": [
+        "animal",
+        "blush",
+        "cute",
+        "decoration",
+        "dog"
+      ]
+    },
+    {
+      "id": "decoration_162",
+      "text": "໒꒰ྀི ˶• ༝ •˶ ꒱ྀི১",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_163",
+      "text": "ᜊ𐔌๑´   ᩳ ` ꒱੭",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_164",
+      "text": "♡◝꒰  > < ⑅ ꒱◟",
+      "tags": [
+        "cute",
+        "decoration",
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "decoration_165",
+      "text": "꒰  ྀི ⏑ ˔⏑꒱っ",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_166",
+      "text": "૮꒰ྀི ៸៸ ◞ · • ៸៸ ꒱ྀིა",
+      "tags": [
+        "animal",
+        "cute",
+        "decoration",
+        "dog"
+      ]
+    },
+    {
+      "id": "decoration_167",
+      "text": "ʚ꒰๑ • ༝ • ๑꒱ɞ",
+      "tags": [
+        "cute",
+        "decoration",
+        "wings"
+      ]
+    },
+    {
+      "id": "decoration_168",
+      "text": "꒰⁎' - ' ꒱",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_169",
+      "text": "꒰╹ε╹꒱",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_170",
+      "text": "꒰๑˃͈꒵˂͈๑꒱",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_171",
+      "text": "꒰✩’ω’✩꒱",
+      "tags": [
+        "cute",
+        "decoration",
+        "star"
+      ]
+    },
+    {
+      "id": "decoration_172",
+      "text": "꒰´ᆺ`๑꒱",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_173",
+      "text": "꙳꒰•◡̎•꒱꙳",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_174",
+      "text": "꒰ “̮ ꒱",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_175",
+      "text": "꒰ • ˕ • ꒱",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_176",
+      "text": "˚º ꒰⋆ꆤ  ̫ ꆤ⋆꒱ º˚",
+      "tags": [
+        "cute",
+        "decoration",
+        "star"
+      ]
+    },
+    {
+      "id": "decoration_177",
+      "text": "꒰ີ∗˙ ˕ ˙∗ ꒱ີ",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_178",
+      "text": "꒰ 〃ᵔ ᵕ ᵔ〃꒱",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_179",
+      "text": "˚ ₊ ෆ꒰◍ᐡᐤᐡ◍꒱",
+      "tags": [
+        "cute",
+        "decoration",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_180",
+      "text": "꒰◍ᐡᐤᐡ◍꒱ᐝ∗̥ ⁺˚",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_181",
+      "text": "ଘ꒰ ⑅ᑊ·̮ᑊ꒱◞ •*¨*•.¸¸",
+      "tags": [
+        "cute",
+        "decoration",
+        "ribbon",
+        "wings"
+      ]
+    },
+    {
+      "id": "decoration_182",
+      "text": "ଘ꒰ ◠  ̫◠꒱◞♡♩",
+      "tags": [
+        "cute",
+        "decoration",
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "decoration_183",
+      "text": "꒰๑ऀ •̆ꈊ͒ू•̆๑ऀ꒱",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_184",
+      "text": "꒰·͡ुˑ·ཻू꒱ෆ⃛",
+      "tags": [
+        "cute",
+        "decoration",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_185",
+      "text": "꒰｡•ॢ◡•ॢ｡꒱",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_186",
+      "text": "꒰(@｀꒳´)꒱",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_187",
+      "text": "꒰⑅•ᴗ•⑅꒱",
+      "tags": [
+        "cute",
+        "decoration",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "decoration_188",
+      "text": "꒰✩’ω`ૢ✩꒱",
+      "tags": [
+        "cute",
+        "decoration",
+        "star"
+      ]
+    },
+    {
+      "id": "decoration_189",
+      "text": "٩꒰ ´ᆺ`꒱۶",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_190",
+      "text": "٩꒰｡•‿•｡꒱۶",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_191",
+      "text": "٩꒰• ε •꒱۶⁼³",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_192",
+      "text": "٩꒰•௰︡๑꒱ु",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_193",
+      "text": "٩꒰๑ ´∇`๑꒱۶",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_194",
+      "text": "٩꒰๑• ³•๑꒱۶",
+      "tags": [
+        "cute",
+        "decoration",
+        "kiss"
+      ]
+    },
+    {
+      "id": "decoration_195",
+      "text": "꒰⁎❛⃘ͫ ⍘⃘ ❛⃘ͫ⁎꒱",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_196",
+      "text": "꒰•̫͡•ོ꒱",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_197",
+      "text": "꒰´꒳`꒱",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_198",
+      "text": "꒰∗´꒳`꒱",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_199",
+      "text": "ू꒰΄ ิ̤۝ ิ ̤꒱ु",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_200",
+      "text": "꒰ ்ͦੰ ⍘⃘  ்ͦੰ꒱",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_201",
+      "text": "꒰ꄬຶູྀ ॄ ꄬຶູི ꒱",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_202",
+      "text": "꒰⁎❛⃘ੌ ᵕ ❛⃘ੌ⁎꒱",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_203",
+      "text": "꒰ˇ❝͋ꊗ❝͋ˇ꒱ค˒˒",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_204",
+      "text": "꒰⁎❛⃘ ⍘⃘ ❛⃘⁎꒱",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_205",
+      "text": "꒰⁎❛⃘ੌ ⍘⃘ ❛⃘ੌ⁎꒱",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_206",
+      "text": "꒰♡⌯́ॢ³⌯̀ॢ꒱",
+      "tags": [
+        "cute",
+        "decoration",
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_207",
+      "text": "꒰⑅ᵕ༚ᵕ꒱♥",
+      "tags": [
+        "cute",
+        "decoration",
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "decoration_208",
+      "text": "꒰ᐡ╺ ᆺ╺ ᐡ꒱",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_209",
+      "text": "꒰ᐡ｡. .̫ .｡ᐡ꒱",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_210",
+      "text": "꒰ ɞ̴̶̷ ·̮ ɞ̴̶̷ ꒱",
+      "tags": [
+        "cute",
+        "decoration",
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "decoration_211",
+      "text": "꒰ᐢ⸝⸝•༝•⸝⸝ᐢ꒱ଓ⸒⸒",
+      "tags": [
+        "blush",
+        "cute",
+        "decoration",
+        "wings"
+      ]
+    },
+    {
+      "id": "decoration_212",
+      "text": "ෆ꒰⑅•ᴗ•⑅꒱ෆ",
+      "tags": [
+        "cute",
+        "decoration",
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "decoration_213",
+      "text": "꒰ᐡ ›̥̥̥ ༝ ‹̥̥̥ ᐡ꒱",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_214",
+      "text": "˚✧₊⁎ ᷀ົཽ≀ˍ̮ ᷀ົཽ⁎⁺˳✧",
+      "tags": [
+        "decoration",
+        "sparkle",
+        "star"
+      ]
+    },
+    {
+      "id": "decoration_215",
+      "text": "✧ ཻ͋≀ˍ ̗ ཻ͋˶",
+      "tags": [
+        "decoration",
+        "sparkle",
+        "star"
+      ]
+    },
+    {
+      "id": "decoration_216",
+      "text": "✧ ऀืົཽ≀ ͔ ͕̮ ऀืົཽ",
+      "tags": [
+        "decoration",
+        "sparkle",
+        "star"
+      ]
+    },
+    {
+      "id": "decoration_217",
+      "text": "✧⁺᾽✴ ऀืົཽ ˡ̼̮ ऀืົཽ✴⁺'⁎✧",
+      "tags": [
+        "decoration",
+        "sparkle",
+        "star"
+      ]
+    },
+    {
+      "id": "decoration_218",
+      "text": "ऀืົཽ≀ ͔ ͕̮ ऀืົཽ✧॰৹",
+      "tags": [
+        "decoration",
+        "sparkle",
+        "star"
+      ]
+    },
+    {
+      "id": "decoration_219",
+      "text": "ऀืົཽ≀ ͔ ͕ ऀืົཽ✧॰",
+      "tags": [
+        "decoration",
+        "sparkle",
+        "star"
+      ]
+    },
+    {
+      "id": "decoration_220",
+      "text": "ऀืົཽ≀ ͔ ͕ ऀืົཽ✧",
+      "tags": [
+        "decoration",
+        "sparkle",
+        "star"
+      ]
+    },
+    {
+      "id": "decoration_221",
+      "text": "ᥬ👺᭄",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_222",
+      "text": "ᥬ🤑᭄",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_223",
+      "text": "ᥬ🤧᭄",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_224",
+      "text": "ᥬ🤨᭄",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_225",
+      "text": "ᥬ😿᭄",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_226",
+      "text": "ᥬ🐸᭄",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_227",
+      "text": "ᥬ🎃᭄",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "music"
+      ]
+    },
+    {
+      "id": "decoration_228",
+      "text": "ᥬ😼᭄",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_229",
+      "text": "ᥬ😒᭄",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_230",
+      "text": "ᥬ😏᭄",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_231",
+      "text": "ᥬ🌚᭄",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "music"
+      ]
+    },
+    {
+      "id": "decoration_232",
+      "text": "ᥬ🤪᭄",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_233",
+      "text": "ᥬ🥺᭄",
+      "tags": [
+        "cute",
+        "decoration",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "decoration_234",
+      "text": "ᥬ😽᭄",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_235",
+      "text": "ᥬ🤯᭄",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_236",
+      "text": "ᥬ😢᭄",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_237",
+      "text": "ᥬ🍑᭄",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "music"
+      ]
+    },
+    {
+      "id": "decoration_238",
+      "text": "ᥬ😓᭄",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_239",
+      "text": "ᥬ🐶᭄",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_240",
+      "text": "ᥬ😞᭄",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_241",
+      "text": "ᥬ😕᭄",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_242",
+      "text": "ᥬ😌᭄",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_243",
+      "text": "ᥬ☺᭄",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_244",
+      "text": "ᥬ🤣᭄",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_245",
+      "text": "ᥬ😑᭄",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_246",
+      "text": "ᥬ😂᭄",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_247",
+      "text": "ᥬ😜᭄",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love",
+        "tongue-out"
+      ]
+    },
+    {
+      "id": "decoration_248",
+      "text": "ᥬ😇᭄",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_249",
+      "text": "ᥬ😡᭄",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_250",
+      "text": "ᥬ😳᭄",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_251",
+      "text": "ᥬ😚᭄",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_252",
+      "text": "ᥬ😵᭄",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_253",
+      "text": "𓆩👺𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_254",
+      "text": "𓆩🤑𓆪",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_255",
+      "text": "𓆩🤧𓆪",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_256",
+      "text": "𓆩😃𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_257",
+      "text": "𓆩🤨𓆪",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_258",
+      "text": "𓆩😿𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_259",
+      "text": "𓆩🐸𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_260",
+      "text": "𓆩🎃𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "music"
+      ]
+    },
+    {
+      "id": "decoration_261",
+      "text": "𓆩😼𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_262",
+      "text": "𓆩😒𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_263",
+      "text": "𓆩😏𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_264",
+      "text": "𓆩🌚𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "music"
+      ]
+    },
+    {
+      "id": "decoration_265",
+      "text": "𓆩🤪𓆪",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_266",
+      "text": "𓆩🥺𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "decoration_267",
+      "text": "𓆩😽𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_268",
+      "text": "𓆩🤯𓆪",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_269",
+      "text": "𓆩😢𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_270",
+      "text": "𓆩🍑𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "music"
+      ]
+    },
+    {
+      "id": "decoration_271",
+      "text": "𓆩😓𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_272",
+      "text": "𓆩🐶𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_273",
+      "text": "𓆩😞𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_274",
+      "text": "𓆩😕𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_275",
+      "text": "𓆩😌𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_276",
+      "text": "𓆩☺𓆪",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_277",
+      "text": "𓆩🤣𓆪",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_278",
+      "text": "𓆩😑𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_279",
+      "text": "𓆩😂𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_280",
+      "text": "𓆩😜𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love",
+        "tongue-out"
+      ]
+    },
+    {
+      "id": "decoration_281",
+      "text": "𓆩😇𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_282",
+      "text": "𓆩😡𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_283",
+      "text": "𓆩😳𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_284",
+      "text": "𓆩😚𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_285",
+      "text": "𓆩😵𓆪",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_286",
+      "text": "🧡ྀི",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_287",
+      "text": "💛ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_288",
+      "text": "💚ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_289",
+      "text": "💙ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_290",
+      "text": "💜ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_291",
+      "text": "🤎ྀི",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_292",
+      "text": "🖤ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_293",
+      "text": "🤍ྀི",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_294",
+      "text": "💔ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_295",
+      "text": "💟ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_296",
+      "text": "👺ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_297",
+      "text": "🤑ྀི",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_298",
+      "text": "🤧ྀི",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_299",
+      "text": "😃ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_300",
+      "text": "🤨ྀི",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_301",
+      "text": "😿ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_302",
+      "text": "🎃ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "music"
+      ]
+    },
+    {
+      "id": "decoration_303",
+      "text": "😼ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_304",
+      "text": "😒ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_305",
+      "text": "😏ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_306",
+      "text": "🌚ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "music"
+      ]
+    },
+    {
+      "id": "decoration_307",
+      "text": "🤪ྀི",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_308",
+      "text": "😽ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_309",
+      "text": "🤯ྀི",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_310",
+      "text": "😢ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_311",
+      "text": "🍑ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "music"
+      ]
+    },
+    {
+      "id": "decoration_312",
+      "text": "😓ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_313",
+      "text": "😞ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_314",
+      "text": "😕ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_315",
+      "text": "😌ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_316",
+      "text": "☺ྀི",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_317",
+      "text": "🤣ྀི",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_318",
+      "text": "😑ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_319",
+      "text": "😂ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_320",
+      "text": "😜ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love",
+        "tongue-out"
+      ]
+    },
+    {
+      "id": "decoration_321",
+      "text": "😇ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_322",
+      "text": "😡ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_323",
+      "text": "😳ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_324",
+      "text": "😚ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_325",
+      "text": "🧸ྀི",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_326",
+      "text": "🙈ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_327",
+      "text": "🙉ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_328",
+      "text": "🙊ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_329",
+      "text": "🐵ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_330",
+      "text": "🐶ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_331",
+      "text": "🦊ྀི",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_332",
+      "text": "🐱ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_333",
+      "text": "🦁ྀི",
+      "tags": [
+        "cute",
+        "decoration"
+      ]
+    },
+    {
+      "id": "decoration_334",
+      "text": "🐯ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_335",
+      "text": "🐷ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_336",
+      "text": "🐮ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_337",
+      "text": "🐭ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_338",
+      "text": "🐰ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_339",
+      "text": "🐼ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_340",
+      "text": "🐨ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_341",
+      "text": "🐻ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_342",
+      "text": "🐣ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_343",
+      "text": "🐥ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_344",
+      "text": "🐸ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_345",
+      "text": "🐲ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "decoration_346",
+      "text": "🐙ྀི",
+      "tags": [
+        "cute",
+        "decoration",
+        "flower",
+        "love"
       ]
     }
   ]

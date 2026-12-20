@@ -5,7 +5,7 @@
     "zh-tw": "問候"
   },
   "preview": "(*・ω・)ﾉ",
-  "lastUpdated": "2026-07-17",
+  "lastUpdated": "2026-12-20",
   "items": [
     {
       "id": "greeting_004",
@@ -500,6 +500,7 @@
       "text": "（ ゜ρ゜)ノ",
       "tags": [
         "dazed",
+        "tongue-out",
         "waving"
       ]
     },
@@ -540,6 +541,7 @@
       "tags": [
         "animal",
         "closed-eyes",
+        "good-morning",
         "sparkle",
         "waving"
       ]
@@ -549,6 +551,7 @@
       "text": "٩(„❛ ֊ ❛„)*おはよ*❤︎",
       "tags": [
         "cute",
+        "good-morning",
         "greeting",
         "hands-up",
         "love",
@@ -560,6 +563,7 @@
       "text": "(｡･д･)ﾉｵﾊﾖｰﾝ♪",
       "tags": [
         "displeased",
+        "good-morning",
         "greeting",
         "music",
         "shout",
@@ -569,8 +573,9 @@
     },
     {
       "id": "greeting_113",
-      "text": "ヾ(*´З`)ﾉ !ぉl￡ょぅ.+: !!",
+      "text": "ヾ(*´З`)ﾉ ぉはょぅ.+: !!",
       "tags": [
+        "good-morning",
         "greeting",
         "hands-up",
         "pouting"
@@ -582,6 +587,7 @@
       "tags": [
         "cute",
         "dancing",
+        "good-morning",
         "greeting",
         "hands-up",
         "music"
@@ -593,6 +599,7 @@
       "tags": [
         "closed-eyes",
         "cute",
+        "good-night",
         "greeting",
         "love",
         "smile"
@@ -612,6 +619,7 @@
       "id": "greeting_120",
       "text": "+。:.゜ｵﾔｽﾐヽ(´∀｀)ﾉ",
       "tags": [
+        "good-night",
         "greeting",
         "hands-up",
         "happy"
@@ -622,6 +630,7 @@
       "text": "Good night (*˘︶˘*).｡.:*♡",
       "tags": [
         "closed-eyes",
+        "good-night",
         "greeting",
         "love",
         "smile"
@@ -631,10 +640,10 @@
       "id": "greeting_122",
       "text": "(★ゝз･)ﾉ~*",
       "tags": [
+        "pouting",
         "star",
         "waving",
-        "wink",
-        "pouting"
+        "wink"
       ]
     },
     {
@@ -678,6 +687,7 @@
       "id": "greeting_127",
       "text": "٩(๑´0`๑)۶ｵｯﾊﾖｰｰ",
       "tags": [
+        "good-morning",
         "greeting",
         "shout",
         "text"
@@ -697,6 +707,7 @@
       "id": "greeting_129",
       "text": "おはよう(*´・ω・)ノ",
       "tags": [
+        "good-morning",
         "greeting",
         "waving"
       ]
@@ -705,13 +716,14 @@
       "id": "greeting_130",
       "text": "٩ (* ˊ︶ `*)۶ おはよ〜♬",
       "tags": [
+        "good-morning",
         "greeting",
         "happy"
       ]
     },
     {
       "id": "greeting_131",
-      "text": "(*´ ∀ `*) ﾉ \"♡",
+      "text": "(*´ ∀ `*) ﾉﾞ♡",
       "tags": [
         "greeting",
         "happy"
@@ -736,15 +748,17 @@
       "id": "greeting_134",
       "text": "( ๑ ˊ͈ ꇴ ˋ͈ ) ꕤ おはよー ꕤ",
       "tags": [
+        "flower",
+        "good-morning",
         "greeting",
-        "happy",
-        "flower"
+        "happy"
       ]
     },
     {
       "id": "greeting_135",
       "text": "٩ (ˆ ˆ ๑) ۶ おはよー ♡",
       "tags": [
+        "good-morning",
         "greeting",
         "happy"
       ]
@@ -753,13 +767,14 @@
       "id": "greeting_136",
       "text": "ｵﾊﾖ─ヽ ( ◍ ˃ ᗜ ˂ ◍ ) ﾉ─ｯｯ !!",
       "tags": [
-        "greeting",
-        "excited"
+        "excited",
+        "good-morning",
+        "greeting"
       ]
     },
     {
       "id": "greeting_137",
-      "text": "(*Ü*) ﾉ \" おは Yoϋ♡",
+      "text": "(*Ü*) ﾉﾞ おは Yoϋ♡",
       "tags": [
         "greeting",
         "happy"
@@ -769,8 +784,9 @@
       "id": "greeting_138",
       "text": "« ٩ (( ๑ •̀ ᎑ < ๑ ) ۶ » ぉはょ⌒ 🌟 .° ♪",
       "tags": [
-        "greeting",
         "excited",
+        "good-morning",
+        "greeting",
         "star"
       ]
     },
@@ -786,14 +802,15 @@
       "id": "greeting_140",
       "text": "( ฅ • ㅅ •) おはょ",
       "tags": [
-        "greeting",
-        "cat"
+        "cat",
+        "greeting"
       ]
     },
     {
       "id": "greeting_141",
       "text": "おはよーっ : *ﾟ ✲ ฺ ٩ ( ˊᗜ ˋ *) و ✲ ฺ ﾟ *:",
       "tags": [
+        "good-morning",
         "greeting",
         "happy",
         "sparkle"
@@ -803,22 +820,15 @@
       "id": "greeting_143",
       "text": "･ *•(* ･ ω ･ *).•*¨*",
       "tags": [
-        "greeting",
-        "cute"
-      ]
-    },
-    {
-      "id": "greeting_144",
-      "text": "おはよー !!",
-      "tags": [
-        "greeting",
-        "excited"
+        "cute",
+        "greeting"
       ]
     },
     {
       "id": "greeting_145",
       "text": "おはよ～ ( ๑ ơ ₃ ơ) ﻌﻌﻌ ♥!!!",
       "tags": [
+        "good-morning",
         "greeting",
         "happy",
         "love"
@@ -828,8 +838,8 @@
       "id": "greeting_146",
       "text": "おは є( ･ Θ ･｡ )э››~ ♬",
       "tags": [
-        "greeting",
         "bird",
+        "greeting",
         "music"
       ]
     },
@@ -843,32 +853,37 @@
     },
     {
       "id": "greeting_148",
-      "text": "‎( ୨୧ •͈ᴗ•͈ ) ◞ ｵﾊﾖｳ♪",
+      "text": "( ୨୧ •͈ᴗ•͈ ) ◞ ｵﾊﾖｳ♪",
       "tags": [
+        "good-morning",
         "greeting",
-        "happy"
+        "happy",
+        "ribbon"
       ]
     },
     {
       "id": "greeting_150",
       "text": "°(´- ㅁ ก `) ｵﾊﾖｰ",
       "tags": [
+        "good-morning",
         "greeting",
-        "sad"
+        "sleepy"
       ]
     },
     {
       "id": "greeting_151",
-      "text": "ε( ｡ •ө• ｡ )з\" ｵﾊﾋﾟﾖ ♡",
+      "text": "ε( ｡ •ө• ｡ )зﾞ ｵﾊﾋﾟﾖ ♡",
       "tags": [
-        "greeting",
-        "cute"
+        "cute",
+        "greeting"
       ]
     },
     {
       "id": "greeting_152",
       "text": "(〃'▽'〃) ﾉおはよー",
       "tags": [
+        "blush",
+        "good-morning",
         "greeting",
         "shy"
       ]
@@ -877,6 +892,7 @@
       "id": "greeting_153",
       "text": "٩ ( ๑ ´0` ๑ ) ۶ おはよう",
       "tags": [
+        "good-morning",
         "greeting",
         "happy"
       ]
@@ -885,15 +901,17 @@
       "id": "greeting_154",
       "text": "( •ω• ฅ ）ｵﾊﾖ . ｡ .:*♡",
       "tags": [
-        "greeting",
         "cat",
-        "cute"
+        "cute",
+        "good-morning",
+        "greeting"
       ]
     },
     {
       "id": "greeting_155",
       "text": "(o´ ∀ `o) ﾉｵﾊﾖ ~♡",
       "tags": [
+        "good-morning",
         "greeting",
         "waving"
       ]
@@ -902,16 +920,17 @@
       "id": "greeting_157",
       "text": "( ฅ • ㅅ •) おはよ",
       "tags": [
-        "greeting",
-        "cat"
+        "cat",
+        "good-morning",
+        "greeting"
       ]
     },
     {
       "id": "greeting_158",
       "text": "ฅ ۶ • ﻌ •♡ おは Yoϋ♡ *ﾟ",
       "tags": [
-        "greeting",
         "cat",
+        "greeting",
         "happy"
       ]
     },
@@ -919,24 +938,17 @@
       "id": "greeting_160",
       "text": "ღ ｵｯ ⊹⊱✲ (o ☻ ܫ ☻ o) ✲⊰⊹ ﾊﾖｰ ღ",
       "tags": [
+        "decoration",
         "greeting",
-        "happy",
-        "decoration"
+        "happy"
       ]
     },
     {
       "id": "greeting_162",
       "text": "* ✲ ﾟ *( ❁ ´ ︶ ` ❁ )* ✲ ﾟ *",
       "tags": [
-        "greeting",
         "decoration",
-        "flower"
-      ]
-    },
-    {
-      "id": "greeting_163",
-      "text": "ぉはょ！",
-      "tags": [
+        "flower",
         "greeting"
       ]
     },
@@ -952,6 +964,7 @@
       "id": "greeting_165",
       "text": "三 ( ۶ ᐛ ) ۶ ｵﾊﾖｰ",
       "tags": [
+        "good-morning",
         "greeting",
         "waving"
       ]
@@ -960,6 +973,7 @@
       "id": "greeting_166",
       "text": "(*´ω`*) ﾉおはおは",
       "tags": [
+        "good-morning",
         "greeting",
         "happy"
       ]
@@ -973,18 +987,11 @@
       ]
     },
     {
-      "id": "greeting_168",
-      "text": "ｵﾊﾖォ",
-      "tags": [
-        "greeting"
-      ]
-    },
-    {
       "id": "greeting_169",
       "text": "お〜 \\(´ω` )/ は～ ( ´)/ よ～ \\( ´ω`)/ 〜！",
       "tags": [
-        "greeting",
         "excited",
+        "greeting",
         "waving"
       ]
     },
@@ -992,6 +999,7 @@
       "id": "greeting_170",
       "text": "(*˙˘˙*) おはよ〜",
       "tags": [
+        "good-morning",
         "greeting",
         "happy"
       ]
@@ -1000,9 +1008,10 @@
       "id": "greeting_171",
       "text": "❀ .(*´▽`*) ❀ . ｵﾊﾖｳ",
       "tags": [
+        "flower",
+        "good-morning",
         "greeting",
-        "happy",
-        "flower"
+        "happy"
       ]
     },
     {
@@ -1022,23 +1031,8 @@
       ]
     },
     {
-      "id": "greeting_175",
-      "text": "･ﾟ :* :ﾟおはｮ～ ☆ ･ﾟ :* :ﾟ",
-      "tags": [
-        "greeting",
-        "decoration"
-      ]
-    },
-    {
-      "id": "greeting_176",
-      "text": "ｵﾊﾖｳ",
-      "tags": [
-        "greeting"
-      ]
-    },
-    {
       "id": "greeting_179",
-      "text": "\" ｫ'`ｫ'`(o´ ∀ `) ﾉ゛ｫ'`ｫ'` ｮｩ \"",
+      "text": "ｫ'`ｫ'`(o´ ∀ `) ﾉ゛ｫ'`ｫ'` ｮｩ",
       "tags": [
         "greeting",
         "happy"
@@ -1057,23 +1051,25 @@
       "id": "greeting_181",
       "text": "٩ (˘◊˘) ۶ ｵｯﾊﾖｰｰｰﾝ !!!",
       "tags": [
-        "greeting",
-        "excited"
+        "excited",
+        "good-morning",
+        "greeting"
       ]
     },
     {
       "id": "greeting_182",
       "text": "お o('∇'* ✿ ) は ( ✿ *'∇')o よっ♪",
       "tags": [
+        "flower",
         "greeting",
-        "happy",
-        "flower"
+        "happy"
       ]
     },
     {
       "id": "greeting_183",
       "text": "٩ ( ๑ ´0` ๑ ) ۶ おはよぉ",
       "tags": [
+        "good-morning",
         "greeting",
         "happy"
       ]
@@ -1082,6 +1078,7 @@
       "id": "greeting_185",
       "text": "(*˙˘˙) おはよ ♡",
       "tags": [
+        "good-morning",
         "greeting",
         "happy"
       ]
@@ -1090,6 +1087,7 @@
       "id": "greeting_186",
       "text": "( ｡･ ω ･) ﾉﾞ ｵﾊﾖｰ",
       "tags": [
+        "good-morning",
         "greeting",
         "waving"
       ]
@@ -1098,6 +1096,7 @@
       "id": "greeting_187",
       "text": "٩ ( ˊﾛ ˋ *) و おはよーさーん",
       "tags": [
+        "good-morning",
         "greeting",
         "happy"
       ]
@@ -1106,6 +1105,7 @@
       "id": "greeting_188",
       "text": "٩ (●˙ ▿ ˙●) ۶ おはよ ♡",
       "tags": [
+        "good-morning",
         "greeting",
         "happy"
       ]
@@ -1114,9 +1114,11 @@
       "id": "greeting_189",
       "text": "ଘ ꒰ ⑅ • ᴗ • ꒱ ◞ ぉはょ •*¨*•.¸¸ 🌼",
       "tags": [
+        "flower",
+        "good-morning",
         "greeting",
         "happy",
-        "flower"
+        "ribbon"
       ]
     },
     {
@@ -1131,9 +1133,10 @@
       "id": "greeting_191",
       "text": "✿ * おはよぅ ~₍₍ ٩ ( ･ ω ･ ) و ⁾⁾ * ✿",
       "tags": [
+        "flower",
+        "good-morning",
         "greeting",
-        "happy",
-        "flower"
+        "happy"
       ]
     },
     {
@@ -1146,35 +1149,38 @@
     },
     {
       "id": "greeting_193",
-      "text": "‪ ฅ ˆ• ﻌ •ˆ ฅ ♡ Ⴛ ̅̀ ∣ժ ̅ ꒭ ~੭ੇ ♡‬",
+      "text": "ฅ ˆ• ﻌ •ˆ ฅ ♡ Ⴛ ̅̀ ∣ժ ̅ ꒭ ~੭ੇ ♡",
       "tags": [
-        "greeting",
         "cat",
-        "cute"
+        "cute",
+        "greeting"
       ]
     },
     {
       "id": "greeting_194",
       "text": "( ｣ ´□`) ｣ ｵﾊﾖｰｺﾞｻﾞｲﾏｽｯｯｯ !!!!!",
       "tags": [
+        "excited",
+        "good-morning",
         "greeting",
-        "shout",
-        "excited"
+        "shout"
       ]
     },
     {
       "id": "greeting_195",
       "text": "( ๑ ˊ͈ ꇴ ˋ͈ ) ꕤ おはようございます ꕤ",
       "tags": [
+        "flower",
+        "good-morning",
         "greeting",
-        "happy",
-        "flower"
+        "happy"
       ]
     },
     {
       "id": "greeting_196",
-      "text": "ｵﾊﾖｰｺｻﾞｲﾏｽ(*´ ꒳ ` ฅ ﾞ",
+      "text": "ｵﾊﾖｰｺﾞｻﾞｲﾏｽ(*´ ꒳ ` ฅ)ﾞ",
       "tags": [
+        "good-morning",
         "greeting",
         "happy"
       ]
@@ -1183,6 +1189,8 @@
       "id": "greeting_197",
       "text": "| ｮ ''ω''〃) おはようございます♪",
       "tags": [
+        "blush",
+        "good-morning",
         "greeting",
         "shy"
       ]
@@ -1191,6 +1199,8 @@
       "id": "greeting_198",
       "text": "| ｮ 'ω'〃) おはようございます♪",
       "tags": [
+        "blush",
+        "good-morning",
         "greeting",
         "shy"
       ]
@@ -1199,6 +1209,7 @@
       "id": "greeting_199",
       "text": "おはようございます ٩ ( *´ ꒳ `*) ۶",
       "tags": [
+        "good-morning",
         "greeting",
         "happy"
       ]
@@ -1207,15 +1218,17 @@
       "id": "greeting_200",
       "text": ". *ﾟ +.*( ｣･ ω ･ ) ｣ *. ｵﾊﾖｵｫｫｺﾞｻﾞｲﾏｽ☆ﾟ･ :*☆",
       "tags": [
+        "excited",
+        "good-morning",
         "greeting",
-        "shout",
-        "excited"
+        "shout"
       ]
     },
     {
       "id": "greeting_202",
       "text": "ｵﾊﾖ━━ ( ｡･∀･ ) ﾉ━━ｺﾞｻﾞｲﾏｽ",
       "tags": [
+        "good-morning",
         "greeting",
         "waving"
       ]
@@ -1224,6 +1237,7 @@
       "id": "greeting_203",
       "text": "おはようございます (´∇｀ *) ﾉ",
       "tags": [
+        "good-morning",
         "greeting",
         "waving"
       ]
@@ -1232,6 +1246,7 @@
       "id": "greeting_204",
       "text": "٩ ( ˊﾛ ˋ *) و ｵﾊﾖｰ ✮ ｺﾞｻﾞﾏｽ ♡",
       "tags": [
+        "good-morning",
         "greeting",
         "happy"
       ]
@@ -1246,26 +1261,29 @@
     },
     {
       "id": "greeting_206",
-      "text": ". ꒰ ෆ ᵉ̷͈ ◡ ᵉ̷͈ ෆ ꒱ .‎ ˖ ٭ ⓄⒽⒶⓎⓄ‪ ண ෆ⃛",
+      "text": ". ꒰ ෆ ᵉ̷͈ ◡ ᵉ̷͈ ෆ ꒱ . ˖ ٭ ⓄⒽⒶⓎⓄ ண ෆ⃛",
       "tags": [
+        "cute",
         "greeting",
-        "happy",
-        "cute"
+        "happy"
       ]
     },
     {
       "id": "greeting_207",
       "text": "( 🎀 •͈ᴗ•͈ ) ❊ Öʱ ᵃᵞ ৹ ϋ ❊ ｡ *",
       "tags": [
+        "decoration",
+        "good-morning",
         "greeting",
         "happy",
-        "decoration"
+        "ribbon"
       ]
     },
     {
       "id": "greeting_208",
-      "text": "🌈 ( ๑ ơ ᴗ ơ) ੭ \"♡Öʱ ᵃᵞ ৹ ϋ♡",
+      "text": "🌈 ( ๑ ơ ᴗ ơ) ੭ﾞ♡Öʱ ᵃᵞ ৹ ϋ♡",
       "tags": [
+        "good-morning",
         "greeting",
         "happy"
       ]
@@ -1274,23 +1292,26 @@
       "id": "greeting_209",
       "text": "٩ ( ๑ • ᎑ < ๑ ) ۶ ❊ Öʱ ᵃᵞ ৹ ϋ ❊ ｡ *",
       "tags": [
+        "decoration",
+        "good-morning",
         "greeting",
-        "happy",
-        "decoration"
+        "happy"
       ]
     },
     {
       "id": "greeting_210",
       "text": "(*Ü*) ٥ hayoϋ☆",
       "tags": [
+        "good-morning",
         "greeting",
         "happy"
       ]
     },
     {
       "id": "greeting_211",
-      "text": "( ๑ ت ๑ ) ﾉ \" ٥ hayoϋ♡",
+      "text": "( ๑ ت ๑ ) ﾉﾞ ٥ hayoϋ♡",
       "tags": [
+        "good-morning",
         "greeting",
         "happy",
         "waving"
@@ -1300,15 +1321,18 @@
       "id": "greeting_212",
       "text": "ପ ꒰ ᐢ ⑅ • ༝ • ᐢ ꒱ ෆ Öʱ ᵃᵞ ෆ ϋ♡",
       "tags": [
+        "cute",
+        "good-morning",
         "greeting",
         "happy",
-        "cute"
+        "ribbon"
       ]
     },
     {
       "id": "greeting_213",
       "text": "( ๑ ˙˘˙)/{Good morning",
       "tags": [
+        "good-morning",
         "greeting",
         "happy",
         "waving"
@@ -1318,24 +1342,25 @@
       "id": "greeting_214",
       "text": "(*´ ꒳ ｀ ) ɢ ० ᵒ ᒄ ʍ ᵒ ~ ʳ ᐢ ⁱ ᐢ ᵍ 🌤 ･ *: ⋆ ゜",
       "tags": [
+        "decoration",
         "greeting",
-        "happy",
-        "decoration"
+        "happy"
       ]
     },
     {
       "id": "greeting_215",
       "text": "(*´ ꒳ `) ɢ ० ᵒ ᒄ ʍ ᵒ ~ ʳ ᐢ ⁱ ᐢ ᵍ ･ *: ⋆ ゜",
       "tags": [
+        "decoration",
         "greeting",
-        "happy",
-        "decoration"
+        "happy"
       ]
     },
     {
       "id": "greeting_216",
       "text": "( * ॑ ꒳ ॑ * ) ﾉ ᵍᵒᵒᵈ ᵐᵒʳ ᐢ ⁱ ᐢ ᵍ !",
       "tags": [
+        "good-morning",
         "greeting",
         "happy",
         "waving"
@@ -1345,15 +1370,16 @@
       "id": "greeting_217",
       "text": "ցօօժ ʍ օ ɾ ղ í ղց ( ｡ • ◡ • ｡ ) ⸝ ⋆",
       "tags": [
+        "cute",
         "greeting",
-        "happy",
-        "cute"
+        "happy"
       ]
     },
     {
       "id": "greeting_218",
-      "text": "(*Ü*) ﾉ \"good morning",
+      "text": "(*Ü*) ﾉﾞ good morning",
       "tags": [
+        "good-morning",
         "greeting",
         "happy",
         "waving"
@@ -1371,9 +1397,10 @@
       "id": "greeting_220",
       "text": "( *˘o˘) ☆ﾟ｡ + ｡ Good★Morning ｡ + ｡ﾟ ☆",
       "tags": [
+        "decoration",
+        "good-morning",
         "greeting",
-        "happy",
-        "decoration"
+        "happy"
       ]
     },
     {
@@ -1391,6 +1418,7 @@
       "text": ".*( ｡ • ◡ • ｡ ) ⸝ ⋆ ᵍᵒᵒᵈ ᵐᵒʳ ᐢ ⁱ ᐢ ᵍ ⛅",
       "tags": [
         "cute",
+        "good-morning",
         "greeting",
         "happy"
       ]
@@ -1416,41 +1444,42 @@
       "id": "greeting_225",
       "text": "꒰ ; > ·̫ 人 ꒱",
       "tags": [
-        "greeting",
-        "cute"
+        "cute",
+        "greeting"
       ]
     },
     {
       "id": "greeting_226",
       "text": "(୨୧ ❛ᴗ❛)✧",
       "tags": [
-        "greeting",
+        "cool",
         "cute",
-        "cool"
+        "greeting",
+        "ribbon"
       ]
     },
     {
       "id": "greeting_227",
       "text": "(人>ω•*)",
       "tags": [
-        "greeting",
-        "cute"
+        "cute",
+        "greeting"
       ]
     },
     {
       "id": "greeting_228",
       "text": "( ᴗ ᴗ)",
       "tags": [
-        "greeting",
-        "cute"
+        "cute",
+        "greeting"
       ]
     },
     {
       "id": "greeting_229",
       "text": "(･ω-人) っ <｡🎶",
       "tags": [
-        "greeting",
         "cute",
+        "greeting",
         "music"
       ]
     },
@@ -1458,24 +1487,747 @@
       "id": "greeting_230",
       "text": "(人 •͈ᴗ•͈)",
       "tags": [
-        "greeting",
-        "cute"
+        "cute",
+        "greeting"
       ]
     },
     {
       "id": "greeting_231",
       "text": "(人〃ω〃)",
       "tags": [
-        "greeting",
-        "cute"
+        "blush",
+        "cute",
+        "greeting"
       ]
     },
     {
       "id": "greeting_232",
       "text": "(୨୧ ơ ᴗ ơ)",
       "tags": [
+        "cute",
         "greeting",
-        "cute"
+        "ribbon"
+      ]
+    },
+    {
+      "id": "greeting_233",
+      "text": "( ˙꒳˙ᐢ )",
+      "tags": [
+        "cute",
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_234",
+      "text": "( - ω- ฅ）ｵﾊﾖ.｡.:*♡",
+      "tags": [
+        "animal",
+        "cat",
+        "closed-eyes",
+        "good-morning",
+        "greeting",
+        "love"
+      ]
+    },
+    {
+      "id": "greeting_235",
+      "text": "(*´꒳`) ɢ०ᵒᒄ ʍᵒ~ʳᐢⁱᐢᵍ🌤･*:⋆゜",
+      "tags": [
+        "animal",
+        "flower",
+        "good-morning",
+        "greeting",
+        "music",
+        "rabbit",
+        "star"
+      ]
+    },
+    {
+      "id": "greeting_236",
+      "text": "(*ˊᗜˋ*)ᵗʰᵃⁿᵏ ʸᵒᵘ",
+      "tags": [
+        "grateful",
+        "greeting"
+      ]
+    },
+    {
+      "id": "greeting_237",
+      "text": "(＊’͜’ )⋆ᎶᎾᎾⅅ ℕᏐᎶℍᎢ ☾",
+      "tags": [
+        "good-night",
+        "greeting",
+        "sleepy",
+        "star"
+      ]
+    },
+    {
+      "id": "greeting_238",
+      "text": "say hi～(ღゝ◡╹)ノ ♡",
+      "tags": [
+        "greeting",
+        "love"
+      ]
+    },
+    {
+      "id": "greeting_239",
+      "text": "нёιισ｡  (˙ᘧ ͜ ˙ )",
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "greeting_240",
+      "text": "ପ(๑•̀ᴗ•̀)* ৳৸ᵃᵑᵏ Ꮍ৹੫ᵎ *",
+      "tags": [
+        "grateful",
+        "greeting",
+        "wings"
+      ]
+    },
+    {
+      "id": "greeting_241",
+      "text": "ᵍᵒᵒᵈ ᵑᑊ̇ᵍᑋᐪ( ᵕ·̮ᵕ )♩",
+      "tags": [
+        "good-night",
+        "greeting",
+        "sleepy"
+      ]
+    },
+    {
+      "id": "greeting_242",
+      "text": "꒰⁎ ✪̼ ◡ ✪̼` ⁎꒱﹡Տҽҽ վօմ⁎☪*✩",
+      "tags": [
+        "greeting",
+        "star"
+      ]
+    },
+    {
+      "id": "greeting_243",
+      "text": "|。･ω･|づ　βyё βyё☆彡",
+      "tags": [
+        "greeting",
+        "star",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_244",
+      "text": "٩( ᐛ )و 🛸...ﾊﾞｲﾊﾞｲ",
+      "tags": [
+        "greeting",
+        "happy",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_245",
+      "text": "ꉂ  • ༚ • ིྀต੭",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_246",
+      "text": "(* ¨̮*)- ̗̀🤝 ̖́-(*¨̮ *)",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_247",
+      "text": "/ᐠ •̿.ᴥ·•̿マฅ",
+      "tags": [
+        "animal",
+        "cat",
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_248",
+      "text": "(ˆ⩌⩊⩌ˆ)੭",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_249",
+      "text": "ค(\" ॑ࠔ ॑\")",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_250",
+      "text": "ฅ(´ര ̫ ര`)",
+      "tags": [
+        "animal",
+        "cat",
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_251",
+      "text": "ฅ₍^•⩊ •マⳊ",
+      "tags": [
+        "animal",
+        "cat",
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_252",
+      "text": "ฅ(ᵔ꒳ ᵔマ.ᐟ",
+      "tags": [
+        "animal",
+        "cat",
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_253",
+      "text": "ฅ（• ˕ •マ.ᐟ",
+      "tags": [
+        "animal",
+        "cat",
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_254",
+      "text": "(っ*'-'*)ﾉ =͟͟͞͞💖🌟",
+      "tags": [
+        "flower",
+        "greeting",
+        "love",
+        "music",
+        "running",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_255",
+      "text": "(*´ｰ`*人*´ｰ`*)♪",
+      "tags": [
+        "greeting",
+        "music",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_256",
+      "text": "٩(*´ᗜ`)ㅅ(ˊᗜˋ*)و",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_257",
+      "text": ".(*♡´◡` 人´◡` ♡*)ﾟ♡",
+      "tags": [
+        "greeting",
+        "love",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_258",
+      "text": "(*-ω･)人(･ω-*)",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_259",
+      "text": "ヽ(o´ᗜ`o)人(o´ᗜ`o)人(o´ᗜ`o)ﾉ",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_260",
+      "text": "♪(´๑•ω•๑)ﻌ(๑•ω•๑`)♪",
+      "tags": [
+        "greeting",
+        "music",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_261",
+      "text": "⊂( ᴖ ̫ᴖ)⊃ ⊂(ᴖ ̫ᴖ )⊃",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_262",
+      "text": "((❤´˘`人´˘`❤))",
+      "tags": [
+        "greeting",
+        "love",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_263",
+      "text": "( ｡･_･｡)人(｡･_･｡ )",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_264",
+      "text": "◟̊₍ꃓ₎◞◟₍ꃔ₎◞̊",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_265",
+      "text": "(σ_σ)人(σ_σ)",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_266",
+      "text": "٩( ´◡` )( ´◡` )۶",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_267",
+      "text": "⸜( •̑‧̮•̑ )⸝♡⸜( •̑‧̮•̑ )⸝",
+      "tags": [
+        "greeting",
+        "love",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_268",
+      "text": "( ◜ᴗ¯)🤝(¯ᴗ◝ )",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_269",
+      "text": "₍ᐢ. ̫ .ᐢ₎🤝₍ᐢ. ̫ .ᐢ₎",
+      "tags": [
+        "animal",
+        "greeting",
+        "rabbit",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_270",
+      "text": "(n╹ω╹)η ♥ n(╹ω╹n)",
+      "tags": [
+        "greeting",
+        "love",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_271",
+      "text": "( ◍´꒳`)⸜⸝(´꒳`◍ )",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_272",
+      "text": "( ◜ᴗ◝)＼(◜ᴗ◝ )",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_273",
+      "text": "ஐ꒰⑅˘͈ ᵕ˘͈꒱人꒰˘͈ᵕ ˘͈⑅꒱ஐ",
+      "tags": [
+        "greeting",
+        "ribbon",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_274",
+      "text": "⁽⁽ଘ(*ˊᵕˋ(*ˊᵕˋ )ଓ⁾⁾",
+      "tags": [
+        "dancing",
+        "greeting",
+        "waving",
+        "wings"
+      ]
+    },
+    {
+      "id": "greeting_275",
+      "text": "(*ฅ•ᗜ•*)❤︎(*•ᗜ•ฅ*)",
+      "tags": [
+        "animal",
+        "cat",
+        "greeting",
+        "love",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_276",
+      "text": "꒰⑅• •⑅꒱⸝ෆ⃛⸜꒰⑅• •⑅꒱",
+      "tags": [
+        "greeting",
+        "love",
+        "ribbon",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_277",
+      "text": "(＊ ॑꒳ ॑人 ॑꒳ ॑＊)",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_278",
+      "text": "୨୧꒰⑅´˘` ꒱ㅅ꒰ ´˘`⑅꒱୨୧",
+      "tags": [
+        "greeting",
+        "ribbon",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_279",
+      "text": "(*´꒳` )⸜⸝( ´꒳`*)♡⃛",
+      "tags": [
+        "greeting",
+        "love",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_280",
+      "text": "(。･.･｡)人(｡･.･。)♡",
+      "tags": [
+        "greeting",
+        "love",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_281",
+      "text": "꒰⑅⁎•ᴗ•꒱人꒰•ᴗ•⁎⑅꒱",
+      "tags": [
+        "greeting",
+        "ribbon",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_282",
+      "text": "( ◍´꒳`)´꒳`◍ )",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_283",
+      "text": "(*♡´◡` 人´◡` ♡*)",
+      "tags": [
+        "greeting",
+        "love",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_284",
+      "text": "(ˆ꜆ . ̫ . ). ̫ . ꜀ˆ)◞",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_285",
+      "text": "( •̀-•́ゞ)",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_286",
+      "text": "･ᴗ･ )੭''",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_287",
+      "text": "( *´ᗜ`*)ﾉ",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_288",
+      "text": "|•̅ᴗ•̅)ﾉ\"",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_289",
+      "text": "(๑'• ֊ •'๑)੭",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_290",
+      "text": "|˶˙ᵕ˙ )ﾉﾞ",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_291",
+      "text": "˙˘˙)/",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_292",
+      "text": "ᡣ(>〰<๑)",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_293",
+      "text": "ᡣ(ᵔ ⩊ ᵔ)",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_294",
+      "text": "ต( ິᵒﻌᵒ)ິ",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_295",
+      "text": "ᡣ(｡o̶̶̷ ̫ o̶̶̷｡)",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_296",
+      "text": "ᡣ( ᐢ ᵕ ᐢ )",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_297",
+      "text": "ᡣ(・⩊・)",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_298",
+      "text": "ᡣ(ᴖꙍᴖ)",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_299",
+      "text": "꒰⑅ᵒ̴̷͈ ᵕ ᵒ̴̷͈⑅꒱੭⁾⁾",
+      "tags": [
+        "greeting",
+        "ribbon",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_300",
+      "text": "˶˙ᵕ˙ )ﾉﾞ",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_301",
+      "text": "|⩊･)ﾉ⁾⁾",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_302",
+      "text": "(* 'ᵕ' )ﾉ",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_303",
+      "text": "¯\\( ˘–˘ )/¯",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_304",
+      "text": "|ꒉ:)و ̑̑",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_305",
+      "text": "_(._.)_",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_306",
+      "text": "´ `)ﾉ .*",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_307",
+      "text": "(人･_･)♡︎",
+      "tags": [
+        "greeting",
+        "love",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_308",
+      "text": "(人´_｀)♡",
+      "tags": [
+        "greeting",
+        "love",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_309",
+      "text": "＿|＼○＿",
+      "tags": [
+        "dogeza",
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_310",
+      "text": "(:D)|￣|_",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_311",
+      "text": "꒰⸝⸝•ᴗ•⸝⸝꒱੭⁾⁾",
+      "tags": [
+        "blush",
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_312",
+      "text": "( ੭ ･ᴗ･ )੭",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_313",
+      "text": "(~˙∇˙)~📣",
+      "tags": [
+        "flower",
+        "greeting",
+        "love",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_314",
+      "text": "٩(•ิ˓̭ •ิ )ง",
+      "tags": [
+        "greeting",
+        "waving"
+      ]
+    },
+    {
+      "id": "greeting_315",
+      "text": "(╹ਊ╹)/",
+      "tags": [
+        "greeting",
+        "waving"
       ]
     }
   ]

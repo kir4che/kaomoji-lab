@@ -4,8 +4,8 @@
     "en": "nervous",
     "zh-tw": "緊張"
   },
-  "preview": "",
-  "lastUpdated": "2026-07-17",
+  "preview": "ㄟ( θ﹏θ)厂",
+  "lastUpdated": "2026-12-20",
   "items": [
     {
       "id": "nervous_001",
@@ -157,6 +157,7 @@
         "dizzy",
         "hands-up",
         "nervous",
+        "ribbon",
         "scared",
         "sparkle",
         "trembling"
@@ -246,8 +247,8 @@
       "tags": [
         "helpless",
         "nervous",
-        "trembling",
-        "sad"
+        "sad",
+        "trembling"
       ]
     },
     {
@@ -613,6 +614,7 @@
       "id": "nervous_085",
       "text": "｢(;´Σ ｀〃)ヘ",
       "tags": [
+        "blush",
         "embarrassed",
         "helpless",
         "nervous",
@@ -765,7 +767,7 @@
     },
     {
       "id": "nervous_119",
-      "text": "‎૮ › ༝ ‹ ྀིა",
+      "text": "૮ › ༝ ‹ ྀིა",
       "tags": [
         "animal",
         "helpless",
@@ -801,7 +803,7 @@
     },
     {
       "id": "nervous_124",
-      "text": ":(il|◦‎.◦):",
+      "text": ":(il|◦.◦):",
       "tags": [
         "crying",
         "nervous"
@@ -837,6 +839,7 @@
       "id": "nervous_133",
       "text": "∑(ﾟﾛﾟ〃)",
       "tags": [
+        "blush",
         "nervous",
         "surprised"
       ]
@@ -1087,6 +1090,7 @@
         "crying",
         "cute",
         "nervous",
+        "ribbon",
         "scared",
         "shy",
         "trembling"
@@ -1096,11 +1100,11 @@
       "id": "nervous_191",
       "text": "(ಥ﹏ಥ)",
       "tags": [
+        "crying",
         "nervous",
-        "teary",
-        "trembling",
         "sad",
-        "crying"
+        "teary",
+        "trembling"
       ]
     },
     {
@@ -1281,6 +1285,3318 @@
         "nervous",
         "scratch",
         "sweat-drop"
+      ]
+    },
+    {
+      "id": "nervous_215",
+      "text": "( ˙꒳ ˙ ; )",
+      "tags": [
+        "embarrassed",
+        "nervous",
+        "sweat-drop"
+      ]
+    },
+    {
+      "id": "nervous_216",
+      "text": "(>< ≡ ><)",
+      "tags": [
+        "nervous",
+        "trembling"
+      ]
+    },
+    {
+      "id": "nervous_217",
+      "text": "꜆꜄꜆ʾ˓",
+      "tags": [
+        "fast",
+        "nervous",
+        "running"
+      ]
+    },
+    {
+      "id": "nervous_218",
+      "text": "( ˶･̆⤙･̆˶ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_219",
+      "text": "(,,•́.•̀,,)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_220",
+      "text": "꒰꧞ ˃ • ˂ ꒱ᩙ",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_221",
+      "text": "ʕ;´ര ര`;ʔ",
+      "tags": [
+        "animal",
+        "bear",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_222",
+      "text": "( ˘𖥦˘;)",
+      "tags": [
+        "flower",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_223",
+      "text": "ʕ˃ᴥ˂ˋʔ꜆꜄꜆",
+      "tags": [
+        "animal",
+        "bear",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_224",
+      "text": "(٥° ֊ °)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_225",
+      "text": "( ˘◔ὢ◔˘ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_226",
+      "text": "( ¯•_ʖ•¯ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_227",
+      "text": "(*´╹‸╹`*)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_228",
+      "text": "(๑˘◞‸◟˘)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_229",
+      "text": "૮₍つ﹏ɵ̷̥̥᷅₎ა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_230",
+      "text": "｡°(° ꜆◜‐◝꜀°)°｡",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_231",
+      "text": "。⊹⁺(ᴛ⩊ᴛ)⁺⊹。",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_232",
+      "text": "| ʕ ´ `ฅʔ",
+      "tags": [
+        "animal",
+        "bear",
+        "cat",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_233",
+      "text": "(̥ ̥এ ̼এ)̥̥",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_234",
+      "text": "(˃̣̣̥ତ˂̣̣̥)",
+      "tags": [
+        "crying",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_235",
+      "text": "(´•̥⩊ •̥` *)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_236",
+      "text": "๑ •́́ ﻌ •̀ ๑",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_237",
+      "text": "꒰ঌ𐔌՞ キ‸ ◟՞𐦯໒꒱",
+      "tags": [
+        "angel",
+        "nervous",
+        "wings"
+      ]
+    },
+    {
+      "id": "nervous_238",
+      "text": "𐔌՞҂っ ˕ ֊՞𐦯",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_239",
+      "text": "ᨳ꒰՞҂﹏o̴̶̷̥᷅ ՞꒱֯ꭷ",
+      "tags": [
+        "nervous",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "nervous_240",
+      "text": "( ΘદΘ;;)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_241",
+      "text": "(((̨̡‾᷄ᗣ‾᷅)̧̢))",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_242",
+      "text": "⦁⩊⦁꧞",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_243",
+      "text": "(, ᩝ>﹏<„)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_244",
+      "text": "ට‸ට;",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_245",
+      "text": ".ˬ.꧞",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_246",
+      "text": "(ᴖ_ᴖ;)՞՞",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_247",
+      "text": "꒰꧞꒡᎔ ꒡꒱゜",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_248",
+      "text": "( ´•ᴗ•ก)՞ ՞",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_249",
+      "text": "(꧞ 'ᢦ' )💦",
+      "tags": [
+        "flower",
+        "love",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_250",
+      "text": "( ´ᵔε ᵔ｀٥ก)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_251",
+      "text": "(٥꒪▿꒪)⁉",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_252",
+      "text": "(៸៸ -᷅ω-᷄៸៸)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_253",
+      "text": "ʅ(*  ᷄ω ᷅ )ʃ",
+      "tags": [
+        "nervous",
+        "shrug"
+      ]
+    },
+    {
+      "id": "nervous_254",
+      "text": "( °᷄൧°᷅  )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_255",
+      "text": "(๑ ˙൧̑ ˙ ๑)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_256",
+      "text": "(っ´ •̥~•̥ `ｃ)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_257",
+      "text": "( º﹏º｡ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_258",
+      "text": "( ･᷄˛･᷅  )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_259",
+      "text": "(  ⌯᷄ ⌯᷅  )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_260",
+      "text": "꒰ ˆ ﾛ ˆ 𓏼  ྀི꒱",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_261",
+      "text": "꒰ 𓏼 ◞   ̫  ◟♡ ꒱",
+      "tags": [
+        "love",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_262",
+      "text": "( ᯣˬᯣ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_263",
+      "text": "( ・⌓・ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_264",
+      "text": "(° д ° )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_265",
+      "text": "(｡･о･｡)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_266",
+      "text": "(๑⃙⃘¯⁃¯๑⃙⃘)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_267",
+      "text": "( ꒪ͧ⌓꒪ͧ)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_268",
+      "text": "（・ₒ・）",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_269",
+      "text": "(    ͒ ̶ ͒   )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_270",
+      "text": "( ･̆‸･̆  )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_271",
+      "text": "( ˶ó‸ò )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_272",
+      "text": "૮꒰ྀིっ •́ ᜊ •̀  ς ꒱ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_273",
+      "text": "꒰𓏼 ꧞ ˃ 𛱊 ˂ 𓏼  ྀི꒱",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_274",
+      "text": "꒰ ˃ ᅳ ˂ ᜊ ꒱",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_275",
+      "text": "꒰ 𓏼 𛱅 𛱊 𛱄 𓏼 ꒱",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_276",
+      "text": "꒰ ꧞ ˃ 𛱊 ˂ ꒱",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_277",
+      "text": "꒰ ˶ ० ࡇ ० ˶ ꒱〣",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_278",
+      "text": "꒰ ˶ ࠾ ᅳ ࠾ ᥩ ꒱",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_279",
+      "text": "꒰ ᥩ ˶ ༝ ࡀ ༝ ꒱",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_280",
+      "text": "՞՞𐔌„„❛´ ֊ `❛„𐦯՞՞.",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_281",
+      "text": "(˙-˙ ٥)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_282",
+      "text": "ᐡ⸝⸝⸝⸝ᐡ💦",
+      "tags": [
+        "blush",
+        "flower",
+        "love",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_283",
+      "text": "=͟͟͞͞(•̀ω•́ ‧̣̥̇)",
+      "tags": [
+        "nervous",
+        "running"
+      ]
+    },
+    {
+      "id": "nervous_284",
+      "text": "・-・꧞",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_285",
+      "text": "(ᵕ • ᴗ •)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_286",
+      "text": ";;( •᷄﹏•᷅ ٥);;",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_287",
+      "text": "('''' •᷄ ᴗ •᷅ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_288",
+      "text": "(｡ᵕ ◞ _◟)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_289",
+      "text": "(ᵕ ⸝⸝´ 0 ᗜ 0`⸝⸝ )",
+      "tags": [
+        "blush",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_290",
+      "text": "(⚆- ⚆\")",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_291",
+      "text": "(υl|l◔ㅅ◔)՞՞",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_292",
+      "text": "(๐•̆Д•̆๐)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_293",
+      "text": "꒰՞ ≖͈́ ⩌ ≖͈̀՞꒱",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_294",
+      "text": "₍ ˃ᯅ˂)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_295",
+      "text": "(     ຶ- ຶ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_296",
+      "text": "૮₍ •́ ₃•̀₎ა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_297",
+      "text": "(˘･_･˘)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_298",
+      "text": "ᯤ ᯅ ᯤ",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_299",
+      "text": "⌓̈",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_300",
+      "text": "⚆⚆ ˊ˗",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_301",
+      "text": "(⸝⸝◜▿◝⸝⸝ゝ)",
+      "tags": [
+        "blush",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_302",
+      "text": "( ;ﾟ³ﾟ);ﾟ³ﾟ);ﾟ³ﾟ)",
+      "tags": [
+        "kiss",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_303",
+      "text": "(⩌⌓⩌)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_304",
+      "text": "( ⩌﹏⩌)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_305",
+      "text": "(-⌓-)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_306",
+      "text": "( ´o` )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_307",
+      "text": "(๑• ₃ั•๑)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_308",
+      "text": "♡ ໒꒰ྀིっ˕ -｡꒱ྀི১ ♡",
+      "tags": [
+        "love",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_309",
+      "text": "₍ᐢ◞ ˕ ◟ ྀིᐢ₎",
+      "tags": [
+        "animal",
+        "nervous",
+        "rabbit"
+      ]
+    },
+    {
+      "id": "nervous_310",
+      "text": "໒꒰ྀི ｡•́︿•̀⑅｡꒱ྀི১",
+      "tags": [
+        "nervous",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "nervous_311",
+      "text": "/ᐠ ◞͈ ˔ ◟͈  ྀིﾏ",
+      "tags": [
+        "animal",
+        "cat",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_312",
+      "text": "݀֯८݂𓈒𓏼ིྀ. .𓏼ིྀ ̥১♡",
+      "tags": [
+        "love",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_313",
+      "text": "(◞ ⸝⸝ ◟  ྀི)",
+      "tags": [
+        "blush",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_314",
+      "text": "(  ⩌ - ⩌ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_315",
+      "text": "\"꜀( ꜆>ࡇ<)꜆",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_316",
+      "text": ":(›´_｀‹ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_317",
+      "text": "(っ´-`c)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_318",
+      "text": "( ,,⩌'︿'⩌,,)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_319",
+      "text": "⎛›´ᾥ‘‹ ⎞",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_320",
+      "text": "( ᵒ̴̶̷̤ᜊᵒ̴̶̷̤ )",
+      "tags": [
+        "nervous",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "nervous_321",
+      "text": "₍ᐢꙬᐢ₎",
+      "tags": [
+        "animal",
+        "nervous",
+        "rabbit"
+      ]
+    },
+    {
+      "id": "nervous_322",
+      "text": "｡･ﾟ꜀( ꜆߹𖥦߹ ̥)꜆ﾟ･｡",
+      "tags": [
+        "flower",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_323",
+      "text": "Σ( º｡º ...)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_324",
+      "text": "( ;  ᷄ᾥ ᷅ ; )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_325",
+      "text": "🫸߹ᯅ߹🫷",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_326",
+      "text": "ᡣ . ٜ̥ .ྀི 𑁩ཾיִ",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_327",
+      "text": "（''ᴗ‸ᴗ）",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_328",
+      "text": "( • ᴖ • ｡)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_329",
+      "text": "( ˶°ㅁ°) !!",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_330",
+      "text": "૮  ◞   ̫  ◟  ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_331",
+      "text": "( ´ㆆ.ㆆก)՞ ՞",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_332",
+      "text": "( ᖛ⥿ᖛს )՞՞",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_333",
+      "text": "૮ • ˛ • 〣ྀི ა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_334",
+      "text": "(ᐡ˶︲.︲กᐡ)﹆",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_335",
+      "text": "𑙕ⱺ_ⱺ ᠔?",
+      "tags": [
+        "nervous",
+        "question"
+      ]
+    },
+    {
+      "id": "nervous_336",
+      "text": "(⸝⸝๑  ̫๑⸝⸝)",
+      "tags": [
+        "blush",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_337",
+      "text": "໒꒰꒪ꇴ꒪〣꒱ა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_338",
+      "text": "⸝⸝⸝°ヮ°⸝⸝⸝",
+      "tags": [
+        "blush",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_339",
+      "text": "˘o˘̥",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_340",
+      "text": "(⚭⃙⃚⃘᷄⑅⚭⃙⃚⃘᷅)",
+      "tags": [
+        "nervous",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "nervous_341",
+      "text": "⋮(งˋ͈ᵔˊ͈ⱴ)⋮",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_342",
+      "text": "(; ˃̶̿ ~ ˂̶̿ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_343",
+      "text": "( ･̆ω･̆ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_344",
+      "text": "⁝( `ᾥ´)⁝",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_345",
+      "text": "（°Ծ‸Ծ° ）",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_346",
+      "text": "( •᷄ᴗ•́)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_347",
+      "text": "(⑉ඉ⸝⸝⸝ඉ⑉)",
+      "tags": [
+        "blush",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_348",
+      "text": "ﾟ(ﾟ`ᯅ´ ﾟ)ﾟﾆｰ",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_349",
+      "text": "( ¯ㅅ¯ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_350",
+      "text": "⋆⸜💩⸝‍⋆( •́ฅ•̀ )",
+      "tags": [
+        "animal",
+        "cat",
+        "flower",
+        "love",
+        "nervous",
+        "star"
+      ]
+    },
+    {
+      "id": "nervous_351",
+      "text": "」=͟͟͞͞👉=͟͟͞͞👉=͟͟͞͞👉=͟͟͞͞👉))ु˃̶͈̀ω˂̶͈́ )੭ु⁾",
+      "tags": [
+        "flower",
+        "love",
+        "nervous",
+        "running"
+      ]
+    },
+    {
+      "id": "nervous_352",
+      "text": "ᥩིྀ ⋅ ˔ ⋅ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_353",
+      "text": "꒰՞•□•՞꒱",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_354",
+      "text": "ヾ(˛˛˛・︿・˛˛˛)ﾉﾞ",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_355",
+      "text": "ଘ꒰ྀི  ˊ∩  ິ∩ˋ  ྀི꒱",
+      "tags": [
+        "nervous",
+        "wings"
+      ]
+    },
+    {
+      "id": "nervous_356",
+      "text": "ଘ꒰ྀི  ◞  ᆺິ ◟ྀི꒱",
+      "tags": [
+        "nervous",
+        "wings"
+      ]
+    },
+    {
+      "id": "nervous_357",
+      "text": "ᗜˬᗜ",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_358",
+      "text": "๛꜀꒰ ˟꒫˟꜀ ꜆꒱꜆",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_359",
+      "text": "_( ꜆꒷-ࡇ-꒦)꜆",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_360",
+      "text": "( •︠ࠏ•︡  )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_361",
+      "text": "(ᐢ ̥_   ̫ _ ̥ᐢ)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_362",
+      "text": "｡˚⊹(𖦹_𖦹)〣",
+      "tags": [
+        "flower",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_363",
+      "text": "/ᐠ ·•᷄ ˕  •᷅マ",
+      "tags": [
+        "animal",
+        "cat",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_364",
+      "text": "( •︠·͜•︡ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_365",
+      "text": "(⑉･᷄ᴗ･᷅⑉)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_366",
+      "text": "ᘛ꒰ྀི ◞ ◟ ꒱ྀིᘚ",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_367",
+      "text": "૮꒰ ⑅ ˊ ། ິ ` ꒱ა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "nervous_368",
+      "text": "໒꒰ྀིㅇㅁㅇ꒱ྀི১",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_369",
+      "text": "૮꒰˶´ᜊ`˶꒱ა.ᐟ.ᐟᡣ𐭩",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_370",
+      "text": "(￣▽￣*)ゞ",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_371",
+      "text": "⌯'Ⱉ'⌯",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_372",
+      "text": "૮๑′0`๑ა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_373",
+      "text": "꒰꘠꘍꘠꒱",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_374",
+      "text": "( ˃﹏˂ഃ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_375",
+      "text": "( ･᷄ﾵ･᷅ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_376",
+      "text": "(๑¯ํ ᎔ ¯ํ๑)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_377",
+      "text": "꒰՞ °ᗝ°՞꒱.ᐟ.ᐟ",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_378",
+      "text": "⊂꒰ྀི ´^`⊂ ⑅꒱ྀིഒ",
+      "tags": [
+        "nervous",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "nervous_379",
+      "text": "((⚆·̫⚆‧̣̥̇ ))",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_380",
+      "text": "⁽⁽ ◟( ･o˙ )◞",
+      "tags": [
+        "dancing",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_381",
+      "text": "( ᷇࿀ ᷆ ; )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_382",
+      "text": "˘ ܸ.  ̯ .ܸ˘︎",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_383",
+      "text": "₍ᐡㅇ_ㅇᐡ₎",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_384",
+      "text": "˶ˊᜊˋ˶ᐝ",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_385",
+      "text": "₍ᐢ ⸝⸝´٥ˋ⸝⸝ ᐢ₎",
+      "tags": [
+        "animal",
+        "blush",
+        "nervous",
+        "rabbit"
+      ]
+    },
+    {
+      "id": "nervous_386",
+      "text": "໒ ིྀ ´ ٥ ˋ ིྀა࣪",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_387",
+      "text": "ς꒰´ ˆ ` ς ⑅ ꒱ა˒˒",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "nervous_388",
+      "text": "૮꒰ु ྀི ˶ ◞ ◟˶ु꒱ა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_389",
+      "text": "( ›´³`‹ )",
+      "tags": [
+        "kiss",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_390",
+      "text": "(っω-`｡)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_391",
+      "text": "ꉂ ૮₍ ๑ › ₃ ू‹ ₎ა₋₃",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_392",
+      "text": "૮˘･_･˘ა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_393",
+      "text": "(•́₋₍•̀ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_394",
+      "text": "( ･̆༥･̆ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_395",
+      "text": "(⸝⸝･̆ ･̆⸝⸝ )",
+      "tags": [
+        "blush",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_396",
+      "text": "(˶･̆-･̆˵)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_397",
+      "text": "( ･̆ ･̆ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_398",
+      "text": "•̆ . •̆",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_399",
+      "text": "૮₍ .ܸ՞‸ .ܸ՞₎ა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_400",
+      "text": "૮(ྀི ੭˶T ᵕ T )ྀི੭",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_401",
+      "text": "(｡⌓°꒷꒦⎞",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_402",
+      "text": "₍₍ฅ;꒪ꈊ꒪;ฅ₎₎",
+      "tags": [
+        "animal",
+        "cat",
+        "dancing",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_403",
+      "text": "꒰ ´͈ω`͈꒱",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_404",
+      "text": "꜀(　꜆´⌓`)꜆",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_405",
+      "text": "꒰  ྀི◞͈ ๑ ◟͈ ꒱っ",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_406",
+      "text": "໒꒰ྀི ․ ․⸝⸝⸝ ꒱ა",
+      "tags": [
+        "animal",
+        "blush",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_407",
+      "text": "໒꒰ྀི › ⸝⸝ ก꒱ྀི১",
+      "tags": [
+        "blush",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_408",
+      "text": "໒꒰ྀི ∩⸝⸝∩ ꒱ྀི১",
+      "tags": [
+        "blush",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_409",
+      "text": "໒꒰ྀི ˵•  ̫ก ꒱ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_410",
+      "text": "໒꒰ྀི ˃̵͈᷄ . ∩ ꒱ྀི১",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_411",
+      "text": "໒꒰ྀི ´๑  ̫๑`  ꒱ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_412",
+      "text": "໒꒰ྀི ˃̵ ࿁ ˂̵ ꒱ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_413",
+      "text": "໒꒰ྀི ˵ˊᯅˋ˵ ꒱ა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_414",
+      "text": "૮꒰ྀི⊃ o̴̶̷᷄   ̫・⊂꒱ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "nervous_415",
+      "text": "(∩´͈ ᴖ `͈∩ ྀི)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_416",
+      "text": "(  •̆·̭•̆ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_417",
+      "text": "₍ᐡ´･･ᐡ₎ﾉ₍ᐡ. ̫ .`ᐡ₎",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_418",
+      "text": "૮ ྀི◞ _ ◟ ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_419",
+      "text": "＿|￣|○il||li",
+      "tags": [
+        "dogeza",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_420",
+      "text": "( ᯉᯋᯉ)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_421",
+      "text": "lllllㅇᯅㅇl||ll||l",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_422",
+      "text": "\\=͟͟͞͞(꒪ᗜ꒪ ‧̣̥̇)",
+      "tags": [
+        "nervous",
+        "running"
+      ]
+    },
+    {
+      "id": "nervous_423",
+      "text": "( ?˙࿁˙ )˙࿁˙ )˙࿁˙ )",
+      "tags": [
+        "nervous",
+        "question"
+      ]
+    },
+    {
+      "id": "nervous_424",
+      "text": "( っ °､｡)っ",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_425",
+      "text": "(⑉ㆆ ̯ㆆ⑉)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_426",
+      "text": "૮(ྀི ⩌⌯⩌ )ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_427",
+      "text": "૮(⋆❛ہ❛⋆)ა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous",
+        "star"
+      ]
+    },
+    {
+      "id": "nervous_428",
+      "text": "( ᐡ•︠ ·̫ •︡ᐡ)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_429",
+      "text": "( •︠‧̮•︡ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_430",
+      "text": "(՞˶ᵒ̴̶̷᷄꒳ᵒ̴̶̷᷅ ˶՞)",
+      "tags": [
+        "nervous",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "nervous_431",
+      "text": "(ง  ᷄ᾥ ᷅ )ว",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_432",
+      "text": "(›ଳдଳ‹)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_433",
+      "text": "̗  ̗ര́ ̭ര̀ ̗  ̗",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_434",
+      "text": "₊˚‧(๑σ̴̶̷̥́ ₃σ̴̶̷̀ू)·˚₊",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_435",
+      "text": "(꜆꜄ᴗ͈﹏ᴗ͈)꜆꜄꜆",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_436",
+      "text": "૮ ྀི◞ ༝ ◟ ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_437",
+      "text": "(›' ᵥ '‹)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_438",
+      "text": "╭◉␣◉╮",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_439",
+      "text": "ϲ( ´•ϲ̲̃ ̲̃•` )ɔ",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_440",
+      "text": "( っ •ᜊ• )う",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_441",
+      "text": "૮꒰◞ ˕ ◟ ྀི꒱ა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_442",
+      "text": "૮꒰ྀི ´∩∩` ꒱ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_443",
+      "text": "ଘ(⸝⸝◞ ̫ ◟)",
+      "tags": [
+        "blush",
+        "nervous",
+        "wings"
+      ]
+    },
+    {
+      "id": "nervous_444",
+      "text": "૮꒰๑´ `๑꒱ა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_445",
+      "text": "૮( ྀིˊ ᵔ ˋ)ა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_446",
+      "text": "૮꒰⑅ ˊ ᵔ ˋ ⑅ ꒱ა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "nervous_447",
+      "text": "໒꒰ྀི˶ ◞ ˕ ◟ ˶ ꒱ྀི১",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_448",
+      "text": "૮꒰ྀི ◌´ ˆ `◌ ྀི꒱ა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_449",
+      "text": "໒꒰ ◞  ◟ ꒱ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_450",
+      "text": "໒꒰ྀི⸝⸝ ◞ ‸ ◟ ⸝⸝꒱ྀა",
+      "tags": [
+        "animal",
+        "blush",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_451",
+      "text": "(•᷄- •᷅ ;)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_452",
+      "text": "ฅ^◞͈ ˔ ◟͈^ ฅ",
+      "tags": [
+        "animal",
+        "cat",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_453",
+      "text": "( ･᷄-･᷅ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_454",
+      "text": "ʅ(๑  ᷄ω ᷅ )ʃ",
+      "tags": [
+        "nervous",
+        "shrug"
+      ]
+    },
+    {
+      "id": "nervous_455",
+      "text": "(๑  ᷄  ̫  ᷅ )ʃ",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_456",
+      "text": "( •᷄◡̑•᷅ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_457",
+      "text": "(lll⩌⥐⩌)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_458",
+      "text": "(𐐫ㆍ𐐃)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_459",
+      "text": "𖦹 ̫ 𖦹",
+      "tags": [
+        "flower",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_460",
+      "text": "૮ ྀི◞͈ ˔ ◟͈ ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_461",
+      "text": "ヾ(｡>﹏<｡)ﾉﾞ",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_462",
+      "text": "⸜( ⌓̈ )⸝",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_463",
+      "text": "(-៱- )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_464",
+      "text": "(੭*'꒫'( '﹃ ' *)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_465",
+      "text": "( › ̯‹ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_466",
+      "text": "₍᎑˛᎑₎",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_467",
+      "text": "(•́ .̮ •̀)՞",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_468",
+      "text": "( •́ ▾ •̀ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_469",
+      "text": "(͒● ˃꒫˂ ●)͒",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_470",
+      "text": "(͒ ˃꒫˂ )͒",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_471",
+      "text": "( ˃᷄꒳˂᷅⸝⸝ )ʾʾ",
+      "tags": [
+        "blush",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_472",
+      "text": "(  ･᷄ᯅ･᷅ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_473",
+      "text": "( •︠-•︡ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_474",
+      "text": "( ᵒ̴̶̷᷄ ·̫ ᵒ̴̶̷᷅ )",
+      "tags": [
+        "nervous",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "nervous_475",
+      "text": "( o̴̶̷᷄ ·̫ o̴̶̷᷅ )",
+      "tags": [
+        "nervous",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "nervous_476",
+      "text": "૮꒰´ᵔ`⑅꒱ა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "nervous_477",
+      "text": "𖦹ࡇ𖦹.ᐟ.ᐟ.ᐟ",
+      "tags": [
+        "flower",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_478",
+      "text": "(* •︠ ̯ •︡)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_479",
+      "text": "･᷄-･᷅",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_480",
+      "text": "(੭ ･᷄﹏･᷅)੭ु⁾",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_481",
+      "text": "ㅇࡇㅇ?",
+      "tags": [
+        "nervous",
+        "question"
+      ]
+    },
+    {
+      "id": "nervous_482",
+      "text": "(´╹〽╹`)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_483",
+      "text": "(ᐢ ܸ. .ܸ ᐢ)՞ ՞",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_484",
+      "text": "(•́ι_•̀*)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_485",
+      "text": "（；￣ェ￣）",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_486",
+      "text": "(;° ロ°)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_487",
+      "text": "(；☉_☉)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_488",
+      "text": "((*゜Д゜)ゞ”",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_489",
+      "text": "(」゜ロ゜)」",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_490",
+      "text": "(°◇°;)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_491",
+      "text": "（ｏ。ｏ；）",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_492",
+      "text": "૮( ´⁰▱๋⁰` )ა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_493",
+      "text": "(•᷊᷄ṏ̮•᷊᷅)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_494",
+      "text": "૮( ‘▱๋’ )ა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_495",
+      "text": "(⌓⍢⌓〣)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_496",
+      "text": "૮( ᵒ̌ัૢ▱ᵒ̌ัૢ )ა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_497",
+      "text": "(●ฅ́дฅ̀●)",
+      "tags": [
+        "animal",
+        "cat",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_498",
+      "text": "ᗜੂͦ﹏ᗜੂͦ",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_499",
+      "text": "(⌇ຶД⌇ຶ)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_500",
+      "text": "f(^_^;",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_501",
+      "text": "(*･̆⍛･̆*)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_502",
+      "text": "ʕ-ധก̀ʔ..zzZ",
+      "tags": [
+        "animal",
+        "bear",
+        "nervous",
+        "sleepy"
+      ]
+    },
+    {
+      "id": "nervous_503",
+      "text": "(´O｀)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_504",
+      "text": "(´⊙‸⊙`)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_505",
+      "text": "(´՞⊇՞)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_506",
+      "text": "(•́д•̀)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_507",
+      "text": "(⑅◞‸◟)",
+      "tags": [
+        "nervous",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "nervous_508",
+      "text": "(●ó⌓ò●)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_509",
+      "text": "( ∙̆3∙̆)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_510",
+      "text": "( ‾́ ◡ ‾́ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_511",
+      "text": "ʕ•́ ₃ •̀ʔ",
+      "tags": [
+        "animal",
+        "bear",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_512",
+      "text": "(·•︠‿•︡ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_513",
+      "text": "(,, ･́ . ･̀,, )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_514",
+      "text": "\\( •︠_•︡ )/",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_515",
+      "text": "(.﹒︠ˍ﹒︡.) ₒ❤❤",
+      "tags": [
+        "love",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_516",
+      "text": "(•́⍜•̀)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_517",
+      "text": "( ⁍᷄⍜⁍᷅ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_518",
+      "text": "(๑˙  ̯˙๑)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_519",
+      "text": "( ˘ - ˘ ) ฅ",
+      "tags": [
+        "animal",
+        "cat",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_520",
+      "text": "( ꗸ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_521",
+      "text": "(･᷄▿･᷅)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_522",
+      "text": "( ¯ㅁ¯ )",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_523",
+      "text": "(๐•̆ •̆๐)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_524",
+      "text": "Σ(°△° ꪱꪱꪱ)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_525",
+      "text": "( ˃̵⌓˂̵)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_526",
+      "text": "(๑ˊȫˋ)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_527",
+      "text": "( ∙̆.̯∙̆)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_528",
+      "text": "( ._. )\"\"",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_529",
+      "text": "ˣ‿ˣ",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_530",
+      "text": "•́ ‿ •̀",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_531",
+      "text": "(ᯅ̈)՞՞",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_532",
+      "text": "( ꙭ ).ᐟ.ᐟ",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_533",
+      "text": "(´｡• ω •｡`)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_534",
+      "text": "˘ᵜ˘",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_535",
+      "text": "ପ(｡•᎔•｡)ଓ",
+      "tags": [
+        "nervous",
+        "wings"
+      ]
+    },
+    {
+      "id": "nervous_536",
+      "text": "(Ծ‸ Ծ)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_537",
+      "text": "૮(ॢ ᵕㅅᵕ ॢ )ა",
+      "tags": [
+        "animal",
+        "dog",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_538",
+      "text": "(˘༝˘)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_539",
+      "text": "(•᷉ुε ू•᷈,)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_540",
+      "text": "ᐡ= ̫ =ᐡ",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_541",
+      "text": "⁽͑ˀˉ˙̫ˉˁ⁾̉",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_542",
+      "text": "(๑•́‧̫•̀๑)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_543",
+      "text": "(๑꒪⍘꒪๑)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_544",
+      "text": "!?! (Дﾟ≡ﾟДﾟ) ?!!",
+      "tags": [
+        "nervous",
+        "question"
+      ]
+    },
+    {
+      "id": "nervous_545",
+      "text": "Σ(O_O)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_546",
+      "text": "Σ(‼❍ฺω❍ฺ‼)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_547",
+      "text": "꒰( •᷄ ฅ •᷅ )꒱",
+      "tags": [
+        "animal",
+        "cat",
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_548",
+      "text": "( ᷇˾ͨ ᷆ ˡ᷅ͮ˒)",
+      "tags": [
+        "nervous"
+      ]
+    },
+    {
+      "id": "nervous_549",
+      "text": "(　ﾟдﾟ) (　д ) ﾟ ﾟ",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_550",
+      "text": "𐂐(𓂌𓂍)𐂐",
+      "tags": [
+        "flower",
+        "love",
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_551",
+      "text": "∑(ᯅ̈ )",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_552",
+      "text": "( ⚆ ⚆)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_553",
+      "text": "!!(*о ﾛ о *)))",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_554",
+      "text": "( ˙᷄ỏ˙᷅ ) ᵒᵐᵍ ᵎᵎᵎ",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_555",
+      "text": "ᔪ(°ᐤ°)ᔭ",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_556",
+      "text": "∑ᔪ(°ᐤ°;)ᔭ",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_557",
+      "text": "◝(⊙ o ⊙ )◜",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_558",
+      "text": "*ꙨꙻᴖꙨꙻ)!!",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_559",
+      "text": "( ૦هᐤ )!",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_560",
+      "text": "Σ(( ˙-˙ ﾉ)ﾉ！",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_561",
+      "text": "ˎ₍OʚO₎ˏ !!!!",
+      "tags": [
+        "nervous",
+        "scared",
+        "wings"
+      ]
+    },
+    {
+      "id": "nervous_562",
+      "text": "∑(*ºㅿº* ).ᐟ.ᐟ",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_563",
+      "text": "*Ꙩꙻ₀Ꙩꙻ)!!",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_564",
+      "text": "Σ(•’д’• ۶)۶",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_565",
+      "text": "Σ(‘ ε ‘oﾉ)ﾉ",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_566",
+      "text": "( ㅿ )ﻌﻌ⊙⊙!!",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_567",
+      "text": "( Д ) ⊙ ⊙",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_568",
+      "text": "Σ(๑ °꒳° ๑)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_569",
+      "text": "Σ( ๑⃙⃘°◊°๑⃙⃘ )",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_570",
+      "text": "Σ(◍ºΔº◍)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_571",
+      "text": "( ⚆ᾥ⚆)…",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_572",
+      "text": "( ˙◊︎˙◞︎)◞︎",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_573",
+      "text": "'`ｧ'`ｧԅ(//́Д/̀/ԅ)'`ｧ,､ｧ♡",
+      "tags": [
+        "blush",
+        "love",
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_574",
+      "text": "ᜊᜊ⍤⃝ᜊ=",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_575",
+      "text": "Σ( ⚆൧⚆)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_576",
+      "text": "( ᜊº-° )ᜊ",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_577",
+      "text": "ﾍ(°~°ﾍ)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_578",
+      "text": "₍₍ (( ꐑº-° )ꐑ",
+      "tags": [
+        "dancing",
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_579",
+      "text": "〜𐭜 ᜊ°ཫ° )ᜊ",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_580",
+      "text": "(ꏿ᷄౪ ꏿ᷄ ̨ )͞˭̳̳̳˭̳̳̳ˍ̿̿ˍ̿",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_581",
+      "text": "(⚆ȏ⚆)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_582",
+      "text": "ᕳʘ̅♒︎ʘ̅ᕲ",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_583",
+      "text": "(꒪ȏ꒪)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_584",
+      "text": "𓁹 ͜ 𓁹",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_585",
+      "text": ".∵･(ﾟДﾟ)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_586",
+      "text": "( /)u( )",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_587",
+      "text": "(*/ω＼*)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_588",
+      "text": "（／_＼）",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_589",
+      "text": "（／．＼）",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_590",
+      "text": "（/｡＼)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_591",
+      "text": "(／。＼)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_592",
+      "text": "(๑•́o•̀๑)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_593",
+      "text": "(оﾟдﾟо)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_594",
+      "text": "๑•̀ㅁ•́ฅ✧",
+      "tags": [
+        "animal",
+        "cat",
+        "nervous",
+        "scared",
+        "star"
+      ]
+    },
+    {
+      "id": "nervous_595",
+      "text": "(；◔д◔）",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_596",
+      "text": ")Д⊙`)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_597",
+      "text": "(*/∇＼*)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_598",
+      "text": "(ﾟдﾟ；)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_599",
+      "text": "∠(ﾟДﾟ)/",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_600",
+      "text": "ε=ε=ε=(ﾉTдT)ﾉ",
+      "tags": [
+        "nervous",
+        "running",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_601",
+      "text": "ヾ(･c_,･｡) ﾉ =з =з= з",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_602",
+      "text": "\\(ᯅ̈ )/",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_603",
+      "text": "(๑°ㅁ°๑)‼✧",
+      "tags": [
+        "nervous",
+        "scared",
+        "star"
+      ]
+    },
+    {
+      "id": "nervous_604",
+      "text": "ԅ( ¯ิ∀ ¯ิԅ)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_605",
+      "text": "ԅ( ̄ิ∀ ̄ิԅ)グヘヘヘ",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_606",
+      "text": "ԅ(,,´﹃`,,*ԅ)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_607",
+      "text": "ﾌﾜ 〜\\|☉⌓☉ |_",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_608",
+      "text": "ԅ(˙∇ ˙ ԅ)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_609",
+      "text": "ԅ(‾ ‾ԅ)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_610",
+      "text": "Σ(•̀ω•́ﾉ)ﾉ",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_611",
+      "text": "Σ( ´･ω･`)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_612",
+      "text": "=͟͟͞͞(•̀ω•́ ‧̣̥̇)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_613",
+      "text": "Σ(`･ω･Ⅲ)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_614",
+      "text": "Σ( °o°)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_615",
+      "text": "Σ(ʘωʘﾉ)ﾉ",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_616",
+      "text": "(꜆꜄•ω•)꜆꜄꜆",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_617",
+      "text": "Σ٩(๑º ﾛ º๑)۶",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_618",
+      "text": "ψ(⃔ ॑꒳ ॑*)⃕↝",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_619",
+      "text": "(⃔ *`꒳´ * )⃕↝",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_620",
+      "text": "Ψ(⃔ •̀ɷ•́ )⃕↝",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_621",
+      "text": "ψ(⃔๑⃙⃘'～'๑⃙⃘)⃕↝",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_622",
+      "text": "[¬º-°]¬",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_623",
+      "text": "(˼●̙̂ ̟ ̟̎ ̟ ̘●̂˻)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_624",
+      "text": "(づ⨱.⨱)づ",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_625",
+      "text": "ヘ(꒪◊꒪ヘ)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_626",
+      "text": "ヘ(◕。◕ヘ)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_627",
+      "text": "༼;´༎ຶ ༎ຶ༽",
+      "tags": [
+        "crying",
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_628",
+      "text": ":(⁄ ⁄ᵒ̶̶̷́⁄⚰⁄ᵒ̶̶̷̀⁄ ⁄):",
+      "tags": [
+        "blush",
+        "fainted",
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_629",
+      "text": "(⊙_⊙)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_630",
+      "text": "๏̯๏",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_631",
+      "text": "└⁰⌑⁰┐",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_632",
+      "text": "+。:.ﾟ٩(๑꒪﹏꒪๑)۶:.｡+ﾟ",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_633",
+      "text": "๑꒪⌓꒪๑",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_634",
+      "text": "( ; ›ω‹ )",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_635",
+      "text": "( ˊ̱˂˃ˋ̱ ٥)",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_636",
+      "text": "(ฅº¦ºฅ)❢❣",
+      "tags": [
+        "animal",
+        "cat",
+        "love",
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_637",
+      "text": "( °࿁° )",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_638",
+      "text": "( °_° )",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_639",
+      "text": "( ˙_˙ )",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_640",
+      "text": "Σ( ˙꒳˙  )!?",
+      "tags": [
+        "nervous",
+        "question",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_641",
+      "text": ".･:*◢▅◣Ξ◥▅◤Ξ ҉ ◢▅◣Ξ ҉ ◥▅◤☾*",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_642",
+      "text": "◥(⃔*`꒳´* )⃕◤",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_643",
+      "text": "ᔦꙬᔨ",
+      "tags": [
+        "nervous",
+        "scared"
+      ]
+    },
+    {
+      "id": "nervous_644",
+      "text": "◎ ԅ(‹o›Д‹o›ԅ)",
+      "tags": [
+        "nervous",
+        "scared"
       ]
     }
   ]

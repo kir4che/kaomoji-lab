@@ -5,7 +5,7 @@
     "zh-tw": "自信"
   },
   "preview": "(｡•̀ᴗ-)✧",
-  "lastUpdated": "2026-04-17",
+  "lastUpdated": "2026-12-20",
   "items": [
     {
       "id": "confident_001",
@@ -170,8 +170,9 @@
       "tags": [
         "confident",
         "hands-up",
+        "lick",
         "muscle",
-        "舔"
+        "tongue-out"
       ]
     },
     {
@@ -526,17 +527,27 @@
     {
       "id": "confident_165",
       "text": "٩(•̤̀ᵕ•̤́๑)ᵒᵏᵎᵎᵎᵎ",
-      "tags": []
+      "tags": [
+        "confident",
+        "happy",
+        "like"
+      ]
     },
     {
       "id": "confident_166",
       "text": "ೕ(`･୰･´)",
-      "tags": []
+      "tags": [
+        "confident",
+        "motivated"
+      ]
     },
     {
       "id": "confident_167",
       "text": "ೕ(･ㅂ･ )",
-      "tags": []
+      "tags": [
+        "confident",
+        "motivated"
+      ]
     },
     {
       "id": "confident_168",
@@ -643,7 +654,11 @@
     {
       "id": "confident_192",
       "text": "( •_• )>⌐■-■",
-      "tags": []
+      "tags": [
+        "confident",
+        "cool",
+        "sunglasses"
+      ]
     },
     {
       "id": "confident_196",
@@ -656,6 +671,7 @@
       "id": "confident_201",
       "text": "//(*▼▽▼)∩//",
       "tags": [
+        "blush",
         "happy"
       ]
     },
@@ -704,7 +720,7 @@
     },
     {
       "id": "confident_218",
-      "text": "- ̗̀( ˘˙‎ࠔ˙˘) ̖́-",
+      "text": "- ̗̀( ˘˙ࠔ˙˘) ̖́-",
       "tags": [
         "confident",
         "smile"
@@ -841,7 +857,12 @@
     {
       "id": "confident_239",
       "text": "ヾ(。◣∀◢。)ﾉ",
-      "tags": []
+      "tags": [
+        "confident",
+        "devil",
+        "hands-up",
+        "scheming"
+      ]
     },
     {
       "id": "confident_240",
@@ -883,7 +904,8 @@
       "id": "confident_246",
       "text": "ϵ(ò⥐ó)ͽﾌﾟｯ",
       "tags": [
-        "confident"
+        "confident",
+        "giggle"
       ]
     },
     {
@@ -1018,7 +1040,7 @@
     },
     {
       "id": "confident_277",
-      "text": "Ψ(｀∀´#)ﾉ ",
+      "text": "Ψ(｀∀´#)ﾉ",
       "tags": [
         "confident",
         "devil",
@@ -1030,6 +1052,7 @@
       "id": "confident_280",
       "text": "(*●艸●*)",
       "tags": [
+        "giggle",
         "shy"
       ]
     },
@@ -1133,7 +1156,7 @@
     },
     {
       "id": "confident_306",
-      "text": "‎|•'-'•) ✧",
+      "text": "|•'-'•) ✧",
       "tags": [
         "confident",
         "peeking",
@@ -1282,6 +1305,2648 @@
       "tags": [
         "confident",
         "eating"
+      ]
+    },
+    {
+      "id": "confident_326",
+      "text": "૮꒰⸝⸝ ˘̀ᵕ˘́ ⸝⸝꒱ა",
+      "tags": [
+        "blush",
+        "confident",
+        "cute",
+        "dog"
+      ]
+    },
+    {
+      "id": "confident_327",
+      "text": "(๑¯̆ ᴈ¯̆๑)",
+      "tags": [
+        "confident",
+        "mock",
+        "pouting"
+      ]
+    },
+    {
+      "id": "confident_328",
+      "text": "( *¯ ꒳¯*)✨",
+      "tags": [
+        "confident",
+        "sparkle"
+      ]
+    },
+    {
+      "id": "confident_329",
+      "text": "( ¯꒳¯ )",
+      "tags": [
+        "confident",
+        "neutral"
+      ]
+    },
+    {
+      "id": "confident_330",
+      "text": "( ^ิω^ิ)",
+      "tags": [
+        "confident",
+        "naughty",
+        "smile"
+      ]
+    },
+    {
+      "id": "confident_331",
+      "text": "[̲̅$̲̅(̲̅ ͡° ͜ʖ ͡°̲̅)̲̅$̲̅]",
+      "tags": [
+        "confident",
+        "lenny-face",
+        "smile"
+      ]
+    },
+    {
+      "id": "confident_332",
+      "text": "༼◥▶ل͜◀◤༽",
+      "tags": [
+        "confident",
+        "smile",
+        "sunglasses"
+      ]
+    },
+    {
+      "id": "confident_333",
+      "text": "ヽ༼◥▶ل͜◀◤༽ﾉ",
+      "tags": [
+        "confident",
+        "hands-up",
+        "smile",
+        "sunglasses"
+      ]
+    },
+    {
+      "id": "confident_334",
+      "text": "( ° ͜ʖ °)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_335",
+      "text": "( ʘ̆ ╭͜ʖ╮ ʘ̆ )",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_336",
+      "text": "( ͡ - ͜ʖ ͡- )",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_337",
+      "text": "( ͡^ ͜ʖ ͡^ )",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_338",
+      "text": "( ͡o ͜ʖ ͡o)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_339",
+      "text": "( ͝° ͜ʖ͡°)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_340",
+      "text": "(¬◡¬)✧",
+      "tags": [
+        "confident",
+        "sparkle",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_341",
+      "text": "(˵ ͡° ͜ʖ ͡°˵)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_342",
+      "text": "(☞ ͡° ͜ʖ ͡°)☞",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_343",
+      "text": "(｡˃ ᵕ ˂ )b",
+      "tags": [
+        "confident",
+        "like"
+      ]
+    },
+    {
+      "id": "confident_344",
+      "text": "` ͜ʖ´",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_345",
+      "text": "c༼ ͡° ͜ʖ ͡° ༽⊃",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_346",
+      "text": "d(*⌒▽⌒*)b",
+      "tags": [
+        "confident",
+        "like"
+      ]
+    },
+    {
+      "id": "confident_347",
+      "text": "ζ༼Ɵ͆ل͜Ɵ͆༽ᶘ",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_348",
+      "text": "୧༼ ͡◉ل͜ ͡◉༽୨",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_349",
+      "text": "ദ്ദി ˉ͈̀꒳ˉ͈́ )✧",
+      "tags": [
+        "confident",
+        "like",
+        "sparkle",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_350",
+      "text": "ദ്ദി ῀ᢦ῀ ）",
+      "tags": [
+        "confident",
+        "like"
+      ]
+    },
+    {
+      "id": "confident_351",
+      "text": "ദ്ദി( ¯꒳¯ )",
+      "tags": [
+        "confident",
+        "like"
+      ]
+    },
+    {
+      "id": "confident_352",
+      "text": "ദ്ദി(⩌ᴗ⩌ )",
+      "tags": [
+        "confident",
+        "like"
+      ]
+    },
+    {
+      "id": "confident_353",
+      "text": "ദ്ദി˶ˊᵕˋ˵)",
+      "tags": [
+        "confident",
+        "like"
+      ]
+    },
+    {
+      "id": "confident_354",
+      "text": "ദ്ദി⑉¯ ꇴ ¯⑉ )",
+      "tags": [
+        "confident",
+        "like"
+      ]
+    },
+    {
+      "id": "confident_355",
+      "text": "༼ ◔ ͜ʖ ◔ ༽",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_356",
+      "text": "∑ദ്ദി˙◡･)",
+      "tags": [
+        "confident",
+        "like"
+      ]
+    },
+    {
+      "id": "confident_357",
+      "text": "✧･ﾟ: *✧･ﾟ:*( ͡ꈍ ͜ʖ̫ ͡ꈍ )*:･ﾟ✧*:･ﾟ✧",
+      "tags": [
+        "confident",
+        "lenny-face",
+        "sparkle",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_358",
+      "text": "ヽ༼ຈل͜ຈ༽ﾉ",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_359",
+      "text": "（ ¯꒳¯̥̥ ）",
+      "tags": [
+        "confident"
+      ]
+    },
+    {
+      "id": "confident_360",
+      "text": "( ͡°Ĺ̯ ͡° )",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_361",
+      "text": "͡° ἑ  ͡°",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_362",
+      "text": "d(｡•`ω-)✧",
+      "tags": [
+        "confident",
+        "like",
+        "sparkle",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_363",
+      "text": "( *≖͈́ㅂ≖͈̀ )",
+      "tags": [
+        "confident"
+      ]
+    },
+    {
+      "id": "confident_364",
+      "text": "( ͡~ ͜ʖ ͡°)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_365",
+      "text": "( ͡° ͜ʖ ͡°)✧",
+      "tags": [
+        "confident",
+        "lenny-face",
+        "sparkle",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_366",
+      "text": "( ͡°👅 ͡°)",
+      "tags": [
+        "confident",
+        "flower",
+        "lenny-face",
+        "love",
+        "tongue-out"
+      ]
+    },
+    {
+      "id": "confident_367",
+      "text": "( • ̀ω•́ )b ✧",
+      "tags": [
+        "confident",
+        "like",
+        "sparkle",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_368",
+      "text": "( •̀ .̫ •́ )✧",
+      "tags": [
+        "confident",
+        "sparkle",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_369",
+      "text": "( •̀ω •́ゞ)✧",
+      "tags": [
+        "confident",
+        "sparkle",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_370",
+      "text": "( ⁼̴̀ .̫ ⁼̴́ )✧",
+      "tags": [
+        "confident",
+        "sparkle",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_371",
+      "text": "(-ε-〃)bﾞ",
+      "tags": [
+        "confident",
+        "like"
+      ]
+    },
+    {
+      "id": "confident_372",
+      "text": "(｀･ω･´)b",
+      "tags": [
+        "confident",
+        "like"
+      ]
+    },
+    {
+      "id": "confident_373",
+      "text": "ദ്ദിᐡ•͈ ·̫ •͈ᐡ )。",
+      "tags": [
+        "confident",
+        "like"
+      ]
+    },
+    {
+      "id": "confident_374",
+      "text": "ദ്ദി- ·̫ - ̳^",
+      "tags": [
+        "confident",
+        "like"
+      ]
+    },
+    {
+      "id": "confident_375",
+      "text": "ლ( ͡° ͟ ͡° )つ✄ ~~~> ꧁(<^Θ^)>",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_376",
+      "text": "ദ്ദിd(ˊᗜˋa)",
+      "tags": [
+        "confident",
+        "happy",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_377",
+      "text": "ദ്ദി(˵¯͒ ꇴ ¯͒˵)✧",
+      "tags": [
+        "confident",
+        "like",
+        "praise",
+        "sparkle"
+      ]
+    },
+    {
+      "id": "confident_378",
+      "text": "ദ്ദി(˵¯̴͒¯̴͒˵)",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_379",
+      "text": "(*•ᴗ•)و ̑̑✧",
+      "tags": [
+        "cheer-up",
+        "confident",
+        "sparkle"
+      ]
+    },
+    {
+      "id": "confident_380",
+      "text": "( ∩՞ᴖㄩᴖ∩ )👍",
+      "tags": [
+        "confident",
+        "cute",
+        "like"
+      ]
+    },
+    {
+      "id": "confident_381",
+      "text": "( ˊᵕˋ )ノ”✧",
+      "tags": [
+        "confident",
+        "praise",
+        "sparkle"
+      ]
+    },
+    {
+      "id": "confident_382",
+      "text": "ദ്ദി( ˘̀ ֊ ˘́)",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_383",
+      "text": "(ᱹ ̫ ᱹ)⸝ި ʕᦏ⌎",
+      "tags": [
+        "animal",
+        "bear",
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_384",
+      "text": "ദ്ദി(•⥿•)",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_385",
+      "text": "ദിᐢ･-･ᐢ₎",
+      "tags": [
+        "animal",
+        "confident",
+        "like",
+        "praise",
+        "rabbit"
+      ]
+    },
+    {
+      "id": "confident_386",
+      "text": "ദ്ദി •⩊• )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_387",
+      "text": "ദ്ദി/ᐠ｡‸｡ᐟ\\",
+      "tags": [
+        "animal",
+        "cat",
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_388",
+      "text": "ദ്ദി₍(⸝⸝രᢦര₎⸝⸝ި) ʕᦏ⌎",
+      "tags": [
+        "animal",
+        "bear",
+        "blush",
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_389",
+      "text": "ദ്ദി◝ࡇ◜)꜆",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_390",
+      "text": "ദ്ദി ◦'⌣'◦ )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_391",
+      "text": "(ᗒ⩊ᗕ)⸝ި ʕᦏ⌎",
+      "tags": [
+        "animal",
+        "bear",
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_392",
+      "text": "ദ്ദി૮ᖛ⥿ᖛ𓏼ა",
+      "tags": [
+        "animal",
+        "confident",
+        "dog",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_393",
+      "text": "(*𐐃⩊𐐃*)⸝ި ʕᦏ",
+      "tags": [
+        "animal",
+        "bear",
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_394",
+      "text": "(>⩊<)⸝ި ʕᦏ⌎",
+      "tags": [
+        "animal",
+        "bear",
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_395",
+      "text": "𑅒 ̑𑅵❨˃͈꙼ꡧ˂͈꙼❩ꧦ",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_396",
+      "text": "ꢏꢷ𛰧ꐐ̴ᴗꐐ̴𛰨",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_397",
+      "text": "⸜̑⸝͂˖໋⸰₍⸝⸝•ᢦ- ₎⸝⸝ި ʕᦏ´-　͙⋆",
+      "tags": [
+        "animal",
+        "bear",
+        "blush",
+        "confident",
+        "like",
+        "praise",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_398",
+      "text": "⸜̑⸝͂˖໋⸰₍⸝⸝രᢦര₎⸝⸝ި ʕᦏ⌎",
+      "tags": [
+        "animal",
+        "bear",
+        "blush",
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_399",
+      "text": "₍⸝⸝•ᢦ- ₎⸝⸝ި ʕᦏ´-",
+      "tags": [
+        "animal",
+        "bear",
+        "blush",
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_400",
+      "text": "ჱ̒ ›̥̥̥ ༝ ‹̥̥̥ ᐡ)",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_401",
+      "text": "ദ്ദി₍𝄐⩌𝄐₎",
+      "tags": [
+        "confident",
+        "like",
+        "music",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_402",
+      "text": "(ᯫ᳐⭐︎˃؎ꔷ ᯫ᳐)๓ɢ००ᵈ ᵎᵎᵎ",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_403",
+      "text": "ദ്ദി( '-' )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_404",
+      "text": "(•̀ω•́)⸝ި ʕᦏ⌎",
+      "tags": [
+        "animal",
+        "bear",
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_405",
+      "text": "ദിT⥿T⸝⸝˘",
+      "tags": [
+        "blush",
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_406",
+      "text": "ദ്ദി૮ ᓀ⩊ᓂ ྀི ა",
+      "tags": [
+        "animal",
+        "confident",
+        "dog",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_407",
+      "text": "ദ്ദിᵔ· ̫·ᵔ₎⟡.·",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_408",
+      "text": "(   -˘ ̫ -˘)👍🏻♡",
+      "tags": [
+        "confident",
+        "flower",
+        "like",
+        "love",
+        "music",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_409",
+      "text": "ദ്ദി≽(◝ ⩊ ◜マ≼",
+      "tags": [
+        "animal",
+        "cat",
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_410",
+      "text": "(ദ്ദി˙ᗜ˙)",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_411",
+      "text": "( ദ്ദി ᵔᗜ˙ )⟡",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_412",
+      "text": "੬ ჱ̒̒⸝⸝◜ ○ ◝⸝⸝ჱ̒̒ ꒱",
+      "tags": [
+        "blush",
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_413",
+      "text": "ദ്ദി( '𖦹 ω 𖦹`ᵕ)",
+      "tags": [
+        "confident",
+        "flower",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_414",
+      "text": "ദ്ദി (ᵒ̴̶̷᷄﹏ᵒ̴̶̷᷅)",
+      "tags": [
+        "confident",
+        "like",
+        "praise",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "confident_415",
+      "text": "ദ്ദി (ˊᗜˋა)",
+      "tags": [
+        "animal",
+        "confident",
+        "dog",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_416",
+      "text": "ദ്ദി(˘̩̩̩ᴗ˘̩̩̩ )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_417",
+      "text": "₍ᐢ •̀ᴗ•́ᐢ₎b",
+      "tags": [
+        "animal",
+        "confident",
+        "like",
+        "praise",
+        "rabbit"
+      ]
+    },
+    {
+      "id": "confident_418",
+      "text": "( *• ̀ω•́ )b",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_419",
+      "text": "ദ്ദി *´꒳`*)⁾⁾",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_420",
+      "text": "ദ്ദി◍>◡<◍)‹\"ｰᵎᵎ",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_421",
+      "text": "ദ്ദി(៸៸ > ᴗ < ៸៸ )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_422",
+      "text": "ദ്ദി⸝⸝•̀֊•́⸝⸝)",
+      "tags": [
+        "blush",
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_423",
+      "text": "ദി  ᷇ᵕ  ᷆  )♡",
+      "tags": [
+        "confident",
+        "like",
+        "love",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_424",
+      "text": "ദി♡ヮ♡)",
+      "tags": [
+        "confident",
+        "like",
+        "love",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_425",
+      "text": "ദ്ദി ' ᵕ ' )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_426",
+      "text": "ദ്ദി( ˃ ᵕ ˂ദ്ദി)",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_427",
+      "text": "ദ്ദി(,,=𐃷 =,,)",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_428",
+      "text": "ദ്ദി( • ᴗ < )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_429",
+      "text": "ჱ̒( >  ̫ < )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_430",
+      "text": "ദ്ദി◝ ⩊ ◜)",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_431",
+      "text": "ദ്ദി •⤙• )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_432",
+      "text": "ദ്ദിᵔ.˛.ᵔ₎",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_433",
+      "text": "(ᐢ👍🏻 > ̫ < ᐢ) 👍🏻",
+      "tags": [
+        "confident",
+        "flower",
+        "like",
+        "love",
+        "music",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_434",
+      "text": "៸៸᳐ >𖥦< ៸៸᳐👍🏻♡",
+      "tags": [
+        "confident",
+        "flower",
+        "like",
+        "love",
+        "music",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_435",
+      "text": "ദ്ദി⸝⸝ Ⅰ ⩊ Ⅰ ⸝⸝˘꒱",
+      "tags": [
+        "blush",
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_436",
+      "text": "ദി >⩊<︎︎ ͡ 𐦯",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_437",
+      "text": "👍🏻◝✩",
+      "tags": [
+        "confident",
+        "flower",
+        "like",
+        "love",
+        "music",
+        "praise",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_438",
+      "text": "ദ്ദി˙ ᴗ ˙ )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_439",
+      "text": "ദ്ദി/ᐠ - ⩊ -マ.ᐟ",
+      "tags": [
+        "animal",
+        "cat",
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_440",
+      "text": "(ദ്ദി ᴖ⩊ᴖ )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_441",
+      "text": "ദ്ദി( ᴖ ̫ᴖ )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_442",
+      "text": "- ̗̀( ˶^ᵕ'˶)b",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_443",
+      "text": "ദ്ദി(៸៸›ᴗ‹៸៸ )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_444",
+      "text": "⊂( ˶ｰ̀֊ｰ́˶ )y-",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_445",
+      "text": "👍🏻ᖛ ̫ ᖛ )",
+      "tags": [
+        "confident",
+        "flower",
+        "like",
+        "love",
+        "music",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_446",
+      "text": "ദ്ദി⁼ˆ╹⥿╹ˆ⁼)",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_447",
+      "text": "ദ്ദി(⸝⸝ʚ̴̶̷ Θ ʚ̴̶̷⸝⸝)",
+      "tags": [
+        "blush",
+        "confident",
+        "like",
+        "praise",
+        "wings"
+      ]
+    },
+    {
+      "id": "confident_448",
+      "text": "ჱ̒՞ ̳ᴗ ̫ ᴗ ̳՞꒱",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_449",
+      "text": "(ദ്ദി⩌𖥦⩌)",
+      "tags": [
+        "confident",
+        "flower",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_450",
+      "text": "( ܸܸ ì ·̫ í ⑅ )ｂ",
+      "tags": [
+        "confident",
+        "like",
+        "praise",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "confident_451",
+      "text": "ദി՞˶ෆ . ෆ˶ ՞",
+      "tags": [
+        "confident",
+        "like",
+        "love",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_452",
+      "text": "ჱ̒՞ ᴗ ̫ ᴗ ̳՞꒱",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_453",
+      "text": "ദ്ദി𐔌՞⸝⸝≍ ·̫ ≍⸝⸝՞𐦯",
+      "tags": [
+        "blush",
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_454",
+      "text": "ദ്ദി^ᴗ ̫ ᴗ^₎",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_455",
+      "text": "ჱ̒^. ̫ .^）",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_456",
+      "text": "ჱ̒^> ·̫ <^",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_457",
+      "text": "ჱ̒˶ｰ̀֊ｰ́ )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_458",
+      "text": "ჱ̒ ᴗ ·̫ ᴗ",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_459",
+      "text": "ჱ̒¯꒳¯)",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_460",
+      "text": "ദ്ദി( ･᷅-･᷄ )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_461",
+      "text": "ദ്ദി꒰⁎ ᵔᵒᵔ ⁎꒱‹”ｰᵎᵎ",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_462",
+      "text": "ჱ̒(ᵒ̴̶̷᷄ ᵒ̴̶̷᷄)",
+      "tags": [
+        "confident",
+        "like",
+        "praise",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "confident_463",
+      "text": "(՞ •̀֊•́՞)ฅ",
+      "tags": [
+        "animal",
+        "cat",
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_464",
+      "text": "👏🏻('ࠏ' )",
+      "tags": [
+        "confident",
+        "flower",
+        "like",
+        "love",
+        "music",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_465",
+      "text": "👆( ¨̮👆 )✋( ¨̮ 🤚)👏( ¨̮ 　)",
+      "tags": [
+        "confident",
+        "flower",
+        "like",
+        "love",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_466",
+      "text": "✧ჱ(ᐙ*)",
+      "tags": [
+        "confident",
+        "like",
+        "praise",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_467",
+      "text": "\\(-Ò｡Ó-”）",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_468",
+      "text": "ദ്ദി₍ᵔ- ̫-ᵔ₎",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_469",
+      "text": "ദ്ദി(◞ิ౪◟ิദ്ദി)",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_470",
+      "text": "ჱ̒✧°́⌳ｰ́)੭",
+      "tags": [
+        "confident",
+        "like",
+        "praise",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_471",
+      "text": "ദ്ദി（• ˕ •マ.ᐟ",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_472",
+      "text": "ദ്ദി・ᴗ・)✧",
+      "tags": [
+        "confident",
+        "like",
+        "praise",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_473",
+      "text": "ദ്ദി◍•ᴗ•◍)",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_474",
+      "text": "ദ്ദി( ◠‿◠ )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_475",
+      "text": "ദ്ദി ˃ ᴗ ˂ )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_476",
+      "text": "(b˙◁˙ )b",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_477",
+      "text": "ദ്ദിᐢ. .ᐢ₎",
+      "tags": [
+        "animal",
+        "confident",
+        "like",
+        "praise",
+        "rabbit"
+      ]
+    },
+    {
+      "id": "confident_478",
+      "text": "ദ്ദി ᵔ∇ᵔ )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_479",
+      "text": "ദ്ദി꒰(⸝⸝ʚ̴̶̷̆(ｪ)ʚ̴̶̷̆⸝⸝ )꒱",
+      "tags": [
+        "blush",
+        "confident",
+        "like",
+        "praise",
+        "wings"
+      ]
+    },
+    {
+      "id": "confident_480",
+      "text": "꒰(ノ⁾⁾˙∇˙)꒱乃",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_481",
+      "text": "ദ്ദി(☆⸝⸝ʚ̴̶̷̆ ᴗ ʚ̴̶̷̆⸝⸝)",
+      "tags": [
+        "blush",
+        "confident",
+        "like",
+        "praise",
+        "star",
+        "wings"
+      ]
+    },
+    {
+      "id": "confident_482",
+      "text": "ദ്ദി˶ˆ꒳ˆ˵)",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_483",
+      "text": "ദ്ദി˶˙ᵕ˙˶ )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_484",
+      "text": "ദ്ദി˶ ̇ ̵ ̇˶ )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_485",
+      "text": "ദ്ദി* ॑˘ ॑* ）",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_486",
+      "text": "ദ്ദി๑⃙⃘ˊᵕˋ๑⃙⃘ )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_487",
+      "text": "ദ്ദി  ॑꒳ ॑c)",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_488",
+      "text": "ദ്ദി*°ω°*ฅ)*",
+      "tags": [
+        "animal",
+        "cat",
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_489",
+      "text": "ദ്ദിㆁᴗㆁ✿)",
+      "tags": [
+        "confident",
+        "flower",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_490",
+      "text": "ദ്ദി=´∀｀)",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_491",
+      "text": "ദ്ദി¯•ω•¯ )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_492",
+      "text": "ദ്ദി˘•ω•˘ )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_493",
+      "text": "ദ്ദി˙∇˙)ว",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_494",
+      "text": "ദ്ദി´-ω-`)",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_495",
+      "text": "ദ്ദി･ω･`)",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_496",
+      "text": "ദ്ദി´･ω･`)",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_497",
+      "text": "ദ്ദി´ . .̫ . `)",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_498",
+      "text": "ദ്ദി´･_･`)",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_499",
+      "text": "ദ്ദി ˃᷄˶˶̫˶˂᷅ )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_500",
+      "text": "ദ്ദി ߹ᯅ߹ )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_501",
+      "text": "ദ്ദിᯅ̈ )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_502",
+      "text": "ദ്ദി*꒦ິ⌓꒦ີ)",
+      "tags": [
+        "confident",
+        "crying",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_503",
+      "text": "ദ്ദി*꒦ິ꒳꒦ີ)",
+      "tags": [
+        "confident",
+        "crying",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_504",
+      "text": "ദ്ദി⑉꒦ິ^꒦ິ⑉)",
+      "tags": [
+        "confident",
+        "crying",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_505",
+      "text": "ദ്ദി⑉･̆-･̆⑉)",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_506",
+      "text": "ദ്ദി*´ω｀*)",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_507",
+      "text": "ദ്ദി '֊' )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_508",
+      "text": "ദ്ദി ᐕ))？",
+      "tags": [
+        "confident",
+        "like",
+        "praise",
+        "question"
+      ]
+    },
+    {
+      "id": "confident_509",
+      "text": "ദ്ദി･ᴗ･̥̥̥)",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_510",
+      "text": "Σ ദ്ദി（ﾟдﾟlll）",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_511",
+      "text": "ദ്ദി•̀.̫•́✧",
+      "tags": [
+        "confident",
+        "like",
+        "praise",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_512",
+      "text": "ദ്ദി´ ▽ ` )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_513",
+      "text": "ദ്ദിᐡ,,•ᴥ•,,ᐡ ꒱",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_514",
+      "text": "ദ്ദി ˙꒳˙ᐢ )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_515",
+      "text": "ദ്ദി ˘ ͜ʖ ˘)",
+      "tags": [
+        "confident",
+        "lenny-face",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_516",
+      "text": "ദ്ദി  ͡° ͜ʖ ͡°)",
+      "tags": [
+        "confident",
+        "lenny-face",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_517",
+      "text": "ദ്ദി * ॑꒳ ॑*)⸝⋆｡✧♡",
+      "tags": [
+        "confident",
+        "like",
+        "love",
+        "praise",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_518",
+      "text": "ദ്ദി❁´◡`❁)",
+      "tags": [
+        "confident",
+        "flower",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_519",
+      "text": "ദ്ദി❁´ω`❁)",
+      "tags": [
+        "confident",
+        "flower",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_520",
+      "text": "ദ്ദി(:3」∠ )_",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_521",
+      "text": "ദ്ദി(:_」∠)_",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_522",
+      "text": "ദ്ദി*´ ꒳ `*)۶»",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_523",
+      "text": "ദ്ദി ´ᵕ｀๑)و♡",
+      "tags": [
+        "confident",
+        "like",
+        "love",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_524",
+      "text": "ദ്ദി,,-`_´-)੭",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_525",
+      "text": "ദ്ദി ´•ᴗ•ก)՞ ՞",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_526",
+      "text": "ദ്ദി´･֊･` )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_527",
+      "text": "ദ്ദി *´꒳`*)ﾉ⁾⁾",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_528",
+      "text": "ദ്ദിㆆ_ㆆ)",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_529",
+      "text": "( 　'-' )ノദ്ദി)`-' )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_530",
+      "text": "ദ്ദി   -᷄ ᴗ -᷅   )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_531",
+      "text": "ദ്ദി(☆⸝⸝•̀ᴥ•́⸝⸝)",
+      "tags": [
+        "blush",
+        "confident",
+        "like",
+        "praise",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_532",
+      "text": "ദി(☆⸝⸝ᵔ‿ᵔ⸝⸝)",
+      "tags": [
+        "blush",
+        "confident",
+        "like",
+        "praise",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_533",
+      "text": "ദ്ദി˶ｰ̀֊ｰ́ )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_534",
+      "text": "ჱ̒⸝⸝•̀֊•́⸝⸝)",
+      "tags": [
+        "blush",
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_535",
+      "text": "ჱ̒⸝⸝•̀֊•́⸝⸝) ̖́–",
+      "tags": [
+        "blush",
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_536",
+      "text": "(｡•̀㉨-)و ✧",
+      "tags": [
+        "confident",
+        "like",
+        "praise",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_537",
+      "text": "( •̀ω•́ )و✧",
+      "tags": [
+        "confident",
+        "like",
+        "praise",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_538",
+      "text": "( ‘ω’ و(و“♪",
+      "tags": [
+        "confident",
+        "like",
+        "music",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_539",
+      "text": "(    ¨̮ )و✧",
+      "tags": [
+        "confident",
+        "like",
+        "praise",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_540",
+      "text": "(๑•̀ – •́)و",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_541",
+      "text": "(*˙︶˙*)و",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_542",
+      "text": "|ω･)و✧",
+      "tags": [
+        "confident",
+        "like",
+        "praise",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_543",
+      "text": "(  ˘ω˘ )و ̑̑",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_544",
+      "text": "(๑˘ω˘ )و “",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_545",
+      "text": "( ¯ᒡ̱¯ )و ̑̑",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_546",
+      "text": "(っ ॑꒳˘)b",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_547",
+      "text": "(๑˙³˙)و",
+      "tags": [
+        "confident",
+        "kiss",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_548",
+      "text": "(⁎•罒‹⁎)ƅ̋",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_549",
+      "text": "( °̀ᗝ°́)و.*･ﾟ✧",
+      "tags": [
+        "confident",
+        "like",
+        "praise",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_550",
+      "text": "( ³з³)و",
+      "tags": [
+        "confident",
+        "kiss",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_551",
+      "text": "|•̅ᴥ•̅)و",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_552",
+      "text": "ദ്ദി( ֊ ̫ ֊ )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_553",
+      "text": "ദ്ദിᐢ･֊･ᐢ₎",
+      "tags": [
+        "animal",
+        "confident",
+        "like",
+        "praise",
+        "rabbit"
+      ]
+    },
+    {
+      "id": "confident_554",
+      "text": "ദി(⎚_⎚ )",
+      "tags": [
+        "confident",
+        "like",
+        "praise"
+      ]
+    },
+    {
+      "id": "confident_555",
+      "text": "ദ്ദി ˉ͈̀ﻌˉ͈́ ა✧",
+      "tags": [
+        "animal",
+        "confident",
+        "dog",
+        "like",
+        "praise",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_556",
+      "text": "( ͡° ͜ ͜ʖ ͡°)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_557",
+      "text": "( ͡° ل͜ ͡°)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_558",
+      "text": "( ͡°〓 ͡°)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_559",
+      "text": "( ͠° ͟ʖ ͠°)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_560",
+      "text": "( ͠° ͟ ͜ʖ ͡°)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_561",
+      "text": "( ͠° ͟ ͜ʖ ͡ ͠°)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_562",
+      "text": "(͡• ͜໒ ͡• )",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_563",
+      "text": "ᕦ( ͡° ͜ʖ ͡°)ᕤ",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_564",
+      "text": "(˵ ͡o ͜ʖ ͡o˵)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_565",
+      "text": "( ͡° ᴥ ͡°)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_566",
+      "text": "( ͡° ͜ʖ ͡ – ✧)",
+      "tags": [
+        "confident",
+        "lenny-face",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_567",
+      "text": "( ͡͡° ͜ ʖ ͡ °)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_568",
+      "text": "( ͡°Ɛ ͡°)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_569",
+      "text": "( ͡°з ͡°)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_570",
+      "text": "( ͡°⊖ ͡°)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_571",
+      "text": "(☭ ͜ʖ ☭)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_572",
+      "text": "(ᴗ ͜ʖ ᴗ)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_573",
+      "text": "(⟃ ͜ʖ ⟄)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_574",
+      "text": "( ͡° ͜ʖ ͡°)>⌐■-■",
+      "tags": [
+        "confident",
+        "lenny-face",
+        "sunglasses"
+      ]
+    },
+    {
+      "id": "confident_575",
+      "text": "( ͡⌐■ ͜ʖ ͡-■)",
+      "tags": [
+        "confident",
+        "lenny-face",
+        "sunglasses"
+      ]
+    },
+    {
+      "id": "confident_576",
+      "text": "(͠≖ ͜ʖ͠≖)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_577",
+      "text": "( ͡☉ ͜ʖ ͡☉)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_578",
+      "text": "( ͡° ͜V ͡°)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_579",
+      "text": "( ͡° ͜ ͡°)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_580",
+      "text": "ʕ ͡° ʖ̯ ͡°ʔ",
+      "tags": [
+        "animal",
+        "bear",
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_581",
+      "text": "( ͡◉ ͜ʖ ͡◉)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_582",
+      "text": "( ͡°⁄ ⁄ ͜⁄ ⁄ʖ⁄ ⁄ ͡°)",
+      "tags": [
+        "blush",
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_583",
+      "text": "( ͡☉⁄ ⁄ ͜⁄ ͜ʖ̫⁄ ⁄ ͡☉)",
+      "tags": [
+        "blush",
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_584",
+      "text": "\\( ͡° ͜/// ͡°)/",
+      "tags": [
+        "blush",
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_585",
+      "text": "(´༎ຶ ͜ʖ ༎ຶ `)♡",
+      "tags": [
+        "confident",
+        "crying",
+        "lenny-face",
+        "love"
+      ]
+    },
+    {
+      "id": "confident_586",
+      "text": "ヽ༼ ͠ ͡° ͜ʖ ͡° ༽ﾉ",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_587",
+      "text": "ヽ༼ ͠° ͟ ͜ʖ ͡° ༽ﾉ",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_588",
+      "text": "ヽ༼ ͡☉ ͜ʖ ͡☉ ༽ﾉ",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_589",
+      "text": "乁( ⏒ ͜ʖ ⏒ )ㄏ",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_590",
+      "text": "( ͡⚆ ͜ʖ ͡⚆)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_591",
+      "text": "( ͝סּ ͜ʖ͡סּ)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_592",
+      "text": "( ͡ºั ͜つ ͡ºั)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_593",
+      "text": "( ͡° ͜ ͜つ ͡° )",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_594",
+      "text": "( ͡° 𐭃 ͡° )",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_595",
+      "text": "( ͡~ ͜ 𐭃 ͡~)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_596",
+      "text": "( ͡° ͜ʖ ͡°)━☆ﾟ.*･｡ﾟ",
+      "tags": [
+        "confident",
+        "lenny-face",
+        "magic",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_597",
+      "text": "︵‿︵(´ ͡༎ຶ ͜ʖ ͡༎ຶ `)︵‿︵",
+      "tags": [
+        "confident",
+        "crying",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_598",
+      "text": "凸( ͡° ͜ʖ ͡°)",
+      "tags": [
+        "confident",
+        "lenny-face",
+        "middle-finger"
+      ]
+    },
+    {
+      "id": "confident_599",
+      "text": "( ͡° ͜ʖ ͡°)╭∩╮",
+      "tags": [
+        "confident",
+        "lenny-face",
+        "middle-finger"
+      ]
+    },
+    {
+      "id": "confident_600",
+      "text": "(ง ͡° ͜ʖ ͡°)ง",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_601",
+      "text": "ᕙ( ͡° ͜ʖ ͡°)ᕗ",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_602",
+      "text": "ლ( ͡° ͜ʖ ͡°ლ)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_603",
+      "text": "★⌒ヽ( ͡° ε ͡°)",
+      "tags": [
+        "confident",
+        "lenny-face",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_604",
+      "text": "( ͡° ▽ ͡°)爻( ͡° ل͜ ͡° ☆)",
+      "tags": [
+        "confident",
+        "lenny-face",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_605",
+      "text": "( ✧≖ ͜ʖ≖)",
+      "tags": [
+        "confident",
+        "lenny-face",
+        "star"
+      ]
+    },
+    {
+      "id": "confident_606",
+      "text": "( ͡~ ͜ʖ ͡~)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_607",
+      "text": "( ͡°╭͜ʖ╮ ͡°)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_608",
+      "text": "( ͡ ͡° ͜つ ͡͡° )",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_609",
+      "text": "¯\\_( ͡° ͜ʖ ͡°)_/¯",
+      "tags": [
+        "confident",
+        "lenny-face",
+        "shrug"
+      ]
+    },
+    {
+      "id": "confident_610",
+      "text": "( ͡°( ͡° ͜ʖ( ͡° ͜ʖ ͡°)ʖ ͡°) ͡°)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_611",
+      "text": "(ꖘ ͜つꖘ)",
+      "tags": [
+        "confident",
+        "lenny-face"
+      ]
+    },
+    {
+      "id": "confident_612",
+      "text": "ᕦ( ͡͡~͜ʖ ͡° )ᕤ",
+      "tags": [
+        "confident",
+        "lenny-face"
       ]
     }
   ]

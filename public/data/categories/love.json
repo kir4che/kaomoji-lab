@@ -5,7 +5,7 @@
     "zh-tw": "愛心"
   },
   "preview": "(♥д♥)",
-  "lastUpdated": "2026-07-17",
+  "lastUpdated": "2026-12-20",
   "items": [
     {
       "id": "love_001",
@@ -35,6 +35,7 @@
       "id": "love_043",
       "text": "( ˘ ³˘)♥",
       "tags": [
+        "kiss",
         "love",
         "pouting"
       ]
@@ -229,8 +230,9 @@
       "text": "(๑╹ڡ╹)╭ ～ ♡",
       "tags": [
         "cute",
+        "lick",
         "love",
-        "舔"
+        "tongue-out"
       ]
     },
     {
@@ -239,6 +241,7 @@
       "tags": [
         "happy",
         "love",
+        "ribbon",
         "sparkle",
         "thrilled"
       ]
@@ -312,8 +315,9 @@
       "text": "( ๑ ❛ ڡ ❛ ๑ )❤",
       "tags": [
         "cute",
+        "lick",
         "love",
-        "舔"
+        "tongue-out"
       ]
     },
     {
@@ -338,6 +342,7 @@
       "id": "love_156",
       "text": "♡(｡￫ˇ艸￩)",
       "tags": [
+        "giggle",
         "love",
         "shy"
       ]
@@ -365,9 +370,9 @@
       "id": "love_166",
       "text": "(ღ˘⌣˘ღ)",
       "tags": [
+        "action",
         "happiness",
         "happy",
-        "action",
         "holding",
         "love"
       ]
@@ -406,6 +411,7 @@
       "text": "( ˘ ³˘)❤",
       "tags": [
         "closed-eyes",
+        "kiss",
         "love",
         "pouting"
       ]
@@ -573,7 +579,7 @@
       "id": "love_210",
       "text": "(🌸˙˘˙)♡(˙˘˙🌸)",
       "tags": [
-        "displeased",
+        "cute",
         "flower",
         "group",
         "love"
@@ -589,7 +595,7 @@
     },
     {
       "id": "love_226",
-      "text": "(🫰🏻‪'-' )",
+      "text": "(🫰🏻'-' )",
       "tags": [
         "grateful",
         "love",
@@ -634,7 +640,7 @@
     },
     {
       "id": "love_233",
-      "text": "( *´ ‪ཫ)♡",
+      "text": "( *´ ཫ)♡",
       "tags": [
         "love"
       ]
@@ -778,6 +784,7 @@
       "id": "love_276",
       "text": "( *¯ ³¯*)♡ㄘゅ",
       "tags": [
+        "kiss",
         "love",
         "pouting"
       ]
@@ -801,6 +808,7 @@
         "cute",
         "love",
         "neutral",
+        "ribbon",
         "shy"
       ]
     },
@@ -857,6 +865,7 @@
       "id": "love_300",
       "text": "(♡˙³˙)ᴅᴀɪsᴜᴋɪ♡",
       "tags": [
+        "kiss",
         "love",
         "pouting",
         "text"
@@ -867,7 +876,8 @@
       "text": "₍ᐢ⑅- ω- ⑅ᐢ₎ദ⸒⸒すき♡",
       "tags": [
         "cute",
-        "love"
+        "love",
+        "ribbon"
       ]
     },
     {
@@ -882,7 +892,7 @@
     },
     {
       "id": "love_309",
-      "text": "ღ(๑╯◡╰๑ღ",
+      "text": "ღ(๑╯◡╰๑)ღ",
       "tags": [
         "hug",
         "love"
@@ -916,12 +926,12 @@
       ]
     },
     {
+      "id": "love_319",
       "text": "(̨̡ ¨̮ )̧̢(̨̡ ¨̮ )̧̢↬❥",
       "tags": [
         "love",
         "smile"
-      ],
-      "id": "love_319"
+      ]
     },
     {
       "id": "love_321",
@@ -934,10 +944,11 @@
     },
     {
       "id": "love_322",
-      "text": "⁽⁽ପ( •ु﹃ •ु)​.⑅*♡",
+      "text": "⁽⁽ପ( •ु﹃ •ु).⑅*♡",
       "tags": [
         "drooling",
         "love",
+        "ribbon",
         "wings"
       ]
     },
@@ -1128,6 +1139,7 @@
       "text": "ς₍ᵔ⸝⸝ơ ·̫ ơᵔ₎🩵₍ᵔ› ·̫ ‹⸝⸝ᵔ₎੭",
       "tags": [
         "animal",
+        "blush",
         "cute",
         "group",
         "love",
@@ -1139,6 +1151,7 @@
       "text": "(๑✧ ³✧) ♥ (⌐■_■)",
       "tags": [
         "group",
+        "kiss",
         "love",
         "pouting",
         "sparkle",
@@ -1163,6 +1176,7 @@
       "tags": [
         "group",
         "happy",
+        "kiss",
         "love",
         "pouting",
         "smile",
@@ -1214,245 +1228,6001 @@
       "id": "love_353",
       "text": "♡(*>ω<)ω<*)♡",
       "tags": [
-        "love",
-        "cute"
+        "cute",
+        "love"
       ]
     },
     {
       "id": "love_354",
       "text": "(๑>ᴗ<)ω・๑)♡",
       "tags": [
-        "love",
-        "cute"
+        "cute",
+        "love"
       ]
     },
     {
       "id": "love_355",
       "text": "♡(´｡•ω(•ω•｡`)♡",
       "tags": [
-        "love",
-        "cute"
+        "cute",
+        "love"
       ]
     },
     {
       "id": "love_356",
       "text": "❤(*>ω<)ω<*)ｷﾞｭ～ｯ❤",
       "tags": [
+        "action",
         "hug",
-        "love",
-        "action"
+        "love"
       ]
     },
     {
       "id": "love_357",
       "text": "♡(๑´>᎑<)>᎑<`๑)ぎゅ〜♡",
       "tags": [
-        "love",
-        "cute"
+        "cute",
+        "love"
       ]
     },
     {
       "id": "love_358",
       "text": "(´｡-ω(-ω-｡`)♡",
       "tags": [
-        "love",
-        "cute"
+        "cute",
+        "love"
       ]
     },
     {
       "id": "love_359",
       "text": "♡(๑´>᎑<)>᎑<`๑)ぎゅ〜💗",
       "tags": [
-        "love",
-        "cute"
+        "cute",
+        "love"
       ]
     },
     {
       "id": "love_360",
       "text": "♡(੭❛▿❛(❛▿❛ॢ๑)♡",
       "tags": [
-        "love",
-        "cute"
+        "cute",
+        "love"
       ]
     },
     {
       "id": "love_362",
       "text": "♡(๑´>᎑<)>᎑<`๑)ぎゅ〜❤",
       "tags": [
-        "love",
-        "cute"
+        "cute",
+        "love"
       ]
     },
     {
       "id": "love_363",
       "text": "❤️(*´>ω<))ω`๑)❤️",
       "tags": [
-        "love",
-        "cute"
+        "cute",
+        "love"
       ]
     },
     {
       "id": "love_364",
       "text": "♡((੭˃̶͈ ⁻̫ (ᵕ ˂̶͈ ))ｷﾞｭ♡",
       "tags": [
-        "love",
         "action",
-        "cute"
+        "cute",
+        "love"
       ]
     },
     {
       "id": "love_365",
       "text": "♡(๑´>᎑<)>᎑<`๑)",
       "tags": [
-        "love",
-        "cute"
+        "cute",
+        "love"
       ]
     },
     {
       "id": "love_366",
       "text": "*:(♡˘͈ ᵕ˘͈)(˘͈ᵕ ˘͈♡):*",
       "tags": [
-        "love",
-        "cute"
+        "cute",
+        "love"
       ]
     },
     {
       "id": "love_367",
       "text": "♡((´｡•ω(•ω•｡`)‥ぎゅ💚❤",
       "tags": [
-        "love",
+        "action",
         "hug",
-        "action"
+        "love"
       ]
     },
     {
       "id": "love_368",
       "text": "❤(〃˘˘(˘˘〃)❤",
       "tags": [
-        "love",
-        "cute"
+        "blush",
+        "cute",
+        "love"
       ]
     },
     {
       "id": "love_369",
       "text": "ぎゅぅ♡(๑>ᴗ<)ω • ๑)♡",
       "tags": [
+        "cute",
         "hug",
-        "love",
-        "cute"
+        "love"
       ]
     },
     {
       "id": "love_370",
       "text": "♡ｽｷｽｷ♡(ﾉ>∀<)ﾉ♡ฅ(>ω<*ฅ)♡",
       "tags": [
-        "love",
-        "cute"
+        "cute",
+        "love"
       ]
     },
     {
       "id": "love_371",
       "text": "💖(๑>ᴗ<)ᴗ<๑)ぎゅ〜💖",
       "tags": [
+        "action",
         "hug",
-        "love",
-        "action"
+        "love"
       ]
     },
     {
       "id": "love_373",
       "text": "♡(˃͈ ˂͈ )",
       "tags": [
-        "love",
-        "happy"
+        "happy",
+        "love"
       ]
     },
     {
       "id": "love_374",
       "text": "꒰♡˃̶̤́ ꒳ ˂̶̤̀ ꒱",
       "tags": [
-        "love",
-        "cute"
+        "cute",
+        "love"
       ]
     },
     {
       "id": "love_375",
       "text": "(❛ᴗ❛(❛ᴗ❛♡",
       "tags": [
-        "love",
-        "happy"
+        "happy",
+        "love"
       ]
     },
     {
       "id": "love_376",
       "text": "(｡♥‿♥｡)",
       "tags": [
-        "love",
-        "cute"
+        "cute",
+        "love"
       ]
     },
     {
       "id": "love_377",
       "text": "(♡╹ω╹♡)",
       "tags": [
-        "love",
-        "cute"
+        "cute",
+        "love"
       ]
     },
     {
       "id": "love_378",
       "text": "ヾ( 〃∇〃)ﾂ ♡",
       "tags": [
-        "love",
-        "cute"
+        "blush",
+        "cute",
+        "love"
       ]
     },
     {
       "id": "love_379",
       "text": "(⸝⸝⸝♡∀♡)━━━♡",
       "tags": [
-        "love",
-        "cute"
+        "blush",
+        "cute",
+        "love"
       ]
     },
     {
       "id": "love_380",
       "text": "(♥ω♥*)",
       "tags": [
-        "love",
-        "cute"
+        "cute",
+        "love"
       ]
     },
     {
       "id": "love_381",
       "text": "( •ॢ◡-ॢ)",
       "tags": [
-        "love",
-        "cute"
+        "cute",
+        "love"
       ]
     },
     {
       "id": "love_382",
       "text": "（*’ч’人）♥*",
       "tags": [
-        "love",
-        "eating"
+        "eating",
+        "love"
       ]
     },
     {
       "id": "love_383",
       "text": "(♡(｡￫ˇ艸￩))",
       "tags": [
-        "love",
-        "cute"
+        "cute",
+        "giggle",
+        "love"
       ]
     },
     {
       "id": "love_384",
       "text": "(♥ˊ艸ˋ♥)♬*",
       "tags": [
+        "giggle",
         "love",
         "music"
+      ]
+    },
+    {
+      "id": "love_385",
+      "text": "꒰ྀི՞ ܸ.ˬ.ܸ՞꒱ྀི♡",
+      "tags": [
+        "cute",
+        "love",
+        "rabbit"
+      ]
+    },
+    {
+      "id": "love_386",
+      "text": "( ᐡ⸝⸝ · ̫ · ⸝⸝ᐡ )♥",
+      "tags": [
+        "blush",
+        "cute",
+        "love"
+      ]
+    },
+    {
+      "id": "love_387",
+      "text": "( ˘͈ ᵕ ˘͈♡)",
+      "tags": [
+        "cute",
+        "happiness",
+        "love"
+      ]
+    },
+    {
+      "id": "love_388",
+      "text": "( ˘ ³˘)♥ 𐙚",
+      "tags": [
+        "cute",
+        "kiss",
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "love_389",
+      "text": "🍮 ( ˘ ³˘)♥",
+      "tags": [
+        "cute",
+        "eating",
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_390",
+      "text": "♡ (ʘ ꒳ ʘ✿)",
+      "tags": [
+        "big-eyes",
+        "cute",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_391",
+      "text": "♡(㋭ ਊ ㋲)♡",
+      "tags": [
+        "love",
+        "mock"
+      ]
+    },
+    {
+      "id": "love_392",
+      "text": "♡(◕ᗜ◕✿)",
+      "tags": [
+        "big-eyes",
+        "flower",
+        "happy",
+        "love"
+      ]
+    },
+    {
+      "id": "love_393",
+      "text": "(•‾⌣‾•)و ̑̑♡",
+      "tags": [
+        "closed-eyes",
+        "love",
+        "smile"
+      ]
+    },
+    {
+      "id": "love_394",
+      "text": "ෆ.･ﾟ✌( ᐢ⸝⸝ɞ̴̶̷ ̫ ɞ̴̶̷⸝⸝ᐢ ✌)໒꒱",
+      "tags": [
+        "angel",
+        "blush",
+        "innocent",
+        "love",
+        "peace-sign",
+        "rabbit",
+        "shy",
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_395",
+      "text": "<3",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_396",
+      "text": ":* <3",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_397",
+      "text": ":-* <3",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_398",
+      "text": "😉 <3",
+      "tags": [
+        "love",
+        "wink"
+      ]
+    },
+    {
+      "id": "love_399",
+      "text": "😀 <3",
+      "tags": [
+        "happy",
+        "love"
+      ]
+    },
+    {
+      "id": "love_400",
+      "text": "😛 <3",
+      "tags": [
+        "love",
+        "tongue-out"
+      ]
+    },
+    {
+      "id": "love_401",
+      "text": "😎 <3",
+      "tags": [
+        "cool",
+        "love"
+      ]
+    },
+    {
+      "id": "love_402",
+      "text": "😮 <3",
+      "tags": [
+        "love",
+        "surprised"
+      ]
+    },
+    {
+      "id": "love_403",
+      "text": "( ˘ ³˘)ԅ(≖◡≖ԅ)",
+      "tags": [
+        "grab",
+        "kiss",
+        "love",
+        "naughty"
+      ]
+    },
+    {
+      "id": "love_404",
+      "text": "( ´͈ ॢꇴ `͈ॢ)･*♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_405",
+      "text": "( ´͈ ᵕ `͈ )◞♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_406",
+      "text": "( ˃᷄˶˶̫˶˂᷅ ) 💗",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_407",
+      "text": "( ˆ͈̑꒳ˆ͈̑ )੭♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_408",
+      "text": "( ˘͈ ᵕ ˘͈♡)˚๐*˟ ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_409",
+      "text": "( ˘▽˘)っ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_410",
+      "text": "( ˙◁˙ 👐)",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_411",
+      "text": "( ˶'ᵕ'🫶)💕",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_412",
+      "text": "( σ̴̶̷̤ .̫ σ̴̶̷̤ )♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_413",
+      "text": "( ๑ ᴖ ᴈ ᴖ)ᴖ ᴑ ᴖ๑)ෆ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_414",
+      "text": "( ᴗ͈ˬᴗ͈)ഒ♡(੭´͈ ᐜ `͈)੭",
+      "tags": [
+        "bowing",
+        "love"
+      ]
+    },
+    {
+      "id": "love_415",
+      "text": "( •͈ᴗ-)ᓂ-ෆ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_416",
+      "text": "( ⸍ɞ̴̶̷ ·̫ ɞ̴̶̷⸌ )♡",
+      "tags": [
+        "love",
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_417",
+      "text": "( ⸝⸝⸝ᵔᵔ⸝⸝⸝  ) ♡",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_418",
+      "text": "( ＾◡＾)っ ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_419",
+      "text": "(*´ ˘ `*).｡oO ( ♡ )",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_420",
+      "text": "(*Ü*)ﻌﻌﻌ♥",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_421",
+      "text": "(*ˊᵕˋ*)੭ ੈ❤",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_422",
+      "text": "(*ˊᵕˋ)o💐o",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_423",
+      "text": "(*˘︶˘人)♡*｡+",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_424",
+      "text": "(*˙˘˙)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_425",
+      "text": "(,,> <,,)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_426",
+      "text": "(,,• ֊ •,,)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_427",
+      "text": "(/ ᵒ̴̵̶̷౩ᵒ̴̵̶̷ )/ ᵏᴵˢઽ ❤⃛",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_428",
+      "text": "(o´〰`o)♡*✲ﾟ*｡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_429",
+      "text": "( ˘ ³˘(◡‿◡˶)",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_430",
+      "text": "(°◡°♡).:｡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_431",
+      "text": "(´>∀<｀)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_432",
+      "text": "(´ᴗ ·̫ ᴗ`)💭💕",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_433",
+      "text": "(´•᎑•`)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_434",
+      "text": "(ˊσ̴̶̷̤⌄σ̴̶̷̤ˋ)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_435",
+      "text": "(˵ •ᴗ• ˵)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_436",
+      "text": "(̂⁰̴̶̷ꇵ͒ॢ ⁰̴̶̷ૢෆ)̂⋆̥*̥̥⋆̥",
+      "tags": [
+        "love",
+        "star"
+      ]
+    },
+    {
+      "id": "love_437",
+      "text": "(੭ ᵔ³ᵔ)੭",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_438",
+      "text": "(ෆ`꒳´ෆ)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_439",
+      "text": "(๑ Ỡ ◡͐ Ỡ๑)ﾉ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_440",
+      "text": "(๑^᎑^๑)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_441",
+      "text": "(๑´>᎑<)~♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_442",
+      "text": "(๑˃̵ᴗ˂̵๑)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_443",
+      "text": "(๑˘ ³˘)ᰍᩚ",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_444",
+      "text": "(๑॔˃̶ॢ◟◞ ˂̶ॢ๑॓)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_445",
+      "text": "(๑•  ̫•๑)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_446",
+      "text": "(๑′ᴗ‵๑)Ｉ Lᵒᵛᵉᵧₒᵤ♥",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_447",
+      "text": "(๑♡ᴗ♡๑)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_448",
+      "text": "(๓´˘`๓)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_449",
+      "text": "(ლ˘╰╯˘).｡.:*♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_450",
+      "text": "(ღˇᴗˇ)｡o♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_451",
+      "text": "(ღˇ◡ˇ)♥ℒᵒᵛᵉᵧₒᵤ♥",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_452",
+      "text": "(◕ᴗ̵◕)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_453",
+      "text": "(◜⤙◝)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_454",
+      "text": "(◞♥ꈍ∇ꈍ)◞♥",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_455",
+      "text": "(◦˘ З(◦’ںˉ◦)cнϋ♡",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_456",
+      "text": "(♡ ᐛ )人( ᐛ ♡)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_457",
+      "text": "(♡̷̷̷ ⸝⸝• ̫•⸝⸝)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_458",
+      "text": "(❃•̤ॢᗜ•̤ॢ)✲*｡♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_459",
+      "text": "(⸝⸝ᴗ͈   ̫ ᴗ͈⸝⸝) ♡‧₊ ˚",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_460",
+      "text": "(⸝⸝ᵒ̴̶̷ ·̫ ᵒ̴̶̷⸝⸝) ♡",
+      "tags": [
+        "blush",
+        "love",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "love_461",
+      "text": "(〃´`〃)❤️",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_462",
+      "text": "(ㅅ´ ˘ `)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_463",
+      "text": "(灬˘╰╯˘灬)♥｡･ﾟ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_464",
+      "text": "(ꈍᴗꈍ)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_465",
+      "text": "(👍🏻  ˃ ᴗ ˂ )👍🏻",
+      "tags": [
+        "flower",
+        "like",
+        "love",
+        "music"
+      ]
+    },
+    {
+      "id": "love_466",
+      "text": "(﹡ˆ﹀ˆ﹡)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_467",
+      "text": "(｡’▽’｡)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_468",
+      "text": "(｡•ᴗ•｡)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_469",
+      "text": "(ﾉ*>∀<)ﾉ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_470",
+      "text": "(ﾉ≧ڡ≦)💕",
+      "tags": [
+        "flower",
+        "love",
+        "tongue-out"
+      ]
+    },
+    {
+      "id": "love_471",
+      "text": "*(๑ºั╰╯ºั๑)๛♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_472",
+      "text": "*.☆⸜(⑉˙ᗜ˙⑉)⸝♡.*",
+      "tags": [
+        "love",
+        "star"
+      ]
+    },
+    {
+      "id": "love_473",
+      "text": "*:✧˖(🍀˘͈ ᵕ˘͈)(˘͈ᵕ ˘͈.ෆ)✧˖°:",
+      "tags": [
+        "flower",
+        "love",
+        "music",
+        "star"
+      ]
+    },
+    {
+      "id": "love_474",
+      "text": "- ̗̀ෆ(˶'ᵕ'˶)ෆ  ̖́-",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_475",
+      "text": "-ˋˏ * ٩( ◡̉̈ )۶ * ♡ ˎˊ-",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_476",
+      "text": ".｡o♡( ⸝⸝･໐･⸝⸝ )",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_477",
+      "text": "\\(^ヮ^)/♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_478",
+      "text": "^ ̳ᴗ ̫ ᴗ ̳^ꕀෆ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_479",
+      "text": "ʚ(*´꒳`*)ɞ .｡✧･ﾟ:* ~♡",
+      "tags": [
+        "love",
+        "star",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_480",
+      "text": "ʚ(•·̫•)ɞ♡",
+      "tags": [
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_481",
+      "text": "ʚ♡⃛ɞ(ू•ᴗ•ू❁)",
+      "tags": [
+        "flower",
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_482",
+      "text": "ʸ(➜◡ु⚈᷉)♡⃛",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_483",
+      "text": "ˆ̑՝̮ˆ̑❤︎",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_484",
+      "text": "ˉ̞̭̭̩(ૃˊ͕◡ु꒩ͩ ृ)❤",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_485",
+      "text": "˖˚˳⌖ ଘ(⸝⸝ᴗ͈   ̫ ᴗ͈⸝⸝)ॢ* ੈ ♡‧₊ ˚",
+      "tags": [
+        "blush",
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_486",
+      "text": "˚ ༘♡ ⋆｡˚◕⩊◕˚ ༘♡ ⋆｡˚",
+      "tags": [
+        "love",
+        "star"
+      ]
+    },
+    {
+      "id": "love_487",
+      "text": "˚‧*♡ॢ˃̶̤̀◡˂̶̤́♡ॢ*‧˚",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_488",
+      "text": "˪৹⌵ೕෆ⃛(˃͈ દ ˂͈ )",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_489",
+      "text": "ٜ ྀི ͚ɞ̴̶̷ ·̮ ɞ̴̶̷ ͚ ྀིᡘ݂❤︎",
+      "tags": [
+        "love",
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_490",
+      "text": "٩(๑ơ∀ơ)۶♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_491",
+      "text": "٩(๑♡ڡ♡ ๑)۶",
+      "tags": [
+        "love",
+        "tongue-out"
+      ]
+    },
+    {
+      "id": "love_492",
+      "text": "٩(๑❛ᴗ❛๑)۶♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_493",
+      "text": "٩꒰ಂ❛ ▿❛ಂ꒱۶♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_494",
+      "text": "ઈ(◕ั◡◕ั)*ﾟ*♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_495",
+      "text": "ଘ꒰ ◠  ̫◠꒱◞♡ͥ ♡ͦ ♡ͮ ♡ͤ*.+゜",
+      "tags": [
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_496",
+      "text": "ପ(๑•ᴗ•๑)ଓ ♡ ᖭི(ˊᗜˋ*)ᖫྀ",
+      "tags": [
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_497",
+      "text": "୧⃛(๑⃙⃘◡̈๑⃙⃘)୨⃛♥",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_498",
+      "text": "ദ്ദി >᎑< )♥",
+      "tags": [
+        "like",
+        "love"
+      ]
+    },
+    {
+      "id": "love_499",
+      "text": "ෆ˃̵͈̑.˂̵͈̑ෆ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_500",
+      "text": "ෆ⃛(ට◡ට⁎)ფ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_501",
+      "text": "ෆ⸒⸒⸜( ˶'ᵕ'˶)⸝",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_502",
+      "text": "໒꒰ྀི∩˃ ᵕ ˂∩꒱ྀི১ ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_503",
+      "text": "ღ꒡ ᴈ꒡)♡⃛(꒡ε ꒡ღ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_504",
+      "text": "ᡗྀིɞ̴̶̷ ܁̫ ɞ̴̶̷ ྀི੭֯♡݂",
+      "tags": [
+        "love",
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_505",
+      "text": "ᥬ😃᭄",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_506",
+      "text": "⁽ ’ 🝦 ’ ⁾",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_507",
+      "text": "₍ᵔ.ˬ.ᵔ₎♡̷̷ꪳ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_508",
+      "text": "⋅✱ ࣪₊ (U ･ꎴ･) ❤︎ ( •͙ꄃ̑•͙ຄ̏) ⋅✱ ࣪₊",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_509",
+      "text": "⌁ : ଘ๑´ ³`)ﾉ ⊹",
+      "tags": [
+        "kiss",
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_510",
+      "text": "⌵̈⃝*₊˚‧ ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_511",
+      "text": "Ⓜɨ ʂ ʂ Ⓨσư❤ (◡ε◡ฺ❤)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_512",
+      "text": "◌⑅⃝*॰ॱᒄᵒᵏⁱ(꜆˘͈ෆ˘͈꜀)ᒄᵒᵏⁱ◌⑅⃝*॰ॱ",
+      "tags": [
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "love_513",
+      "text": "♡ ~ (๑⬮⩊⬮ )",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_514",
+      "text": "♡ ٩(❛ัᴗ❛ั ๑)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_515",
+      "text": "♡ ᖭི(ˊᗜˋ*)ᖫྀ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_516",
+      "text": "♡( ૢ⁼̴̤̆ ꇴ ⁼̴̤̆ ૢ)~ෆ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_517",
+      "text": "♡(*´ ˘ `*)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_518",
+      "text": "♡(˃͈ દ ˂͈ ༶ )♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_519",
+      "text": "♡(͒ ᴖ ·̫ ᴖ⸝⸝ )͒♪",
+      "tags": [
+        "blush",
+        "love",
+        "music"
+      ]
+    },
+    {
+      "id": "love_520",
+      "text": "♡~(>᎑<`๑)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_521",
+      "text": "♡´･ᴗ･`♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_522",
+      "text": "♡˖(⁎ᐙॢ*)ॢ(*ॢᐕॢ⁎)♡॰ॱ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_523",
+      "text": "♡ᜊ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_524",
+      "text": "♡⑅⃝◌꒰ ˘̤ з꒰ ˃̶̤⌄˂̶̤ ` ू꒱◌⑅⃝♡",
+      "tags": [
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "love_525",
+      "text": "♡〜٩( ˃▿˂ )۶〜♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_526",
+      "text": "♡〜٩( ╹▿╹ )۶〜♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_527",
+      "text": "♥(〃´૩`〃)♥",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_528",
+      "text": "♥~(˙Ⱉᑉ)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_529",
+      "text": "♥ᴗ♥",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_530",
+      "text": "❣‧✩͓̊(ᵕ̴̤‧̮ ॣᵕ̴̤∗)ɞ₎₎☽˟",
+      "tags": [
+        "love",
+        "star",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_531",
+      "text": "❣⃛(❛ั◡˜๑)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_532",
+      "text": "❤*.(๓´͈ ˘ `͈๓).*❤",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_533",
+      "text": "❤*.(๓˚ ˘ ˚๓).*❤",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_534",
+      "text": "❤︎ ⌁•́ ᴗ •̀ ⌁ ❤︎",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_535",
+      "text": "❤︎⁄⁄꒰* ॢꈍ◡ꈍ ॢ꒱.*˚‧",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_536",
+      "text": "⸜( Ꙭ̮ )⸝ෆ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_537",
+      "text": "⸜(♡'ᗜ'♡)⸝",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_538",
+      "text": "⸝⸝( ˶'ᵕ'˶ )♡",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_539",
+      "text": "⸝⸝ʚ̴̶̷̆ˬʚ̴̶̷̆⸝⸝❤︎",
+      "tags": [
+        "blush",
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_540",
+      "text": "⸝⸝⸝⸝◟̆◞̆♡",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_541",
+      "text": "⺣̤̬♥",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_542",
+      "text": "꒰ෆ❛ั ु▿❛ั ु꒱",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_543",
+      "text": "꒰๑˃͈꒵˂͈๑꒱୭̥*ﾞ̥♡⃛ Ɛn꒻öႸ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_544",
+      "text": "꒰๑• ̫•๑꒱ ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_545",
+      "text": "꒰◍•̤ु௰•̤ु꒱* ∗◌+*♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_546",
+      "text": "꒰♡˃̶̤́ ॢ꒳ ॢ˂̶̤̀ ꒱·◌*.♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_547",
+      "text": "꒳ᵃ꒳ᵃ꒳ᵃ~(๑°ᗨૢ°๑)♡ӵᵉ੨ᑋ✧",
+      "tags": [
+        "love",
+        "star"
+      ]
+    },
+    {
+      "id": "love_548",
+      "text": "ꨄ︎⭒*.✩.*⭒.⋆｡⋆༶🎀( ु *´꒳`* ू )🎀｡⋆༶⋆˙⭒*.✩.*⭒ꨄ︎",
+      "tags": [
+        "flower",
+        "love",
+        "music",
+        "ribbon",
+        "star"
+      ]
+    },
+    {
+      "id": "love_549",
+      "text": "𐔌ᵔ ܸ>⩊<︎︎ ͡ 𐦯💮🩵",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_550",
+      "text": "(꜆꜄ ˃ ³ ˂)꜆꜄꜆",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_551",
+      "text": "( ˃̶͈ ̯ ̜ ˂̶͈ˊ ) ︠³",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_552",
+      "text": "◕`ε´◕",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_553",
+      "text": "(  -᷄ω-᷅ )💭",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_554",
+      "text": "( .  ̫.)♥(.ˬ. )",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_555",
+      "text": "( ˙灬˙ )♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_556",
+      "text": "( ˙👄˙ )",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_557",
+      "text": "( ˶˘ ³˘(⋆❛ ہ ❛⋆)!♡",
+      "tags": [
+        "kiss",
+        "love",
+        "star"
+      ]
+    },
+    {
+      "id": "love_558",
+      "text": "( ˶˙º˙˶ )୨♡♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_559",
+      "text": "( ͡σ̴̶̷̤. ͡σ̴̶̷̤)ෆ⃛",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_560",
+      "text": "( ᐡ• ˕ •ᐡ)⊃⌒︎︎💕︎💕",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_561",
+      "text": "( ⁰̤̑ ₀̑ ⁰̤̑ )...ෆ⃛",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_562",
+      "text": "( ♥˘ ³˘(˘︶˘♥).｡.:*",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_563",
+      "text": "( つ’-’)╮—̳͟͞͞♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_564",
+      "text": "( ꜆ . ̫ . ). ̫ . ꜀ )♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_565",
+      "text": "( 🕶 و(و",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_566",
+      "text": "(*˘ ³˘)cнϋ ♡",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_567",
+      "text": "(,,• •,,)♥",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_568",
+      "text": "(.› ₃ ‹.)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_569",
+      "text": "(=̴̶̷̤̄ ₃ =̴̶̷̤̄)♡(-᷅_-᷄)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_570",
+      "text": "(=🝦 ༝ 🝦=)",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_571",
+      "text": "( つ’-’)╮—̳͟͞͞♥",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_572",
+      "text": "(´ ε ` )♡",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_573",
+      "text": "(´,,•ω•,,)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_574",
+      "text": "(´,,•ω•,,｀)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_575",
+      "text": "(´,,•ᆺ(•ᆺ•,,`)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_576",
+      "text": "(´✪ω✪`)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_577",
+      "text": "(¸.•`♥´•.¸)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_578",
+      "text": "(ˆ◝ ·̫ ◜ˆ)˶ෆ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_579",
+      "text": "(ˊσ̴̶̷̤ ₋̮̑ σ̴̶̷̤ˋ)₊ෆ⃛⁺˚",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_580",
+      "text": "(͒ ˊ• ૢ·̫•ˋૢ)💖",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_581",
+      "text": "(͒⑅′࿉‵⑅)͒ෆ*",
+      "tags": [
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "love_582",
+      "text": "(՞ ܸ. .ܸ՞)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_583",
+      "text": "(՞•🐽•՞)",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_584",
+      "text": "(۶•౪•)۶♡٩(•౪•٩)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_585",
+      "text": "(੭ु ›ω‹ )੭ु⁾⁾♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_586",
+      "text": "(๑¯ ³¯๑)",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_587",
+      "text": "(๑´ლ`๑)ﾌﾌ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_588",
+      "text": "(๑′ڡ‵๑)۶४४yϋᵐᵐӵ♡॰⋆̥",
+      "tags": [
+        "love",
+        "star",
+        "tongue-out"
+      ]
+    },
+    {
+      "id": "love_589",
+      "text": "(ᐡ ̥_   ̫ _ ̥ᐡ)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_590",
+      "text": "(ᯫ᳐⎻⩊⎻ᯫ᳐)∘ᐤ⑅⃝　💤",
+      "tags": [
+        "flower",
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "love_591",
+      "text": "(ᴗ̤ .̮ ᴗ̤  )₎₎ᵗᑋᵃᐢᵏ ᵞᵒᵘෆ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_592",
+      "text": "(⁎⁍̴̀﹃ ⁍̴́⁎)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_593",
+      "text": "(⑅ᵒ̴̶̷᷄ωᵒ̴̶̷᷅⊞ོॢ)fෆr yෆu⋆*⋆✩",
+      "tags": [
+        "love",
+        "ribbon",
+        "sparkling-eyes",
+        "star"
+      ]
+    },
+    {
+      "id": "love_594",
+      "text": "(⑉• •⑉)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_595",
+      "text": "(◍•ڡ•◍)❤",
+      "tags": [
+        "love",
+        "tongue-out"
+      ]
+    },
+    {
+      "id": "love_596",
+      "text": "(●ᴗ,ᴗ)💤",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_597",
+      "text": "(◦′ᆺ‵◦) ♬° ✧❥✧¸.•*¨*✧♡✧ ℒℴѵℯ ✧♡✧*¨*•.❥",
+      "tags": [
+        "love",
+        "music",
+        "star"
+      ]
+    },
+    {
+      "id": "love_598",
+      "text": "(　³﹏³  ).｡o",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_599",
+      "text": "(ㅅ˙³˙)♡",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_600",
+      "text": "(𓊓₀𓊓)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_601",
+      "text": "(｡••｡)⸝ෆ⃛⸜(｡••｡)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_602",
+      "text": "(｡・‧̫・｡).*♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_603",
+      "text": "-ω(´•ω•｀)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_604",
+      "text": "°³°",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_605",
+      "text": "ψ(⃔ ๑⃙⃘ 'ω' ๑⃙⃘ )⃕↝♡︎ʾʾ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_606",
+      "text": "՞•🐽•՞",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_607",
+      "text": "՞•･•՞🐾",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_608",
+      "text": "٩( 🕶 )۶",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_609",
+      "text": "٩(๑> ₃ <)۶♥",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_610",
+      "text": "٩(๑• ₃ -๑)۶ ♥",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_611",
+      "text": "٩(๛ ˘ ³˘)۶♥",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_612",
+      "text": "٩(♥ ˘ ³˘)chu(*˘︶˘♥).｡.:*♡",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_613",
+      "text": "٩꒰ ˘ ³˘꒱۶ⒽⓤⒼ♥♡̷♡̷",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_614",
+      "text": "٩꒰๑• ̫•๑꒱۶♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_615",
+      "text": "ଘ(๑• ө•)۶ෆ",
+      "tags": [
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_616",
+      "text": "ෆ(ˇᵋ ˇෆೄ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_617",
+      "text": "ෆ⃛ෆ⃛ෆ⃛ ♡♡[τ̲̅н̲̅a̲̅и̲̅κ̲̅ ч̲̅o̲̅u̲̅]ᴗ͈ₒᴗ͈♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_618",
+      "text": "༼˵˃̶̀ɷ˂̶́˵༽ ෆ⃛",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_619",
+      "text": "ᵗʱᵃᵑᵏઽ ⠒̫⃝♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_620",
+      "text": "₍^˶･w･˶^₎ ❤️🔥ˊ˗",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_621",
+      "text": "₍˄·͈༝·͈˄*₎◞ ̑̑❤️くコ:≡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_622",
+      "text": "₍ᐡ ɞ̴̶̷  ̫ ᴗ̤ ᐡ₎ ᯤ ♡",
+      "tags": [
+        "love",
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_623",
+      "text": "⋆⁺₊⋆ ♡ ξമ ˕ മ｡Ҙ",
+      "tags": [
+        "love",
+        "star"
+      ]
+    },
+    {
+      "id": "love_624",
+      "text": "●'-'●)و♥",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_625",
+      "text": "♡( ˘ ³ ˘)ﾉ ~♡⁼³ ₌₃",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_626",
+      "text": "♡(*>ω<)ω<*)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_627",
+      "text": "♡˖꒰ᵕ༚ᵕ⑅꒱",
+      "tags": [
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "love_628",
+      "text": "♡ॢ ₍˄·͈ ‧̫ ·͈˄₎",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_629",
+      "text": "♡‧₊˚(✘﹏✘) ♡‧₊˚",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_630",
+      "text": "♡⋆ʚ(╹,╹)ɞ☆",
+      "tags": [
+        "love",
+        "star",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_631",
+      "text": "♡꜀(^. .^꜀  )꜆੭",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_632",
+      "text": "❛˓◞˂̵❤",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_633",
+      "text": "❣ฺ✍ฺ（◕ฺｖ◕ฺ）✌ฺ",
+      "tags": [
+        "love",
+        "peace-sign"
+      ]
+    },
+    {
+      "id": "love_634",
+      "text": "❣࿌ིྀ྇°˚࿅୧( ॑ധ ॑)୨࿅˳०࿌ིྀ྇",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_635",
+      "text": "❤⃛῍̻̩✧(´͈ ૢᐜ `͈ૢ)",
+      "tags": [
+        "love",
+        "star"
+      ]
+    },
+    {
+      "id": "love_636",
+      "text": "꒰ ੭ 𓏭ɞ̴̶̷ ₃ ɞ̴̶̷𓏭꒱੭ ⌯♡ྀི",
+      "tags": [
+        "love",
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_637",
+      "text": "꒰๑͒•௰•๑͒꒱ℒℴѵℯ❤",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_638",
+      "text": "꒰⑅°͈꒳°͈꒱･*♡♡♡",
+      "tags": [
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "love_639",
+      "text": "꒰♡ˊ͈ ु꒳ ूˋ͈꒱.⑅*♡",
+      "tags": [
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "love_640",
+      "text": "𖦹♥ᴥ♥𖦹",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_641",
+      "text": "( ˭̵̵̵̵͈́◡ु͂˭̵̵̵͈̀ )ˉ̞̭♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_642",
+      "text": "(ᐡ ̳ᴗ ̫ ᴗ ̳ᐡ)♡",
+      "tags": [
+        "cute",
+        "love",
+        "smile"
+      ]
+    },
+    {
+      "id": "love_643",
+      "text": "୨୧(๑o̴̶̷᷄﹏o̴̶̷᷄๑)",
+      "tags": [
+        "cute",
+        "love",
+        "ribbon",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "love_644",
+      "text": "꒰˶⑅•ᴗ•⑅ᐢ꒱ ♡",
+      "tags": [
+        "animal",
+        "cute",
+        "love",
+        "rabbit",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "love_645",
+      "text": "₍ᐢ ε ᐢ₎♡",
+      "tags": [
+        "animal",
+        "love",
+        "rabbit"
+      ]
+    },
+    {
+      "id": "love_646",
+      "text": "₍ᐢ⸝⸝ᐢ₎ꕤ",
+      "tags": [
+        "animal",
+        "blush",
+        "flower",
+        "love",
+        "rabbit"
+      ]
+    },
+    {
+      "id": "love_647",
+      "text": "(ᵒ̤̑ₒᵒ̤̑)♡(ᵒ̤̑ₒᵒ̤̑)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_648",
+      "text": "(∗˶•‿•˶∗)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_649",
+      "text": "Ϛ⃘๑•͡ .̫•๑꒜ℒℴѵℯ❤",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_650",
+      "text": "(՞ o̴̶̷̤ ̫ o̴̶̷̤՞)❤︎",
+      "tags": [
+        "love",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "love_651",
+      "text": "≽^ ಇ ༚ ಇ ྀི≼",
+      "tags": [
+        "animal",
+        "cat",
+        "love"
+      ]
+    },
+    {
+      "id": "love_652",
+      "text": "(˶❣︎꒳❣︎˵)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_653",
+      "text": "(๑ꯁ.̮ꯁ)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_654",
+      "text": "(˶♡ ˕ ＜˶)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_655",
+      "text": "ٜ ྀི ͚ɞ̴̶̷ ·̮ ɞ̴̶̷ Κ ྀིᡘ؂❤︎",
+      "tags": [
+        "love",
+        "sparkling-eyes",
+        "tongue-out",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_656",
+      "text": "♡⸍ɞ̴̶̷ ⩊ ɞ̴̶̷⸌♡",
+      "tags": [
+        "love",
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_657",
+      "text": "(᎔ ՞ෆ ˕ ෆ՞ ᎔)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_658",
+      "text": "(ෆ〰ෆ)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_659",
+      "text": "(՞˶･֊･˶՞)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_660",
+      "text": "(ᐢ ܸ. .ܸ ᐢ)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_661",
+      "text": "(-꒪⩊꒪-)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_662",
+      "text": "(⁄ ⁄•⁄Д⁄•⁄ ⁄)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_663",
+      "text": "(ᐢ›⁄⁄ω⁄⁄‹ᐢ)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_664",
+      "text": "ଘ꒰ ⑅ • ᵕ • ꒱◞ ♡",
+      "tags": [
+        "love",
+        "ribbon",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_665",
+      "text": "⬮  ⥿  ⬮♥",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_666",
+      "text": "➳ ( ˙-˙=͟͟͞͞)ෆ”",
+      "tags": [
+        "love",
+        "running"
+      ]
+    },
+    {
+      "id": "love_667",
+      "text": "➸ ---( ⌯' '⌯ )--- ෆ ̖́-",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_668",
+      "text": "Σ( ° ꒫ ° *=͟͟͞)➳ෆ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_669",
+      "text": "(ˆ꜆ ⩐˕⩐)⩐˔⩐꜀ˆ)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_670",
+      "text": "(っ◝💋◜c)",
+      "tags": [
+        "flower",
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_671",
+      "text": "⁽⁽(⸝⸝⸝❤︎Ɛ❤︎⸝⸝⸝) ⁾⁾ ⁺∗̥.*⑅",
+      "tags": [
+        "blush",
+        "dancing",
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "love_672",
+      "text": "ʚ̴̶̷̆₃ʚ̴̶̷̆♡",
+      "tags": [
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_673",
+      "text": "(   ˃̶̤ ³ ˂̶̤ )╭♡",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_674",
+      "text": "₊˚‧(๑σ̴̶̷̥́ ₃σ̴̶̷̀)·˚₊",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_675",
+      "text": "( ˘ ฅ˘)...(*ﾟ³˘)۶ ⌒♡",
+      "tags": [
+        "animal",
+        "cat",
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_676",
+      "text": "( ੭ ˘ ³˘)੭°｡⋆ෆ‧₊˚",
+      "tags": [
+        "kiss",
+        "love",
+        "star"
+      ]
+    },
+    {
+      "id": "love_677",
+      "text": "( ˃̶̤ ³ ˂̶̤ )ෆ",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_678",
+      "text": "(❤︎ >︡.<︠ )",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_679",
+      "text": "໒꒰݂𓂂ིྀᴗ . ᴗ𓂂݂ᐢ꒱ིྀ𐰉 ~❤︎",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_680",
+      "text": "(^. ̫ .^♡)੭",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_681",
+      "text": "ᨳ(｡ ˘ ³(´ ˘ `｡ )",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_682",
+      "text": "(* ⁰̷̴͈꒨⁰̷̴͈)=͟͟͞͞➳❥",
+      "tags": [
+        "love",
+        "running"
+      ]
+    },
+    {
+      "id": "love_683",
+      "text": "➸ ---( ⌯' '⌯ )--- ෆ ̖́-",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_684",
+      "text": "➳ ( ˙-˙　)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_685",
+      "text": "➳ ( ˙-˙=͟͟͞͞)♡”",
+      "tags": [
+        "love",
+        "running"
+      ]
+    },
+    {
+      "id": "love_686",
+      "text": "･∴’、-=≡ (:›_ヽ)_=͟͟͞͞ෆ",
+      "tags": [
+        "love",
+        "running"
+      ]
+    },
+    {
+      "id": "love_687",
+      "text": "➳ (⸝⸝°ω°⸝⸝=͟͟͞͞)ෆ",
+      "tags": [
+        "blush",
+        "love",
+        "running"
+      ]
+    },
+    {
+      "id": "love_688",
+      "text": "₍ᐢฅ ᴥ ฅ ᐢ ₎੭”",
+      "tags": [
+        "animal",
+        "cat",
+        "love",
+        "rabbit"
+      ]
+    },
+    {
+      "id": "love_689",
+      "text": "(´つヮ⊂)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_690",
+      "text": "♡⁄(⁄ ⁄꩜⁄ᯅ⁄꩜⁄ ⁄)⁄♡",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_691",
+      "text": "(⁄ ⁄•⁄﹏ ⁄•⁄ ⁄)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_692",
+      "text": "(///﹏///)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_693",
+      "text": "(⸝⸝๑  ̫ ๑⸝⸝⸝)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_694",
+      "text": "⁄(⁄ ⁄ ⁄ ˘˘⁄ ⁄)⁄",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_695",
+      "text": "(•//Δ//•)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_696",
+      "text": "(ฅฅ⸝⸝)",
+      "tags": [
+        "animal",
+        "blush",
+        "cat",
+        "love"
+      ]
+    },
+    {
+      "id": "love_697",
+      "text": "(⁄ฅ⁄⁄ฅ⁄⁄)💕",
+      "tags": [
+        "animal",
+        "blush",
+        "cat",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_698",
+      "text": "⁄(⁄ ⁄ฅ⁄ω ⁄ฅ⁄ ⁄)⁄",
+      "tags": [
+        "animal",
+        "blush",
+        "cat",
+        "love"
+      ]
+    },
+    {
+      "id": "love_699",
+      "text": "Σ:(///́艸/̀//):",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_700",
+      "text": "꒰ᐡ ›⸝⸝⸝‹ ᐡ꒱ 🤍",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_701",
+      "text": "( ⸝⸝⸝ᵕ ᵕ⸝⸝⸝ )",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_702",
+      "text": "(⸝⸝⸝♡⩊♡⸝⸝⸝)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_703",
+      "text": "( *´(`*    )♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_704",
+      "text": "ෆ ʕ¨̮ʔ ෆ",
+      "tags": [
+        "animal",
+        "bear",
+        "love"
+      ]
+    },
+    {
+      "id": "love_705",
+      "text": "₍⌯ᴖⱅᴖ⌯ ^₎◞ ̑̑ෆ⃛",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_706",
+      "text": "( ⸝⸝⸝•_•⸝⸝⸝ )",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_707",
+      "text": "=͟( っ -᷄ ,-᷅)╮ =͟͟͞͞❤️",
+      "tags": [
+        "love",
+        "running"
+      ]
+    },
+    {
+      "id": "love_708",
+      "text": "( ͜♡･ω･) ͜♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_709",
+      "text": "꜀(  ꜆-⩊-)꜆♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_710",
+      "text": "♡ඩ⌔ඩ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_711",
+      "text": "ෆꔛ(⑉･ ･⑉)ꔛෆ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_712",
+      "text": "𐰽(ꢭ͈ ؎ ෆ͈)𐰽",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_713",
+      "text": "(ᐡ⊃ෆ  ̫ ෆ ᐡ)⊃︵ 💕💕💕",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_714",
+      "text": "( ˶'ᵕ'🫶🏻)💕",
+      "tags": [
+        "flower",
+        "love",
+        "music"
+      ]
+    },
+    {
+      "id": "love_715",
+      "text": "三⊂(  ・ ̫・)⊃💘💘💘",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_716",
+      "text": "(💘q三q•̀ ⩊•́ )",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_717",
+      "text": "(ᐢ⸝⸝ᴖꙍᴖ⸝⸝ᐢ)🫶🏻💞",
+      "tags": [
+        "blush",
+        "flower",
+        "love",
+        "music"
+      ]
+    },
+    {
+      "id": "love_718",
+      "text": "꜀( ꜆^ෆ . ෆ^)꜆",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_719",
+      "text": "(ꕤ •͈ .•͈) ु ♡ ू(•͈. •͈ *)ෆ",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_720",
+      "text": "(˶˘ ³˘(´͈ ᵕ `͈˶)",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_721",
+      "text": "( ˘ ฅ˘)ﾝｰ…(*ﾟ³˘)۶ ⌒♡",
+      "tags": [
+        "animal",
+        "cat",
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_722",
+      "text": "৲( ᵒ ૩ᵕ )৴♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_723",
+      "text": "( ∩ˇ³ˇ∩)♡",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_724",
+      "text": "☆︵ ヽ( 〃˘ ³˘ )ෆ",
+      "tags": [
+        "kiss",
+        "love",
+        "star"
+      ]
+    },
+    {
+      "id": "love_725",
+      "text": "(｡•ㅿ•｡)⸝❤︎⸜(｡•ㅿ•｡)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_726",
+      "text": "(๑ ˊ͈ ᐞ ˋ͈ )",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_727",
+      "text": "(•ᴥ•˶ᐡ)ഒ⁾⁾♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_728",
+      "text": "( •ㅅ•*U)っ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_729",
+      "text": "ଘ (੭ ‘ ᵕ ‘)੭ 𓏲ָ᠀ 𓂃 ♡",
+      "tags": [
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_730",
+      "text": "ପ(´‘▽‘｀)ଓ♡⃛",
+      "tags": [
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_731",
+      "text": "ଘ( ੭ ˊ^ˋ )੭♡",
+      "tags": [
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_732",
+      "text": "₍₍ ପ(๑˃̶◡ ˂̶)੭♡",
+      "tags": [
+        "dancing",
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_733",
+      "text": "(⁎⍨⁎)*̫ෆ๋*̫(⁎⍤⁎)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_734",
+      "text": "(۶๑´ 〰`๑)۶❤٩(๑´〰 `๑٩)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_735",
+      "text": "(ღ•᎑•)♡(•᎑•ღ)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_736",
+      "text": "(●˘͈ ᵕ˘͈)˘͈ᵕ ˘͈●)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_737",
+      "text": "(*´˘` )♡(´˘`๑)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_738",
+      "text": "♡(⑅˘͈ ᵕ˘͈)(˘͈ᵕ ˘͈●)♡",
+      "tags": [
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "love_739",
+      "text": "(❤´꒳`*)(*´꒳`❤)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_740",
+      "text": "(っ*´˘` )´˘`⊂)♥",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_741",
+      "text": "\\( ˆoˆ)/♡\\(ˆoˆ )/",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_742",
+      "text": "(♡˘ э˘)(˘є ˘♡)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_743",
+      "text": "ﾟ+.(*♡Ü(Ü♡*)ﾟ+.",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_744",
+      "text": "(灬˘╰╯˘)˘╰╯˘灬)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_745",
+      "text": "⸜( * . ̫. )⸝❤⸜( . ̫. * )⸝",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_746",
+      "text": "(灬• •)♡(• •灬)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_747",
+      "text": "ʢ˶ > ₃ < ˶ʡ ➳❤︎",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_748",
+      "text": "(⸝⸝´▽︎ `⸝⸝)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_749",
+      "text": "•͈૦•͈",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_750",
+      "text": "૮ ᴗ͈ˬᴗ͈ෆა",
+      "tags": [
+        "animal",
+        "dog",
+        "love"
+      ]
+    },
+    {
+      "id": "love_751",
+      "text": "ꈍ◡ꈍ)♡ꕀ.",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_752",
+      "text": "ᐡ⸝⸝>   <⸝⸝ᐡ",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_753",
+      "text": "(≧-≦)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_754",
+      "text": "(๑///△///๑)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_755",
+      "text": "(\" ⑉• •⑉)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_756",
+      "text": "(ᴗ͈ˬᴗ͈)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_757",
+      "text": "⌯’-‘⌯",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_758",
+      "text": "(ᐥᐜᐥ)♡︎ᐝ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_759",
+      "text": "(/▿＼ )",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_760",
+      "text": "໒ ᩧੑ𓏼ཾ. ·̭ .𓏼ིྀ১ ̥♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_761",
+      "text": "໒꒰ › ៸៸៸៸៸៸ ‹ ꒱১",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_762",
+      "text": "(ꈍ﹏ꈍ)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_763",
+      "text": "(つ—°と)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_764",
+      "text": "૮ྀི𑁦𓈒⺣̫𓈒·𐬏ྀི",
+      "tags": [
+        "animal",
+        "dog",
+        "love"
+      ]
+    },
+    {
+      "id": "love_765",
+      "text": "૮꒰ྀི◞⸝⸝⸝⸝◟꒱ྀིა",
+      "tags": [
+        "animal",
+        "blush",
+        "dog",
+        "love"
+      ]
+    },
+    {
+      "id": "love_766",
+      "text": "໒꒰ ∩ ⸝⸝ ∩ ꒱ა",
+      "tags": [
+        "animal",
+        "blush",
+        "dog",
+        "love"
+      ]
+    },
+    {
+      "id": "love_767",
+      "text": "( ⸝⸝⸝•   •⸝⸝⸝)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_768",
+      "text": "૮ ◞ ⸝⸝ ◟ ა",
+      "tags": [
+        "animal",
+        "blush",
+        "dog",
+        "love"
+      ]
+    },
+    {
+      "id": "love_769",
+      "text": "( ⸝⸝⸝  ̫⸝⸝⸝)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_770",
+      "text": "(⁄ ⁄•-•⁄ ⁄)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_771",
+      "text": "( ⸝⸝⌄⸝⸝)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_772",
+      "text": "(⁄ ⁄•⁄ㅅ⁄•⁄ ⁄)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_773",
+      "text": "(´∩///∩｀)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_774",
+      "text": "(>⸝⸝⸝<)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_775",
+      "text": "( ⸝⸝⸝ ⸝⸝⸝)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_776",
+      "text": "ㅤ૮ / / / ⍝აㅤ",
+      "tags": [
+        "animal",
+        "dog",
+        "love"
+      ]
+    },
+    {
+      "id": "love_777",
+      "text": "૮꒰⊃៸៸› ㅈ ‹ ⊂៸៸꒱ა ⋆ ˚｡",
+      "tags": [
+        "animal",
+        "dog",
+        "love",
+        "star"
+      ]
+    },
+    {
+      "id": "love_778",
+      "text": ",, . _ . ,,",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_779",
+      "text": "♡♪⠀꒰ˆ꜆⸝⸝⸝⸝꜀ˆ꒱و",
+      "tags": [
+        "blush",
+        "love",
+        "music"
+      ]
+    },
+    {
+      "id": "love_780",
+      "text": "･:*:･(*/////∇/////*)･:*:･",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_781",
+      "text": "(⸝⸝o̴̶̷᷄   ̫ o̴̶̷̥᷅⸝⸝)",
+      "tags": [
+        "blush",
+        "love",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "love_782",
+      "text": "(⸝⸝⸝╸▵╺⸝⸝⸝)♡",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_783",
+      "text": "(///ω///)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_784",
+      "text": "૮ / / / ⍝აㅤ",
+      "tags": [
+        "animal",
+        "dog",
+        "love"
+      ]
+    },
+    {
+      "id": "love_785",
+      "text": "(ᐡ⸝⸝-  ̫ -⸝⸝ᐡ)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_786",
+      "text": "૮₍⸝⸝ ˃̵͈᷄  .  ˂̵͈᷅⸝⸝₎ა",
+      "tags": [
+        "animal",
+        "blush",
+        "dog",
+        "love"
+      ]
+    },
+    {
+      "id": "love_787",
+      "text": "₍ᐢ⸝⸝⸝ᐢ₎·°",
+      "tags": [
+        "animal",
+        "blush",
+        "love",
+        "rabbit"
+      ]
+    },
+    {
+      "id": "love_788",
+      "text": "‥♡(///ㅿ///;)””",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_789",
+      "text": "(⸝⸝˃̶͈    ˂̶͈⸝⸝)♡",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_790",
+      "text": "( ˶ˊᜊˋ˶ )",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_791",
+      "text": "(⁄ ⁄>⁄ ⁄<⁄ ⁄)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_792",
+      "text": "(ᐡ⸝⸝-  -⸝⸝｀ᐡ)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_793",
+      "text": "₍ᐡ⸝⸝⊃ ·̫ <⸝⸝ᐡ₎♩",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_794",
+      "text": "(((,,//口///,,)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_795",
+      "text": "♡( > ·̫ <⸝⸝ᐢ )",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_796",
+      "text": "(ᐡ•̥  •̥ᐡ)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_797",
+      "text": "（🫶🏻︎'-'）",
+      "tags": [
+        "flower",
+        "love",
+        "music"
+      ]
+    },
+    {
+      "id": "love_798",
+      "text": "❤︎⸝⸝◝ࠏ◜ ⸝⸝❤︎",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_799",
+      "text": "(っ⸝⸝･-･)⊃︵ᡣ𐭩",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_800",
+      "text": "⺣̤̬ꯁꯧ⺣̤̬",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_801",
+      "text": "(^╷ ̫ ╷^)ﾉ❤︎",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_802",
+      "text": "( ¯ᒡ̱¯ )-,,*)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_803",
+      "text": "˙˚ʚ( ´///`)- -,,)ɞ˚˙",
+      "tags": [
+        "blush",
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_804",
+      "text": "꒰՞⸝⸝ ♡ ·̫ ♡ ՞꒱",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_805",
+      "text": "( ‘-‘🫶🏻)",
+      "tags": [
+        "flower",
+        "love",
+        "music"
+      ]
+    },
+    {
+      "id": "love_806",
+      "text": "(ᐡ´• ·̫•)و♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_807",
+      "text": "(⸝⸝ɞ̴̶̷ ·̫ ‹⸝⸝ᐡ)~♡",
+      "tags": [
+        "blush",
+        "love",
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_808",
+      "text": "( ꜆ᐢ. ̫.ᐢ)꜆♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_809",
+      "text": "( っ¯ ³¯)っ~♡",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_810",
+      "text": "⁺ ｡ ᜊ(੭ ɞ̴̶̷ ܁̫ ɞ̴̶̷ )੭♡",
+      "tags": [
+        "love",
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_811",
+      "text": "(づ ᴗ _ᴗ)づ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_812",
+      "text": "ᨳ(. ˘ ³(´ ˘ . ) ♡‧₊˚",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_813",
+      "text": "(⌁° ‸ °⌁).ᐟᯓ ᡣ𐭩｡°💫",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_814",
+      "text": "(ᐡ⸝⸝ᴗ˛ᴗ⸝⸝ᐡ)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_815",
+      "text": "ღ♡ღ>᎑<,,)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_816",
+      "text": "=͟͟͞͞💌⊂(*´⸝⸝⸝'꒳'⸝⸝⸝`* )",
+      "tags": [
+        "blush",
+        "flower",
+        "love",
+        "running"
+      ]
+    },
+    {
+      "id": "love_817",
+      "text": "🫶🏻 ͗ ͗ ͗ ͗ 💗",
+      "tags": [
+        "flower",
+        "love",
+        "music"
+      ]
+    },
+    {
+      "id": "love_818",
+      "text": "°. ♡ .°",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_819",
+      "text": "( ˶՞> ̫<՞˶)ᶫᵒᵛᵉ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_820",
+      "text": "♡ ꒰ˆ◞⸝⸝◟ˆ ꒱੭ﾞ",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_821",
+      "text": "♡ ૮  › ༝ ‹  ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "love"
+      ]
+    },
+    {
+      "id": "love_822",
+      "text": "໒ ྀི>֯ . <ྀི֯ ̥ ︣ა",
+      "tags": [
+        "animal",
+        "dog",
+        "love"
+      ]
+    },
+    {
+      "id": "love_823",
+      "text": "ꔫ  ࣪ ˖ ♡ ꒰ˆ.⸝⸝. ྀིˆ꒱Ⳋ",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_824",
+      "text": "꒰˘ᵌ˘꒱♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_825",
+      "text": "( ◜-′(♡=͟͟͞͞ ⁽⁽꜀꜂( ◜-◝ )",
+      "tags": [
+        "love",
+        "running"
+      ]
+    },
+    {
+      "id": "love_826",
+      "text": "꒰⑅ᵕ༚ᵕ꒱˖♡˖꒰ᵕ༚ᵕ⑅꒱",
+      "tags": [
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "love_827",
+      "text": "٩( ⸝⸝´꒳`⸝⸝) 人( ⸝⸝´꒳`⸝⸝)و",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_828",
+      "text": "₍ᐢ . ̫.ᐢ₎♡₍ᐢ. ̫ .⑅ᐢ₎",
+      "tags": [
+        "animal",
+        "love",
+        "rabbit",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "love_829",
+      "text": "૮꒰˶ ˘ ³˘꒱ˆᵕ ˆ˶₎ა",
+      "tags": [
+        "animal",
+        "dog",
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_830",
+      "text": "♡(〃˘˘(˘˘〃)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_831",
+      "text": "(⸝⸝⸝⸝˘ ꒳˘)˘꒳˘⸝⸝⸝)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_832",
+      "text": "(◍´꒳`(´꒳`◍ )",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_833",
+      "text": "(⸝⸝-ω(ω-⸝⸝ )♡",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_834",
+      "text": "((´｡ ॑꒳ ॑( ॑꒳ ॑｡`)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_835",
+      "text": "♡(ˆ꜆ . . ). . ꜀ˆ)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_836",
+      "text": "( 　*’-‘ ))`-‘ )",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_837",
+      "text": "(*˙ ˙*(˶´ `˶꜀ )))꜆",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_838",
+      "text": "\\( ♡-♡ )/",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_839",
+      "text": "( ⸍ɞ̴̶̷ ·̫ ɞ̴̶̷⸌ 🫶🏻)",
+      "tags": [
+        "flower",
+        "love",
+        "music",
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_840",
+      "text": "_(⑉• •⑉_)ෆ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_841",
+      "text": "ᥩ ´ࠔ`ᥥ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_842",
+      "text": "(｡♡.♡｡)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_843",
+      "text": "(」•̤ o•̤(ᐡ-ﻌ •͈ ᐡ )ᵎᵎᵎ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_844",
+      "text": "ଘ(੭♡⸝⸝⸝ᵒ̴̶̷̥́ ﹏ᵒ̴̶̷̥́ ⸝⸝)੭",
+      "tags": [
+        "blush",
+        "love",
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_845",
+      "text": "＞ ̫＜ ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_846",
+      "text": "( ՞ෆ  ̫ ෆ՞ )",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_847",
+      "text": "ᐡo̴̶̷̤ ̫o̴̶̷̤ᐡ⸝⸝⸝♡︎",
+      "tags": [
+        "blush",
+        "love",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "love_848",
+      "text": "( ⸝⸝⸝¯ ³¯⸝⸝⸝ )♡",
+      "tags": [
+        "blush",
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_849",
+      "text": "(⸝⸝ ´艸`⸝⸝)",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_850",
+      "text": "(⸝⸝› з ‹⸝⸝)♡",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_851",
+      "text": "(๑ºั ³ ˘๑)♥",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_852",
+      "text": "Ꭵ°᭄ᶫᵒᵛᵉᵧₒᵤ࿐",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_853",
+      "text": "[_̅_̅𝑰_̅❤️_̅𝒚̲̅𝒐̲̅𝒖̲̅_̅_̅]",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_854",
+      "text": "·̩͙꒰ঌ(𐭅\" ॑  ॑\")𐭅ᰔᩚ",
+      "tags": [
+        "angel",
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_855",
+      "text": "•̅  ̫ •̅ ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_856",
+      "text": "·̩͙꒰ঌ( \" ॑ ॑\")𐭅ᰔᩚᥫᩣ",
+      "tags": [
+        "angel",
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_857",
+      "text": "ෆු(˃ர˂)ෆු",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_858",
+      "text": "⊹. (˵´³`(˶ᵔ𖥦ᵔ˶)˚. ⊹ i love you! ･ﾟ｡",
+      "tags": [
+        "flower",
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_859",
+      "text": "♡(っ*ᵔ꒳ᵔ)ˆᵕˆ*c)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_860",
+      "text": "l☹︎ve",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_861",
+      "text": "➳ ( ˙-˙=͟͟͞͞)♡\"",
+      "tags": [
+        "love",
+        "running"
+      ]
+    },
+    {
+      "id": "love_862",
+      "text": "(っ⸝⸝･-･)⊃♡",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_863",
+      "text": "ෆ(՞ ⌯'ᵕ'⌯ ՞)ෆ ̖́-",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_864",
+      "text": "(՞ . .՞)𓈒𓂂𓏸♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_865",
+      "text": "ᶫᵒᵛᵉ⠀̆̎ෆ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_866",
+      "text": "໒꒰ྀ ୨୧ᵕ̤ᴗᵕ̤꒱ྀ",
+      "tags": [
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "love_867",
+      "text": "(⑉´•˶˶̫˶ •`⑉)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_868",
+      "text": "（´•̥  ̫ •̥`⑅)つ—̳͟͞͞♥",
+      "tags": [
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "love_869",
+      "text": "(灬˘╰╯˘灬)♥｡・ﾟ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_870",
+      "text": "(灬º‿º灬)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_871",
+      "text": "( 灬´ ˘ `灬 )",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_872",
+      "text": "(˘⌣˘)ε˘`)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_873",
+      "text": "( ˶ ̆ 3 ̆(⋆❛ ہ ❛⋆) ♡",
+      "tags": [
+        "love",
+        "star"
+      ]
+    },
+    {
+      "id": "love_874",
+      "text": "✩⃛*ෆʃᵕ ॢᴗ ॢᵕ)꒡◡꒡*ƪෆ*✩⃛",
+      "tags": [
+        "love",
+        "star"
+      ]
+    },
+    {
+      "id": "love_875",
+      "text": "ෆ𐔌ᵔ ܸ>⩊︎︎ ͡ 𐦯ᡣ𐭩",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_876",
+      "text": "(〃ꯁࠔꯁ〃🫰🏻)",
+      "tags": [
+        "flower",
+        "love",
+        "music"
+      ]
+    },
+    {
+      "id": "love_877",
+      "text": "(*´(〃　　)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_878",
+      "text": "⁄(⁄ ⁄•⁄ ⁄•⁄ ⁄)⁄",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_879",
+      "text": "𐔌՞⁔ෆ  ̫ ෆ⁔՞𐦯",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_880",
+      "text": "꒰՞⸝⸝•̀𖥦•́꒱و ̖́-♡",
+      "tags": [
+        "blush",
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_881",
+      "text": "(՞⸝⸝o̴̶̷̥᷅ ̫ o̴̶̷᷄⸝⸝՞)و♡",
+      "tags": [
+        "blush",
+        "love",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "love_882",
+      "text": "₍ˊॢo̶̶̷̤ .̫ o̴̶̷̤ˋॢ₎♡",
+      "tags": [
+        "love",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "love_883",
+      "text": "♡｡ﾟ.(*♡´‿` 人´‿` ♡*)ﾟ♡ °・",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_884",
+      "text": "^( T ⩌ T)^=͟͟͞͞♡♡♡",
+      "tags": [
+        "love",
+        "running"
+      ]
+    },
+    {
+      "id": "love_885",
+      "text": "♡=͟͟͞͞ ( ˙꒳˙ )꜆",
+      "tags": [
+        "love",
+        "running"
+      ]
+    },
+    {
+      "id": "love_886",
+      "text": "(✽´ཫ`✽)ꔛ♡",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_887",
+      "text": "(´•ᴗ• ก )՞ ՞♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_888",
+      "text": "(៸៸᳐>⩊<៸៸᳐)~♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_889",
+      "text": "(៸៸᳐>𖥦<៸៸᳐ )੭ﾞ",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_890",
+      "text": "( ˶ ̇ ̵ ̇˶ )♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_891",
+      "text": "ʕ・ ̫ ‹ʔ―♡",
+      "tags": [
+        "animal",
+        "bear",
+        "love"
+      ]
+    },
+    {
+      "id": "love_892",
+      "text": "(˶' ᵕ ' 🫶)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_893",
+      "text": "ʚ(꒪ ˙˙꒪)ɞ⁀➷♥",
+      "tags": [
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_894",
+      "text": "ｰ⸜(ꢭ͈ ₃ ෆ͈)⸝",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_895",
+      "text": "˗ˋˏ໒꒰ྀི⑅ =̴̶̷̤̄ ₃ =̴̶̷̤̄ ꒱ྀི১˗♡ˎˊ˗",
+      "tags": [
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "love_896",
+      "text": "ღ ꒰ᐢ⸝⸝• ·̭ •⸝⸝ᐢ꒱ ღ",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_897",
+      "text": "𐔌ᵔ ܸ>⩊< ͡ 𐦯ᡣ𐭩",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_898",
+      "text": "( ˘ω˘ 🫶)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_899",
+      "text": "( •︠‿•︡🫶🏻)",
+      "tags": [
+        "flower",
+        "love",
+        "music"
+      ]
+    },
+    {
+      "id": "love_900",
+      "text": "( ᴗ ̫ ᴗ ) ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_901",
+      "text": "(⋆ˆ ³ ˆ)♥",
+      "tags": [
+        "kiss",
+        "love",
+        "star"
+      ]
+    },
+    {
+      "id": "love_902",
+      "text": "(✿˵･ ૩( ･ิᴗ･ิ)♡",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_903",
+      "text": "´͈  ᵕ `͈ ♡°˚",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_904",
+      "text": "₍♡•͈ᴗ•͈♡₎",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_905",
+      "text": "ʕง♡ᴥ♡ʔงʕ •ᴥ• ʔฅ♥",
+      "tags": [
+        "animal",
+        "bear",
+        "cat",
+        "love"
+      ]
+    },
+    {
+      "id": "love_906",
+      "text": "(ʃƪ ˘)з ɛ(˘ ʃƪ)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_907",
+      "text": "໒꒰ྀི ˶ෆ . ෆ˶ ꒱ྀི১",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_908",
+      "text": "໒꒰ྀི♡˵ᴗ͈ . ᴗ͈ ꒱ྀི১",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_909",
+      "text": "(ˆ. ̫ . ⸝⸝⸝ˆ) ໒꒱",
+      "tags": [
+        "angel",
+        "blush",
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_910",
+      "text": "૮꒰ྀི ෆᵒ̴̶̷꒳ᵒ̴̶̷ෆ ꒱ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "love",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "love_911",
+      "text": "໒꒰ྀི ៸៸៸៸ ก꒱ྀི১",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_912",
+      "text": "ဗီူ♥︎ဗီူ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_913",
+      "text": "(♡ヮ♡)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_914",
+      "text": "(๑⃙⃘♥‿♥๑⃙⃘)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_915",
+      "text": "꒰ ੭ '‧̫'꒱੭ ᰔᩚ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_916",
+      "text": "⊹₍ᐢ⸝⸝⸱̼⸝-̫⸝⸱̼⸝⸝ᐢ₎𓂂",
+      "tags": [
+        "animal",
+        "blush",
+        "love",
+        "rabbit"
+      ]
+    },
+    {
+      "id": "love_917",
+      "text": "꒰⸝⸝⸱̼⸝-̫⸝⸱̼⸝⸝꒱꙳",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_918",
+      "text": "ʕ۪  ⸱̼ ·̮ ⸱̼ʔっ  ۪  ♡̷ ⋆",
+      "tags": [
+        "animal",
+        "bear",
+        "love",
+        "star"
+      ]
+    },
+    {
+      "id": "love_919",
+      "text": "₍ᐢෆ ·̫ ෆᐢ₎",
+      "tags": [
+        "animal",
+        "love",
+        "rabbit"
+      ]
+    },
+    {
+      "id": "love_920",
+      "text": "꒰ᐡෆɞ̴̶̷ ·̮ ɞ̴̶̷ෆᐡ꒱",
+      "tags": [
+        "love",
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_921",
+      "text": "꒰ ੭ ꒳.ˬ.꒱੭ ᰔᩚ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_922",
+      "text": "ෆ꒰ ྀི ˙꒳˙  ྀི꒱ෆ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_923",
+      "text": "૮ᐡෆ.ෆᐡ  ྀིა",
+      "tags": [
+        "animal",
+        "dog",
+        "love"
+      ]
+    },
+    {
+      "id": "love_924",
+      "text": "꒰♡⃛˘ ◡˘*꒱♡⃛",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_925",
+      "text": "૮꒰ ྀི𓂂ɞ̴̶̷ ·̮ ɞ̴̶̷𓂂꒱ა ⌯♡",
+      "tags": [
+        "animal",
+        "dog",
+        "love",
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_926",
+      "text": "｡* .ᰔ ଘ(∗ ɞ̴̶̷ ·̮ ɞ̴̶̷ )੭່˙ .⁺ ˖ ⌒ ❤",
+      "tags": [
+        "love",
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_927",
+      "text": "(ɔˆ ³('ᴗˉ◦)",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_928",
+      "text": "{ @ᵒ̴̶̷ꈊᵒ̴̶̷@ }",
+      "tags": [
+        "love",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "love_929",
+      "text": "♡ ᐡ◕ ̫ ◕ᐡ ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_930",
+      "text": "߹ㅁ߹)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_931",
+      "text": "♡ ~ (๑ - ⩊ - )",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_932",
+      "text": "(ʃƪ ₀ ³₀)❥",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_933",
+      "text": "ෆ{ @ᵔ֊̫ᵔ@ }ෆ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_934",
+      "text": "｡°(♥ω♥)｡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_935",
+      "text": "(ˊσ̴̶̷̤⌄σ̴̶̷̤ˋ).♡*.",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_936",
+      "text": "(⸝⸝- ̫ -⸝⸝)ෆ⃛",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_937",
+      "text": "( つ◍’-’◍)╮—̳͟͞͞♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_938",
+      "text": "( つ◍’-’◍)╮—̳͟͞͞♥",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_939",
+      "text": "♡(ू•‧̫•ू⑅)",
+      "tags": [
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "love_940",
+      "text": "(っ'-')╮=͟͟͞♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_941",
+      "text": "( ᵅั ᴈ ᵅั;)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_942",
+      "text": "(~♡'ㅅ')~♡⁼³₌₃",
+      "tags": [
+        "love",
+        "running"
+      ]
+    },
+    {
+      "id": "love_943",
+      "text": "(ﾉ´ з `)ノ—̳͟͞͞♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_944",
+      "text": "（´•̥  ̫ •̥`⑅)つ♥",
+      "tags": [
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "love_945",
+      "text": ".◜ɞ◝♡",
+      "tags": [
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_946",
+      "text": "♡( ˘ ･𐩅･˘)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_947",
+      "text": "ᐡ´• ̫ •̥ ꜀ᐡ♡♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_948",
+      "text": "ς( ᐡ-ﻌ•ᐡ ) ♡ (^•ﻌ•^ღ)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_949",
+      "text": "♡ᐡ・ ̫・`ᐡ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_950",
+      "text": "꒰ ⑅ ᵕ ༚ ᵕ ꒱ ♡",
+      "tags": [
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "love_951",
+      "text": "( ´ ᵕ ` )♡.˚⑅",
+      "tags": [
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "love_952",
+      "text": "₍ᐢ ᵕ ༚ ᵕ ᐢ₎ෆ",
+      "tags": [
+        "animal",
+        "love",
+        "rabbit"
+      ]
+    },
+    {
+      "id": "love_953",
+      "text": "(*ૂ❛ัᴗ❛ั*ૂ)ʃ)♥",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_954",
+      "text": "(۶•̀ᴗ•́)۶—̳͟͞͞♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_955",
+      "text": "|ૂ•ᴗ•⸝⸝)”♥",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_956",
+      "text": "( ⸝⸝ʚ̴̶̷̆ωʚ̴̶̷̆⸝⸝)",
+      "tags": [
+        "blush",
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_957",
+      "text": "⸝⸝◜ㅇ◝⸝⸝",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_958",
+      "text": "( . ̫ .)💗",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_959",
+      "text": "(っ˙˘˙)っ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_960",
+      "text": "(˙𐃷˙)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_961",
+      "text": "⁰̤̑ ₀̑ ⁰̤̑ ..ෆ⃛",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_962",
+      "text": "(ღˇᴗˇ)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_963",
+      "text": "ෆ.̮ෆ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_964",
+      "text": "(ʃƪ ˘ ³˘)♥(˘ ε˘ʃƪ)",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_965",
+      "text": "╰(*´︶`*)╯♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_966",
+      "text": "(●'ᴗ'●)ﾉ♥",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_967",
+      "text": "◟( ˘ ³˘)◞ ♡",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_968",
+      "text": "*ฅ´ω`ฅ*",
+      "tags": [
+        "animal",
+        "cat",
+        "love"
+      ]
+    },
+    {
+      "id": "love_969",
+      "text": "❤ه❤",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_970",
+      "text": "( ๑ ᴖ ᴈ ᴖ)ᴖ ᴑ ᴖ๑)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_971",
+      "text": "⊆♥_㇁♥⊇",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_972",
+      "text": "ʕ”̮ॽु️♡̷̷̷",
+      "tags": [
+        "animal",
+        "bear",
+        "love"
+      ]
+    },
+    {
+      "id": "love_973",
+      "text": "(ღ•͈ᴗ•͈ღ)♥",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_974",
+      "text": "₍՞◌′ᵕ‵ू◌₎♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_975",
+      "text": "♡ฅ(ᐤˊ꒳ฅˋᐤ♪)",
+      "tags": [
+        "animal",
+        "cat",
+        "love",
+        "music"
+      ]
+    },
+    {
+      "id": "love_976",
+      "text": "(●´□`)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_977",
+      "text": "๑❤‿❤๑",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_978",
+      "text": "(๑˃̵ᴗ˂̵)و ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_979",
+      "text": "꒰◍ˊ◡ˋ꒱੭ु⁾⁾♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_980",
+      "text": "( ˇ͈ᵕˇ͈ ) ¨̮♡⃛",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_981",
+      "text": "(*ˊૢᵕˋૢ*)ෆ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_982",
+      "text": "( ˃̆ૢ௰˂̆ૢഃ ) ლ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_983",
+      "text": "ღ˘‿˘ற꒱",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_984",
+      "text": "ლ|'ー'ლ|",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_985",
+      "text": "(✿◖◡◗)❤",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_986",
+      "text": "♡ლ(-༗‿༗-)ლ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_987",
+      "text": "(ෆˊ͈ ु꒳ ूˋ͈ෆ)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_988",
+      "text": "♡〜ლ(๑癶ᴗ癶๑)ლ〜♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_989",
+      "text": "( ̧⸝⸝⍢⸝⸝)ི Շᐱෆ",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_990",
+      "text": "( ⌯◞◟⌯)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_991",
+      "text": "♡٩(๑ö⊿ö๑)۶♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_992",
+      "text": "٩(*ゝڡ◕๑)۶♥",
+      "tags": [
+        "love",
+        "tongue-out"
+      ]
+    },
+    {
+      "id": "love_993",
+      "text": "(´▽`ʃƪ)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_994",
+      "text": "(ʃƪ˘･ᴗ･˘)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_995",
+      "text": "❣ (●❛3❛●)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_996",
+      "text": "ෆ⃛(ˇᵋ ˇෆೄ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_997",
+      "text": "ෆ⃛(ᶿ̴͈᷇◟̵◞̵˂͈᷆ ფ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_998",
+      "text": "(σ̴̶̷̤͡. σ̴̶̷̤͡)ෆ⃛",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_999",
+      "text": "l 𐊮:)و ̑̑ ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1000",
+      "text": "( ˊᐡˋ )♡.°⑅",
+      "tags": [
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "love_1001",
+      "text": "◟̄◞̄❤︎",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1002",
+      "text": "⎝⎛♥‿♥⎞⎠",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1003",
+      "text": "˃̶͈◡˂̶͈",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1004",
+      "text": "( っ꒪⌓꒪)っ—̳͟͞͞♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1005",
+      "text": "ʚ(ɔˆз(ˆ⌣ˆc)ɞ",
+      "tags": [
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_1006",
+      "text": "(*ꈍᴗꈍ)⁾⁾",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1007",
+      "text": "˙˚ʚ(´◡`)ɞ˚˙",
+      "tags": [
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_1008",
+      "text": "˙˚ʚ('◡')ɞ˚˙",
+      "tags": [
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_1009",
+      "text": "ʚ˘◡˘ɞ",
+      "tags": [
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_1010",
+      "text": "(⺣ﻌ⺣)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1011",
+      "text": "(∗´ ᨔ `∗)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1012",
+      "text": "(⁄ ⁄•⁄ꇴ⁄•⁄ ⁄)⁄",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_1013",
+      "text": "(⁄ ⁄•⁄ω⁄•⁄ ⁄)⁄",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_1014",
+      "text": "(⭑❛ั 𓏔❛ั )",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1015",
+      "text": "(˶⸃ ⴰ⸃˶)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1016",
+      "text": "(⑉• ༝ •⑉)*:･。",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1017",
+      "text": "⸜(♡ ॑ᗜ ॑♡)⸝",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1018",
+      "text": "( °ྌྏ° ) ҉♡(ᳮ᳭᳹᳓ )*:･ﾟ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1019",
+      "text": "♡°⌒(⭒ᵔ દ ᵔ⭒)ノ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1020",
+      "text": "*ଘ(♡̷ • • )੭̸ ‧ෆ ෆ ෆ",
+      "tags": [
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_1021",
+      "text": "(⸝⸝ᵒ̴̶̷ .̫ ᵒ̴̶̷⸝⸝)♡",
+      "tags": [
+        "blush",
+        "love",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "love_1022",
+      "text": "ෆ˃̵͈̑ᴗ˂̵͈̑ෆ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1023",
+      "text": "૮ • ﻌ -ა ♥",
+      "tags": [
+        "animal",
+        "dog",
+        "love"
+      ]
+    },
+    {
+      "id": "love_1024",
+      "text": "⁎⁍̴̆Ɛ⁍̴̆⁎",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1025",
+      "text": "❛˓◞˂̵✧❤",
+      "tags": [
+        "love",
+        "star"
+      ]
+    },
+    {
+      "id": "love_1026",
+      "text": "( ɞ̴̶̷ ｡ ɞ̴̶̷ ) ‧˚₊❤︎",
+      "tags": [
+        "love",
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_1027",
+      "text": "ෆ'ᴗ'ෆ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1028",
+      "text": "ෆ´・ᴗ・`ෆ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1029",
+      "text": "(ෆ>ᴗ<ෆ)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1030",
+      "text": "ෆ•͈ᴗ•͈ෆ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1031",
+      "text": "(ෆ`ᵕ´ෆ)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1032",
+      "text": "(◞˃ᆺ˂)◞♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1033",
+      "text": "ʚ(ෆ❛ั▿❛ัʃƪ)ɞᵗᑋᵃᐢᵏ ᵞᵒᵘ*",
+      "tags": [
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_1034",
+      "text": "♥.̮♥",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1035",
+      "text": "⌒.⌒ ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1036",
+      "text": "( ʃƪ˘ﻬ˘)♥(˘ε˘ʃƪ)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1037",
+      "text": "(ʃƪ˘//³/˘)♡",
+      "tags": [
+        "blush",
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_1038",
+      "text": "( ʃƪ˘3˘)❛ ہ ❛⋆)",
+      "tags": [
+        "love",
+        "star"
+      ]
+    },
+    {
+      "id": "love_1039",
+      "text": "( ʃƪꈍﻬꈍ)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1040",
+      "text": "(˘o˘)(˘ε˘ )",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1041",
+      "text": "（´・｀ ）♡♡ʾʾ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1042",
+      "text": "ෆ˃̶͈̑◡˂̶͈̑ෆ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1043",
+      "text": "ෆ˃̶͈̑.˂̶͈̑ෆ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1044",
+      "text": "꒰ •⸝⸝⸝⸝⸝⸝⸝• ꒱",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_1045",
+      "text": "(〃ꇴ〃)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1046",
+      "text": "(˘ ˘ ˘)ෆ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1047",
+      "text": "՞ ⸝⸝>  ̫ <⸝⸝ ՞⸜ ♡ ⸝",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_1048",
+      "text": "(꜆ ˙-˙ )꜆ ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1049",
+      "text": "（˶ᵔᵕᵔ˶)♡ᐝ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1050",
+      "text": "( ◜ᴗ◝ )♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1051",
+      "text": "(﹡ˆ__ˆ﹡）",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1052",
+      "text": "(⑉°з°)-♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1053",
+      "text": "(〃´-`〃)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1054",
+      "text": "(◦︎˙-˙◦︎)♥",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1055",
+      "text": "˙ꈊ˙)/♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1056",
+      "text": "ఇ ◝‿◜ ఇ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1057",
+      "text": "σ̴̶̷̤ . σ̴̶̷̤ ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1058",
+      "text": "σ̴̶̷̤ .̫ σ̴̶̷̤",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1059",
+      "text": "(๑ර ₃ ර)♥",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1060",
+      "text": "(｡☌ᴗ☌｡)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1061",
+      "text": "(˶‾᷄ꈊ‾᷅˵) ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1062",
+      "text": "♡ԅ₍ᐢ⸝⸝ᵕ·̮ ᵕ⸝⸝ᐢ₎",
+      "tags": [
+        "animal",
+        "blush",
+        "love",
+        "rabbit"
+      ]
+    },
+    {
+      "id": "love_1063",
+      "text": "(｡≍ฺ‿≍)⚟ʜᴇʜ♥",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1064",
+      "text": "❀ܓ(｡◠ ꇴ ◠｡ )",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_1065",
+      "text": "(❛◡˂̵ ̑̑✧)",
+      "tags": [
+        "love",
+        "star"
+      ]
+    },
+    {
+      "id": "love_1066",
+      "text": "⌒°ʚ(ෆ❛ั ᴗ ❛ัʃƪ)ɞ♡°⌒",
+      "tags": [
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_1067",
+      "text": "(　ˆ̑‵̮ˆ̑　)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1068",
+      "text": "（⸝⸝⸝ ̑ ̑⸝⸝⸝ ）",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_1069",
+      "text": "{•••♥˚₊*(ˊo̶̶̷̤ .̫ o̴̶̷̤ˋ)*₊˚",
+      "tags": [
+        "love",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "love_1070",
+      "text": "୨୧( ์ ᴗ ์ )୨୧\"",
+      "tags": [
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "love_1071",
+      "text": "(˶ ᵔ ̫ ᵔ ˶) ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1072",
+      "text": "(ˊᵒ̴̶̷̤ ꇴ ᵒ̴̶̷̤ˋ)و♥️",
+      "tags": [
+        "love",
+        "sparkling-eyes"
+      ]
+    },
+    {
+      "id": "love_1073",
+      "text": "˚ꯁ*₊ ૮₍˶• . • ⑅₎ა",
+      "tags": [
+        "animal",
+        "dog",
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "love_1074",
+      "text": "( ⋆•ิ ᴈ-ิ(ᵕ❥ ᵕ⁎ ॢ)",
+      "tags": [
+        "love",
+        "star"
+      ]
+    },
+    {
+      "id": "love_1075",
+      "text": "(ˆˇˆ)-c<˘ˑ˘)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1076",
+      "text": "*ଘ( ॢᵕ꒶̮ᵕ(꒡ᵋ ꒡ღ)zZ‥",
+      "tags": [
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_1077",
+      "text": "♡´͈ॢ ᵌˋ͈ॢꉧ´͈ॢᵋ ˋ͈ॢ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1078",
+      "text": "ღˇ◡ˇ(ᵕ꒶̮ᵕෆ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1079",
+      "text": "( ˘ω˘ )☞♡☜( ˘ω˘ )",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1080",
+      "text": "( ᵕ̤ɜ)ᵕ̤ૢᴗᵕ̤ૢ )",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1081",
+      "text": "(⁎⁍̴̛͂▿⁍̴̛͂⁎)*✲ﾟ*｡⋆♡",
+      "tags": [
+        "love",
+        "star"
+      ]
+    },
+    {
+      "id": "love_1082",
+      "text": "(⋆◗̑◡◗̑)⸝♡⃛⸜(◖̑◡◖̑⋆)",
+      "tags": [
+        "love",
+        "star"
+      ]
+    },
+    {
+      "id": "love_1083",
+      "text": "٩(๑•◡-๑)۶ⒽⓤⒼ❤",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1084",
+      "text": "(￣ε￣＠)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1085",
+      "text": "(ﾉ´з｀)ノ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1086",
+      "text": "(ෆ❛ัᵌ❛ัෆ)°",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1087",
+      "text": "❤⃛ヾ(๑❛ ▿ ◠๑ )",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1088",
+      "text": "(Ɔ ˘⌣˘)♥(˘⌣˘ C)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1089",
+      "text": "( ๓´╰╯`๓)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1090",
+      "text": "♡〜٩( ˃́▿˂̀ )۶〜♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1091",
+      "text": "( ⸝⸝•ᴗ•⸝⸝ )੭♡",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_1092",
+      "text": "( ⸝⸝•｡•⸝⸝ )",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_1093",
+      "text": "(╭☞• ⍛• )╭☞♥︎",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1094",
+      "text": "⁄(⁄⑅ॢ⁄˃̶͈̀⁄௰⁄˂̶͈́⁄⑅ॢ⁄)⁄",
+      "tags": [
+        "blush",
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "love_1095",
+      "text": "ପ(๑•̀ᴗ-♡ॢ)fෆr yෆu೨⋆✩",
+      "tags": [
+        "love",
+        "star",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_1096",
+      "text": "ʚ♡⃛ɞLᵒᵛᵉᵧₒᵤʚ♡⃛ɞ(ू•ᴗ•ू❁)",
+      "tags": [
+        "flower",
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_1097",
+      "text": "*ଯ( ॢᵕ꒶̮ᵕ)ॢഒ*♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1098",
+      "text": "(ෆ`꒳´ෆ) ˡºᵛᵉ❤⃛",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1099",
+      "text": "♡͙♡͚₍⸉ॢ⸍͕͈ ˕̫ ⸌͔͈⸊ॢ₎♡͚♡͙",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1100",
+      "text": "˖˚˳⌖ ଘ( ॢ ᴗ͈ ̫ ᴗ͈ )ॢ⌖ ˖° ♡",
+      "tags": [
+        "love",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_1101",
+      "text": "( ๑॔˃ ॢ‧̫˂)ॢ♡̷˚",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1102",
+      "text": "(ㅅ ´• Ꮂ•`)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1103",
+      "text": "(͒ ॢ ›⚇‹ ॢ)͒୭♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1104",
+      "text": "♡〜٩( ˃́▿˂̀ )۶〜♡ .+:｡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1105",
+      "text": "ℓ࿆࿆࿆ෆ࿆౮࿆୧࿆♡࿆༝࿆༚࿆༝࿆༚࿆",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1106",
+      "text": "(●´•₎౩•` )",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1107",
+      "text": "(✿˘艸˘✿)",
+      "tags": [
+        "flower",
+        "love"
+      ]
+    },
+    {
+      "id": "love_1108",
+      "text": "(˶˘ᴗ˘)❛ε❛๑)♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1109",
+      "text": "(✿˶˘ ³˘)❛ε❛ ˶ )",
+      "tags": [
+        "flower",
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_1110",
+      "text": "꒰ ˘ ³˘꒱♡",
+      "tags": [
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_1111",
+      "text": "(ˆ3(ˆᵕˆ๑)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1112",
+      "text": "( ≧ᴗ≦)(˘ᴗ˘๑)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1113",
+      "text": "(ꈍᴗꈍ)ε｀*)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1114",
+      "text": "(๑ˆ˶³(˘ε˘✿)",
+      "tags": [
+        "flower",
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_1115",
+      "text": "( ･ิ◡･ิ)ε ･ิ  )",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1116",
+      "text": "(✿˶˘ ³˘)(∪๑ᵔﻌᵔ)",
+      "tags": [
+        "flower",
+        "kiss",
+        "love"
+      ]
+    },
+    {
+      "id": "love_1117",
+      "text": "(๑ᴖ ᴈ ᴖ)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1118",
+      "text": "(꒪ัں꒪ั)♥",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1119",
+      "text": "(ˁ '} {' ˀ)",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1120",
+      "text": "(੭♡ڡ♡)੭・°‧ ﾟ❤",
+      "tags": [
+        "love",
+        "tongue-out"
+      ]
+    },
+    {
+      "id": "love_1121",
+      "text": "( Ꙭ)⸝ෆ",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1122",
+      "text": "ᡗྀི𓈒ɞ̴̶̷ ܁̫ ɞ̴̶̷ 𓈒ྀི੭֯♡݂",
+      "tags": [
+        "love",
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_1123",
+      "text": "♡ﾞ𑁦 ܁͚ 𑁦ﾞაྀི",
+      "tags": [
+        "animal",
+        "dog",
+        "love"
+      ]
+    },
+    {
+      "id": "love_1124",
+      "text": "𑙕ྀི.◜ ༥ ◝ 𐰉݁",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1125",
+      "text": "♡ ྀི݂ᴖ ·̫ ᴖˆ♡",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1126",
+      "text": "𓍼 ྀི݁݀꒰𓂂っ·̫ ɞ̴̶̷ ꒱ིྀ১݂♡",
+      "tags": [
+        "love",
+        "sparkling-eyes",
+        "wings"
+      ]
+    },
+    {
+      "id": "love_1127",
+      "text": "݂₍ᐢമ ·̫ മᐢ₎ׁ♡",
+      "tags": [
+        "animal",
+        "love",
+        "rabbit"
+      ]
+    },
+    {
+      "id": "love_1128",
+      "text": "｡ˆ⸝⸝. ݂ .⸝⸝ˆ𓈒ׁ♡",
+      "tags": [
+        "blush",
+        "love"
+      ]
+    },
+    {
+      "id": "love_1129",
+      "text": "♡݁｡ᡘ֯ .ܸ ݂ .ܸ ྀི১݂",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1130",
+      "text": "♡ׁ◜ o ◝݂ ྀི১",
+      "tags": [
+        "love"
+      ]
+    },
+    {
+      "id": "love_1131",
+      "text": "♡𑙕ྀི ݁𓈒. .𓈒 ︠ຽཾ୨ৎ",
+      "tags": [
+        "love",
+        "ribbon"
+      ]
+    },
+    {
+      "id": "love_1132",
+      "text": "( •̯́ .̮.̮ •̯̀) ♥",
+      "tags": [
+        "love"
       ]
     }
   ]
