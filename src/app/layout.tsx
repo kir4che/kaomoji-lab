@@ -9,6 +9,8 @@ import Header from '@/components/organisms/Header';
 import { LanguageProvider } from '@/contexts/LanguageContext';
 import { ToastProvider } from '@/contexts/ToastContext';
 import { t } from '@/lib/i18n';
+import { formatRoundedCount, OG_IMAGE_URL, SITE_URL_OBJ } from '@/lib/seo';
+import { readIndexFile } from '@/services/dataService';
 import type { Language } from '@/types/Language';
 import { HtmlLangSync } from '@/components/atoms/HtmlLangSync';
 
@@ -28,21 +30,23 @@ const notoColorEmoji = Noto_Color_Emoji({
   display: 'swap',
 });
 
-const siteUrl = new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://kaomojilab.vercel.app/');
-const ogImageUrl = new URL('/images/og-image.png', siteUrl).toString();
-
 export async function generateMetadata(): Promise<Metadata> {
   const lang: Language = 'zh-tw';
+  const indexData = await readIndexFile();
+  const count = formatRoundedCount(indexData.totalItems ?? 0);
 
   const keywords = t('metaKeywords', lang) || '';
+  const description = t('metaDescription', lang, { count });
+  const ogDescription = t('metaOgDescription', lang, { count });
+  const twitterDescription = t('metaTwitterDescription', lang, { count });
 
   return {
-    metadataBase: siteUrl,
+    metadataBase: SITE_URL_OBJ,
     title: {
       default: t('metaDefaultTitle', lang),
       template: `%s - ${t('metaDefaultTitle', lang)}`,
     },
-    description: t('metaDescription', lang),
+    description,
     keywords: keywords.split(','),
     creator: t('metaDefaultTitle', lang),
     authors: [{ name: t('metaDefaultTitle', lang) }],
@@ -55,12 +59,12 @@ export async function generateMetadata(): Promise<Metadata> {
     manifest: '/manifest.json',
     openGraph: {
       title: t('metaDefaultTitle', lang),
-      description: t('metaOgDescription', lang),
+      description: ogDescription,
       url: '/',
       siteName: t('metaDefaultTitle', lang),
       images: [
         {
-          url: ogImageUrl,
+          url: OG_IMAGE_URL,
           width: 1200,
           height: 630,
           alt: 'Kaomoji Lab',
@@ -72,8 +76,8 @@ export async function generateMetadata(): Promise<Metadata> {
     twitter: {
       card: 'summary_large_image',
       title: t('metaDefaultTitle', lang),
-      description: t('metaTwitterDescription', lang),
-      images: [ogImageUrl],
+      description: twitterDescription,
+      images: [OG_IMAGE_URL],
     },
   };
 }
@@ -81,7 +85,6 @@ export async function generateMetadata(): Promise<Metadata> {
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  maximumScale: 1,
   themeColor: '#ffffff',
 };
 

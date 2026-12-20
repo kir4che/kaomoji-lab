@@ -3,7 +3,10 @@ import path from 'path';
 
 import type { Metadata } from 'next';
 
+import JsonLd from '@/components/atoms/JsonLd';
+import Breadcrumb from '@/components/molecules/Breadcrumb';
 import { t } from '@/lib/i18n';
+import { buildCollectionPageJsonLd, buildOgAndTwitter, SITE_NAME } from '@/lib/seo';
 import { getAllTags, readIndexFile } from '@/services/dataService';
 import type { CategoryData, IndexData, Tag } from '@/types/Kaomoji';
 import type { Language } from '@/types/Language';
@@ -19,20 +22,21 @@ interface TagInfo {
 
 export async function generateMetadata(): Promise<Metadata> {
   const lang: Language = 'zh-tw';
+  const title = t('metaTagTitle', lang);
+  const description = t('metaTagDescription', lang);
 
   return {
-    title: t('metaTagTitle', lang),
-    description: t('metaTagDescription', lang),
+    title,
+    description,
     keywords: t('metaTagKeywords', lang).split(','),
     alternates: {
       canonical: '/tag',
     },
-    openGraph: {
+    ...buildOgAndTwitter({
       title: t('metaTagOgTitle', lang),
       description: t('metaTagOgDescription', lang),
-      type: 'website',
-      url: '/tag',
-    },
+      path: '/tag',
+    }),
   };
 }
 
@@ -66,7 +70,26 @@ const TagPageContainer = async () => {
     }))
     .sort((a, b) => b.count - a.count);
 
-  return <TagPage allTags={tagInfo} />;
+  const breadcrumbs = [
+    { name: SITE_NAME, path: '/' },
+    { name: '標籤一覽', path: '/tag' },
+  ];
+
+  return (
+    <>
+      <JsonLd
+        data={buildCollectionPageJsonLd({
+          name: t('metaTagTitle', 'zh-tw'),
+          description: t('metaTagDescription', 'zh-tw'),
+          path: '/tag',
+          itemCount: tagInfo.length,
+          breadcrumbs,
+        })}
+      />
+      <Breadcrumb items={breadcrumbs} />
+      <TagPage allTags={tagInfo} />
+    </>
+  );
 };
 
 export default TagPageContainer;

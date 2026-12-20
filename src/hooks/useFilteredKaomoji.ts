@@ -2,6 +2,7 @@ import { useMemo } from 'react';
 
 import type { KaomojiItem, CategoryData, Tag } from '@/types/Kaomoji';
 import { useAllTags } from '@/hooks/useAllTags';
+import { TAG_SEARCH_SYNONYMS } from '@/lib/searchSynonyms';
 
 const isDev = process.env.NODE_ENV === 'development';
 const EMPTY_CHECKED_KAOMOJI_IDS = new Set<string>();
@@ -9,6 +10,7 @@ const EMPTY_CHECKED_KAOMOJI_IDS = new Set<string>();
 interface UseFilteredKaomojiParams {
   sourceKaomojis: KaomojiItem[];
   allCategories?: CategoryData[];
+  categoryNamesByItemId?: Map<string, string[]>;
   searchTerm?: string;
   selectedCategory?: string;
   filterTag?: string | string[];
@@ -21,97 +23,146 @@ interface UseFilteredKaomojiParams {
 const normalize = (value: string) =>
   value.normalize('NFKC').trim().replace(/\s+/g, ' ').toLowerCase();
 
-// 建立 tag id → 各種名稱寫法 的對照表，讓搜尋時不管輸入「happy」「Happy」「holding-hands」「holding hands」都能找到對應的標籤。
+// 建立 tag id → 各種名稱與口語同義詞 的對照表
 const buildTagIdToNamesMap = (allTags: Tag[]) => {
   const tagIdToNamesMap = new Map<string, string[]>();
 
   allTags.forEach((tag) => {
     if (!tag.id || !tag.name) return;
-    const names: string[] = [];
+    const names = new Set<string>();
 
     const addName = (name: string) => {
       const n = normalize(name);
-      names.push(name, n);
+      if (!n) return;
+      names.add(name.toLowerCase());
+      names.add(n);
       // 空格和連字號互換，讓「holding-hands」也能搜到「holding hands」
-      if (name.includes(' ')) names.push(name.replace(/ /g, '-').toLowerCase());
-      else if (name.includes('-')) names.push(name.replace(/-/g, ' ').toLowerCase());
+      if (n.includes(' ')) names.add(n.replace(/ /g, '-'));
+      else if (n.includes('-')) names.add(n.replace(/-/g, ' '));
     };
 
+    addName(tag.id);
     if (tag.name.en) addName(tag.name.en);
     if (tag.name['zh-tw']) addName(tag.name['zh-tw']);
 
-    tagIdToNamesMap.set(tag.id, names);
+    const synonyms = TAG_SEARCH_SYNONYMS[tag.id];
+    if (synonyms) {
+      synonyms.forEach(addName);
+    }
+
+    tagIdToNamesMap.set(tag.id, Array.from(names));
   });
 
   return tagIdToNamesMap;
 };
 
-// 檢查顏文字的標籤名稱是否包含搜尋詞
+// 檢查顏文字的標籤名稱（含同義詞）是否包含搜尋詞
 const matchesTagName = (tagIds: string[], query: string, map: Map<string, string[]>) =>
   tagIds.some((id) => (map.get(id) || []).some((name) => name.includes(query)));
 
-// 解析搜尋詞，支援多個詞 = AND，+term = 計數，-term = 排除。
-const matchesAndTerms = (text: string, segment: string): boolean => {
+// 檢查顏文字所屬分類名稱是否包含搜尋詞
+const matchesCategoryName = (categoryNames: string[] | undefined, query: string) =>
+  !!categoryNames && categoryNames.some((name) => name.includes(query));
+
+interface ItemMatchContext {
+  text: string;
+  tags: string[];
+  id: string;
+  categoryNames?: string[];
+  map: Map<string, string[]>;
+}
+
+const matchesSingleToken = (ctx: ItemMatchContext, rawToken: string): boolean => {
+  const q = rawToken.toLowerCase();
+  if (!q) return true;
+
+  if (
+    matchesTagName(ctx.tags, q, ctx.map) ||
+    matchesCategoryName(ctx.categoryNames, q) ||
+    ctx.text.includes(q) ||
+    ctx.id.includes(q)
+  ) {
+    return true;
+  }
+
+  if (q.includes(' ')) {
+    const dashed = q.replace(/ /g, '-');
+    if (
+      matchesTagName(ctx.tags, dashed, ctx.map) ||
+      matchesCategoryName(ctx.categoryNames, dashed) ||
+      ctx.text.includes(dashed) ||
+      ctx.id.includes(dashed)
+    ) {
+      return true;
+    }
+  } else if (q.includes('-')) {
+    const spaced = q.replace(/-/g, ' ');
+    if (
+      matchesTagName(ctx.tags, spaced, ctx.map) ||
+      matchesCategoryName(ctx.categoryNames, spaced) ||
+      ctx.text.includes(spaced) ||
+      ctx.id.includes(spaced)
+    ) {
+      return true;
+    }
+  }
+
+  return false;
+};
+
+// 解析搜尋詞：支援多個詞 = AND（同時比對標籤/同義詞/分類/顏文字）、+term = 字元出現次數、-term = 排除。
+const matchesAndTerms = (ctx: ItemMatchContext, segment: string): boolean => {
   const terms = segment.split(/\s+/).filter(Boolean);
-  const termCounts: Record<string, number> = {};
+  const exactCharCounts: Record<string, number> = {};
+  const includeTerms: string[] = [];
   const excludeTerms: string[] = [];
 
   terms.forEach((term) => {
-    if (term.startsWith('-')) {
+    if (term.startsWith('-') && term.length > 1) {
       excludeTerms.push(term.slice(1).toLowerCase());
+    } else if (term.startsWith('+') && term.length > 1) {
+      const keyword = term.slice(1).toLowerCase();
+      exactCharCounts[keyword] = (exactCharCounts[keyword] ?? 0) + 1;
     } else {
-      const keyword = (term.startsWith('+') ? term.slice(1) : term).toLowerCase();
-      termCounts[keyword] = (termCounts[keyword] ?? 0) + 1;
+      includeTerms.push(term.toLowerCase());
     }
   });
 
-  // 每個關鍵詞在顏文字中出現次數要夠
-  const passesInclude = Object.entries(termCounts).every(([term, count]) => {
+  // 1. +term：要求顏文字本體中出現足夠次數
+  const passesExactCounts = Object.entries(exactCharCounts).every(([term, count]) => {
     const escaped = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const matches = text.match(new RegExp(escaped, 'g'));
+    const matches = ctx.text.match(new RegExp(escaped, 'g'));
     return matches ? matches.length >= count : false;
   });
+  if (!passesExactCounts) return false;
+
+  // 2. 一般多詞 AND：每個詞都要命中標籤、同義詞、分類或顏文字本體
+  const passesInclude = includeTerms.every((term) => matchesSingleToken(ctx, term));
   if (!passesInclude) return false;
 
-  // 不能包含被排除的詞
-  return !excludeTerms.some((t) => text.includes(t));
+  // 3. -term：不能命中標籤、分類或顏文字本體
+  return !excludeTerms.some((term) => matchesSingleToken(ctx, term));
 };
 
 // 檢查顏文字是否符合搜尋詞的條件
-const matchesSegment = (
-  text: string,
-  tags: string[],
-  id: string,
-  segment: string,
-  map: Map<string, string[]>
-): boolean => {
-  const q = segment.toLowerCase();
-
-  // 先檢查最簡單的：標籤名稱或顏文字內容直接包含搜尋詞
-  if (matchesTagName(tags, q, map)) return true;
-  if (text.includes(q) || id.includes(q)) return true;
-
-  // 若搜尋詞包含空格/連字號，把兩種寫法都試試。
-  const qVariants = [q];
-  if (q.includes(' ')) qVariants.push(q.replace(/ /g, '-'));
-  else if (q.includes('-')) qVariants.push(q.replace(/-/g, ' '));
-
-  for (const v of qVariants) {
-    if (matchesTagName(tags, v, map)) return true;
-    if (text.includes(v) || id.includes(v)) return true;
+const matchesSegment = (ctx: ItemMatchContext, segment: string): boolean => {
+  // 進階搜尋：包含空白、+計數 或 -排除 時走多詞解析
+  if (segment.includes(' ') || segment.startsWith('+') || segment.startsWith('-')) {
+    // 若整個片語剛好是一個完整的標籤/同義詞（例如「holding hands」），直接命中
+    if (!segment.startsWith('+') && !segment.startsWith('-') && matchesSingleToken(ctx, segment)) {
+      return true;
+    }
+    return matchesAndTerms(ctx, segment);
   }
 
-  // 進階搜尋：多個詞 = AND，+term = 計數，-term = 排除。
-  if (segment.includes(' ') || segment.startsWith('+') || segment.startsWith('-'))
-    return matchesAndTerms(text, segment);
-
-  return false;
+  return matchesSingleToken(ctx, segment);
 };
 
 // 對顏文字列表套用分類、標籤、檢查狀態與進階搜尋篩選
 export const useFilteredKaomoji = ({
   sourceKaomojis,
   allCategories,
+  categoryNamesByItemId,
   searchTerm = '',
   selectedCategory = '',
   filterTag = '',
@@ -189,17 +240,16 @@ export const useFilteredKaomoji = ({
         .map((s) => s.trim())
         .filter(Boolean);
 
-      items = items.filter((item) =>
-        orSegments.some((seg) =>
-          matchesSegment(
-            item.text.toLowerCase(),
-            item.tags,
-            item.id.toLowerCase(),
-            seg,
-            tagIdToNamesMap
-          )
-        )
-      );
+      items = items.filter((item) => {
+        const ctx: ItemMatchContext = {
+          text: item.text.toLowerCase(),
+          tags: item.tags,
+          id: item.id.toLowerCase(),
+          categoryNames: categoryNamesByItemId?.get(item.id),
+          map: tagIdToNamesMap,
+        };
+        return orSegments.some((seg) => matchesSegment(ctx, seg));
+      });
     }
 
     // 5. 篩選已標記 / 未標記
@@ -215,6 +265,7 @@ export const useFilteredKaomoji = ({
   }, [
     sourceKaomojis,
     allCategories,
+    categoryNamesByItemId,
     selectedCategory,
     filterTag,
     filterMode,

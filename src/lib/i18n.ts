@@ -128,28 +128,30 @@ const translations: Translations = {
     en: 'A collection of {count}+ kaomojis, copy and paste with one click!',
   },
   footerText: {
-    'zh-tw': '© 2025 顏文字實驗室 All rights reserved.',
-    en: '© 2025 Kaomoji Lab All rights reserved.',
+    'zh-tw': '© 2026 顏文字實驗室 All rights reserved.',
+    en: '© 2026 Kaomoji Lab All rights reserved.',
   },
   metaHomeTitle: {
-    'zh-tw': '顏文字實驗室',
-    en: 'Kaomoji Lab',
+    'zh-tw': '顏文字實驗室｜{count} 可愛特殊顏文字一鍵複製',
+    en: 'Kaomoji Lab | {count} Cute Kaomoji Copy & Paste',
   },
   metaHomeDescription: {
-    'zh-tw': '顏文字實驗室',
-    en: 'Kaomoji Lab',
+    'zh-tw':
+      '收錄超過 {count} 款可愛、搞笑、冷門與特殊顏文字 (Kaomoji)，涵蓋 21 種分類與 150+ 風格標籤，免費一鍵複製貼上，適用於 Threads、IG 與 LINE (｡◕‿◕｡)',
+    en: 'Discover {count} cute, funny, and rare Japanese Kaomoji across 21 categories and 150+ tags. Free one-click copy and paste for Threads, Instagram, and chat (｡◕‿◕｡)',
   },
   metaHomeKeywords: {
-    'zh-tw': '顏文字,顏文字實驗室,Kaomoji,可愛顏文字,特殊符號,表情符號,一鍵複製',
-    en: 'Kaomoji,Kaomoji Lab,cute kaomoji,special symbols,emoticons,one-click copy',
+    'zh-tw': '顏文字,顏文字實驗室,Kaomoji,可愛顏文字,特殊符號,冷門顏文字,表情符號,一鍵複製',
+    en: 'Kaomoji,Kaomoji Lab,cute kaomoji,rare kaomoji,special symbols,emoticons,one-click copy',
   },
   metaHomeOgTitle: {
-    'zh-tw': '顏文字實驗室',
-    en: 'Kaomoji Lab',
+    'zh-tw': '顏文字實驗室｜{count} 可愛特殊顏文字一鍵複製',
+    en: 'Kaomoji Lab | {count} Cute Kaomoji Copy & Paste',
   },
   metaHomeOgDescription: {
-    'zh-tw': '顏文字實驗室',
-    en: 'Kaomoji Lab',
+    'zh-tw':
+      '收錄超過 {count} 款可愛、搞笑、冷門與特殊顏文字，支援分類與標籤快速搜尋、一鍵複製貼上 (｡◕‿◕｡)',
+    en: 'Discover {count} cute, funny, and rare Kaomoji with category & tag search and one-click copy (｡◕‿◕｡)',
   },
   exploreMore: {
     'zh-tw': '探索更多',
@@ -305,20 +307,20 @@ const translations: Translations = {
   },
   metaDescription: {
     'zh-tw':
-      '收藏超過 6000+ 可愛顏文字 (Kaomoji)，支援一鍵複製，按分類和標籤瀏覽，輕鬆找到喜歡的顏文字 (｡◕‿◕｡)',
-    en: 'A collection of 6000+ cute Kaomoji, supports one-click copy, browse by category and tag, and easily find your favorite Kaomoji (｡◕‿◕｡)',
+      '收藏超過 {count} 款可愛顏文字 (Kaomoji)，支援一鍵複製，按分類和標籤瀏覽，輕鬆找到喜歡的顏文字 (｡◕‿◕｡)',
+    en: 'A collection of {count} cute Kaomoji, supports one-click copy, browse by category and tag, and easily find your favorite Kaomoji (｡◕‿◕｡)',
   },
   metaKeywords: {
     'zh-tw': '顏文字,Kaomoji,可愛顏文字,特殊符號,表情符號,一鍵複製',
     en: 'Kaomoji,cute kaomoji,special symbols,emoticons,one-click copy',
   },
   metaOgDescription: {
-    'zh-tw': '收藏超過 6000+ 可愛顏文字 (Kaomoji)，一鍵複製，輕鬆找到喜歡的顏文字 (｡◕‿◕｡)',
-    en: 'A collection of 6000+ cute Kaomoji, one-click copy, and easily find your favorite Kaomoji (｡◕‿◕｡)',
+    'zh-tw': '收藏超過 {count} 款可愛顏文字 (Kaomoji)，一鍵複製，輕鬆找到喜歡的顏文字 (｡◕‿◕｡)',
+    en: 'A collection of {count} cute Kaomoji, one-click copy, and easily find your favorite Kaomoji (｡◕‿◕｡)',
   },
   metaTwitterDescription: {
-    'zh-tw': '收藏超過 6000+ 可愛顏文字 (Kaomoji)，一鍵複製，輕鬆找到喜歡的顏文字 (｡◕‿◕｡)',
-    en: 'A collection of 6000+ cute Kaomoji, one-click copy, and easily find your favorite Kaomoji (｡◕‿◕｡)',
+    'zh-tw': '收藏超過 {count} 款可愛顏文字 (Kaomoji)，一鍵複製，輕鬆找到喜歡的顏文字 (｡◕‿◕｡)',
+    en: 'A collection of {count} cute Kaomoji, one-click copy, and easily find your favorite Kaomoji (｡◕‿◕｡)',
   },
   metaGeneratorTitle: {
     'zh-tw': '顏文字產生器',
