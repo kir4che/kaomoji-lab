@@ -51,14 +51,10 @@ const TagPageClient = ({
       <section className="mb-4 space-y-2.5 sm:space-y-3 text-center">
         <h1>{pageHeading}</h1>
         <p className="text-sm text-gray-500">
-          {t('tagPageDescription', lang, { count: kaomojis.length })}
+          {lang === 'zh-tw'
+            ? `收錄 ${kaomojis.length.toLocaleString()} 款「${tagName}」顏文字，點擊即可一鍵複製`
+            : t('tagPageDescription', lang, { count: kaomojis.length })}
         </p>
-        {lang === 'zh-tw' && (
-          <p className="mx-auto max-w-2xl text-xs sm:text-sm text-gray-500 leading-relaxed">
-            收錄 {kaomojis.length.toLocaleString()} 款「{tagName}
-            」標籤顏文字，支援點擊一鍵複製，輕鬆貼上到 Threads、IG、LINE 聊天與貼文。
-          </p>
-        )}
       </section>
       <section className="w-full mx-auto xs:max-w-96" role="search">
         <Input

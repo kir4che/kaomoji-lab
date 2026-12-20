@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 
 import JsonLd from '@/components/atoms/JsonLd';
-import Breadcrumb from '@/components/molecules/Breadcrumb';
 import { t } from '@/lib/i18n';
 import { buildCollectionPageJsonLd, buildOgAndTwitter, SITE_NAME } from '@/lib/seo';
 import { readIndexFile } from '@/services/dataService';
@@ -56,7 +55,6 @@ const CategoryPageContainer = async () => {
           breadcrumbs,
         })}
       />
-      <Breadcrumb items={breadcrumbs} />
       <CategoryListPage categories={categories} totalKaomojis={totalKaomojis} />
     </>
   );

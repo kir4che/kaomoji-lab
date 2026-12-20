@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from 'next';
-import { Noto_Color_Emoji, Noto_Sans_TC } from 'next/font/google';
+import { Noto_Sans_TC } from 'next/font/google';
 import Script from 'next/script';
 
 import ScrollToTopBtn from '@/components/atoms/ScrollToTopBtn';
@@ -20,13 +20,6 @@ const notoSansTC = Noto_Sans_TC({
   variable: '--font-sans-tc',
   weight: ['400', '500', '600', '700'],
   subsets: ['latin'],
-  display: 'swap',
-});
-
-const notoColorEmoji = Noto_Color_Emoji({
-  variable: '--font-emoji',
-  subsets: ['emoji'],
-  weight: '400',
   display: 'swap',
 });
 
@@ -93,7 +86,7 @@ interface RootLayoutProps {
 }
 
 export default async function RootLayout({ children }: RootLayoutProps) {
-  const fontClasses = [notoSansTC.variable, notoColorEmoji.variable].join(' ');
+  const fontClasses = notoSansTC.variable;
   const lang: Language = 'zh-tw';
 
   return (

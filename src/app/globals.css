@@ -14,9 +14,9 @@
   --breakpoint-xs: 28rem;
 
   --font-sans:
-    var(--font-sans-tc), var(--font-emoji), system-ui, -apple-system, BlinkMacSystemFont,
-    'Segoe UI', 'Segoe UI Symbol', 'Apple Color Emoji', 'Segoe UI Emoji', 'Arial Unicode MS',
-    sans-serif;
+    var(--font-sans-tc), system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    'Segoe UI Symbol', 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji',
+    'Arial Unicode MS', sans-serif;
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);

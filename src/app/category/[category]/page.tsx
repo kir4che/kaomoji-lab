@@ -6,7 +6,6 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 
 import JsonLd from '@/components/atoms/JsonLd';
-import Breadcrumb from '@/components/molecules/Breadcrumb';
 import { buildCollectionPageJsonLd, buildOgAndTwitter, SITE_NAME } from '@/lib/seo';
 import { readIndexFile } from '@/services/dataService';
 import type { CategoryData, CategorySummary, Tag } from '@/types/Kaomoji';
@@ -128,7 +127,6 @@ const CategoryPage = async ({ params }: CategoryPageProps) => {
           breadcrumbs,
         })}
       />
-      <Breadcrumb items={breadcrumbs} />
       <CategoryPageClient
         categoryData={categoryData}
         relatedTags={relatedTags}

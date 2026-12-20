@@ -109,6 +109,7 @@ const HomePage = async () => {
     }
   }
   const popularTags: { tag: Tag; count: number }[] = (indexData.tags || [])
+    .filter((tag) => tag.id !== 'other')
     .map((tag) => ({ tag, count: tagCountMap.get(tag.id) || 0 }))
     .filter((entry) => entry.count > 0)
     .sort((a, b) => b.count - a.count)
@@ -128,7 +129,7 @@ const HomePage = async () => {
         totalKaomojis={totalKaomojis}
         popularTags={popularTags}
       />
-      <FaqSection title="關於顏文字實驗室（常見問題）" items={HOME_FAQ_ITEMS} />
+      <FaqSection title="常見問題" items={HOME_FAQ_ITEMS} />
     </>
   );
 };

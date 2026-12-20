@@ -1,23 +1,17 @@
-import { useState, useEffect, useLayoutEffect, useRef } from 'react';
+import { memo, useEffect, useState } from 'react';
 
 import { cn } from '@/utils/cn';
 
 interface KaomojiBtnProps {
+  id?: string;
   text: string;
-  onCopy: () => void;
+  onCopy: (text: string, id?: string) => void;
   isCopied: boolean;
   className?: string;
 }
 
-const KaomojiBtn = ({ text, onCopy, isCopied, className }: KaomojiBtnProps) => {
+const KaomojiBtn = ({ id, text, onCopy, isCopied, className }: KaomojiBtnProps) => {
   const [showCopyText, setShowCopyText] = useState(false);
-  const [minWidth, setMinWidth] = useState<number>(0);
-  const btnRef = useRef<HTMLButtonElement>(null);
-
-  // 避免文字變動導致寬度跳動
-  useLayoutEffect(() => {
-    if (btnRef.current) setMinWidth(btnRef.current.offsetWidth);
-  }, [text]);
 
   // 顯示 "Copy!" 過渡效果
   useEffect(() => {
@@ -31,24 +25,28 @@ const KaomojiBtn = ({ text, onCopy, isCopied, className }: KaomojiBtnProps) => {
 
   return (
     <button
-      ref={btnRef}
       type="button"
-      onClick={onCopy}
+      onClick={() => onCopy(text, id)}
       aria-label={`${text}（點擊複製）`}
       aria-live="polite"
       className={cn(
-        'bg-white rounded-lg p-2 shadow text-sm sm:text-base font-medium text-nowrap border-2 border-transparent hover:border-primary-500/25 hover:text-pink-500 focus-visible:ring-2 focus-visible:ring-primary-400 focus-visible:border-transparent transition-colors duration-300',
+        'inline-grid place-items-center bg-white rounded-lg p-2 shadow text-sm sm:text-base font-medium text-nowrap border-2 border-transparent hover:border-primary-500/25 hover:text-pink-500 focus-visible:ring-2 focus-visible:ring-primary-400 focus-visible:border-transparent transition-colors duration-300',
         {
           'text-primary-500 font-medium': showCopyText,
           'shake-animation pulse-glow': isCopied,
         },
         className
       )}
-      style={{ minWidth: minWidth || undefined }}
     >
-      {showCopyText ? 'Copy!' : text}
+      <span className={cn('col-start-1 row-start-1', showCopyText && 'invisible')}>{text}</span>
+      <span
+        aria-hidden={!showCopyText}
+        className={cn('col-start-1 row-start-1', !showCopyText && 'invisible')}
+      >
+        Copy!
+      </span>
     </button>
   );
 };
 
-export default KaomojiBtn;
+export default memo(KaomojiBtn);

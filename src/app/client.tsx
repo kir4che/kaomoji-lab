@@ -29,8 +29,6 @@ interface LoadedKaomojiBundle {
   categoryNamesByItemId: Map<string, string[]>;
 }
 
-const SEARCH_PAGE_SIZE = 120;
-
 const QUICK_SEARCH_CHIPS = {
   'zh-tw': ['貓咪', '愛心', '哭哭', '翻桌', '睡覺', '星星', '比中指', '加油'],
   en: ['Cat', 'Love', 'Crying', 'Table flip', 'Sleepy', 'Star', 'Middle finger', 'Cheer up'],
@@ -105,7 +103,6 @@ const Home = ({ categories, initialKaomojis, totalKaomojis, popularTags }: HomeC
   const [displayedKaomojis, setDisplayedKaomojis] = useState<KaomojiItem[]>(initialKaomojis);
   const [searchTerm, setSearchTerm] = useState('');
   const deferredSearchTerm = useDeferredValue(searchTerm);
-  const [visibleCount, setVisibleCount] = useState(SEARCH_PAGE_SIZE);
   const [isLoadingAll, setIsLoadingAll] = useState(false);
 
   const ensureAllLoaded = useCallback(async () => {
@@ -135,11 +132,6 @@ const Home = ({ categories, initialKaomojis, totalKaomojis, popularTags }: HomeC
     }
   }, [searchTerm, bundle, ensureAllLoaded]);
 
-  // 搜尋關鍵字變更時重設分批顯示數量
-  useEffect(() => {
-    setVisibleCount(SEARCH_PAGE_SIZE);
-  }, [deferredSearchTerm]);
-
   const handleRefresh = async () => {
     if (searchTerm) return;
     const loaded = await ensureAllLoaded();
@@ -156,8 +148,6 @@ const Home = ({ categories, initialKaomojis, totalKaomojis, popularTags }: HomeC
     searchTerm: deferredSearchTerm,
   });
 
-  const visibleKaomojis = isSearching ? filteredKaomojis.slice(0, visibleCount) : filteredKaomojis;
-  const remainingCount = isSearching ? Math.max(0, filteredKaomojis.length - visibleCount) : 0;
   const quickChips = QUICK_SEARCH_CHIPS[lang] ?? QUICK_SEARCH_CHIPS['zh-tw'];
 
   return (
@@ -175,25 +165,13 @@ const Home = ({ categories, initialKaomojis, totalKaomojis, popularTags }: HomeC
               ↻
             </span>
           </button>
-          <div className="relative flex-1">
-            <Input
-              value={searchTerm}
-              onChange={(e) => setSearchTerm(e.target.value)}
-              placeholder={t('searchInputPlaceholder', lang)}
-              aria-label={t('searchInputAriaLabel', lang)}
-              focusEffect
-            />
-            {searchTerm && (
-              <button
-                type="button"
-                onClick={() => setSearchTerm('')}
-                className="absolute inset-y-0 right-3 flex items-center text-gray-400 hover:text-gray-600 text-sm"
-                aria-label="清除搜尋"
-              >
-                ✕
-              </button>
-            )}
-          </div>
+          <Input
+            value={searchTerm}
+            onChange={(e) => setSearchTerm(e.target.value)}
+            placeholder={t('searchInputPlaceholder', lang)}
+            aria-label={t('searchInputAriaLabel', lang)}
+            focusEffect
+          />
         </div>
         <div className="flex flex-wrap items-center justify-center gap-1.5">
           {quickChips.map((chip) => {
@@ -214,64 +192,32 @@ const Home = ({ categories, initialKaomojis, totalKaomojis, popularTags }: HomeC
             );
           })}
         </div>
-        {isSearching && (
+        {isSearching && isLoadingAll && (
           <p className="text-center text-xs text-gray-500" aria-live="polite">
-            {isLoadingAll
-              ? '正在載入完整顏文字庫...'
-              : `找到 ${filteredKaomojis.length.toLocaleString()} 個「${deferredSearchTerm.trim()}」相關顏文字`}
+            正在載入完整顏文字庫...
           </p>
         )}
       </div>
-      {visibleKaomojis.length > 0 ? (
-        <>
-          <KaomojiList
-            kaomojis={visibleKaomojis}
-            onKaomojiCopy={copyToClipboard}
-            copiedId={copiedId}
-            itemClassName="md:text-base"
-            aria-live="polite"
-            aria-label={
-              isSearching
-                ? t('searchResultsAriaLabel', lang, { count: filteredKaomojis.length })
-                : t('recommendedKaomojis', lang)
-            }
-          />
-          {remainingCount > 0 && (
-            <div className="mt-6 text-center">
-              <button
-                type="button"
-                onClick={() => setVisibleCount((prev) => prev + SEARCH_PAGE_SIZE)}
-                className="rounded-full bg-white px-5 py-2 text-sm font-medium text-primary-600 shadow-sm ring-1 ring-primary-200 hover:bg-primary-50 transition-colors"
-              >
-                顯示更多（還有 {remainingCount.toLocaleString()} 個）
-              </button>
-            </div>
-          )}
-        </>
+      {filteredKaomojis.length > 0 ? (
+        <KaomojiList
+          kaomojis={filteredKaomojis}
+          onKaomojiCopy={copyToClipboard}
+          copiedId={copiedId}
+          itemClassName="md:text-base"
+          batchSize={120}
+          aria-live="polite"
+          aria-label={
+            isSearching
+              ? t('searchResultsAriaLabel', lang, { count: filteredKaomojis.length })
+              : t('recommendedKaomojis', lang)
+          }
+        />
       ) : (
-        <div className="py-8 text-center space-y-4">
-          <p className="text-gray-500 text-lg">
-            {isSearching
-              ? t('noKaomojisFoundWithTerm', lang, { term: deferredSearchTerm.trim() })
-              : t('noKaomojisFound', lang)}
-          </p>
-          {isSearching && popularTags.length > 0 && (
-            <div className="space-y-2">
-              <p className="text-xs text-gray-400">試試看這些熱門標籤：</p>
-              <div className="flex flex-wrap justify-center gap-2">
-                {popularTags.slice(0, 8).map(({ tag }) => (
-                  <Link
-                    key={tag.id}
-                    href={`/tag/${encodeURIComponent(tag.id)}`}
-                    className="rounded-full bg-white px-3 py-1 text-xs text-gray-700 shadow-sm ring-1 ring-gray-200 hover:text-primary-600 hover:ring-primary-300 transition-colors"
-                  >
-                    #{tag.name[lang] || tag.name.en}
-                  </Link>
-                ))}
-              </div>
-            </div>
-          )}
-        </div>
+        <p className="text-gray-500 text-lg text-center py-8">
+          {isSearching
+            ? t('noKaomojisFoundWithTerm', lang, { term: deferredSearchTerm.trim() })
+            : t('noKaomojisFound', lang)}
+        </p>
       )}
       <section className="py-8 text-center space-y-6">
         <h2>{t('exploreByCategory', lang)}</h2>

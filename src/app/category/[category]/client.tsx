@@ -45,14 +45,10 @@ const CategoryPageClient = ({
       <section className="mb-4 space-y-2.5 sm:space-y-3 text-center">
         <h1>{pageHeading}</h1>
         <p className="text-sm text-gray-500">
-          {t('kaomojiCountInCategory', lang, { count: categoryData.items.length })}
+          {lang === 'zh-tw'
+            ? `收錄 ${categoryData.items.length.toLocaleString()} 款「${categoryName}」顏文字，點擊即可一鍵複製`
+            : t('kaomojiCountInCategory', lang, { count: categoryData.items.length })}
         </p>
-        {lang === 'zh-tw' && (
-          <p className="mx-auto max-w-2xl text-xs sm:text-sm text-gray-500 leading-relaxed">
-            精選收錄 {categoryData.items.length.toLocaleString()} 款「{categoryName}
-            」主題顏文字，點擊任意表情即可一鍵複製貼上到 Threads、IG、LINE 與 Dcard。
-          </p>
-        )}
       </section>
       <section className="w-full mx-auto xs:max-w-96" role="search">
         <Input

@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 
 import JsonLd from '@/components/atoms/JsonLd';
-import Breadcrumb from '@/components/molecules/Breadcrumb';
 import FaqSection from '@/components/molecules/FaqSection';
 import { t } from '@/lib/i18n';
 import {
@@ -9,7 +8,6 @@ import {
   buildGeneratorJsonLd,
   buildOgAndTwitter,
   GENERATOR_FAQ_ITEMS,
-  SITE_NAME,
 } from '@/lib/seo';
 import type { Language } from '@/types/Language';
 
@@ -39,18 +37,13 @@ export async function generateMetadata(): Promise<Metadata> {
 
 const GeneratorPageContainer = async () => {
   const description = t('metaGeneratorDescription', 'zh-tw');
-  const breadcrumbs = [
-    { name: SITE_NAME, path: '/' },
-    { name: '顏文字產生器', path: '/generator' },
-  ];
 
   return (
     <>
       <JsonLd data={buildGeneratorJsonLd(description)} />
       <JsonLd data={buildFaqJsonLd(GENERATOR_FAQ_ITEMS)} />
-      <Breadcrumb items={breadcrumbs} />
       <GeneratorPage />
-      <FaqSection title="顏文字產生器常見問題" items={GENERATOR_FAQ_ITEMS} className="px-4" />
+      <FaqSection title="常見問題" items={GENERATOR_FAQ_ITEMS} className="px-4" />
     </>
   );
 };

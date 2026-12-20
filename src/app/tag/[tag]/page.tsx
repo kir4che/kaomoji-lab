@@ -6,7 +6,6 @@ import { notFound } from 'next/navigation';
 import { cache } from 'react';
 
 import JsonLd from '@/components/atoms/JsonLd';
-import Breadcrumb from '@/components/molecules/Breadcrumb';
 import { t } from '@/lib/i18n';
 import { buildCollectionPageJsonLd, buildOgAndTwitter, SITE_NAME } from '@/lib/seo';
 import { getAllTags } from '@/services/dataService';
@@ -186,7 +185,6 @@ const TagPage = async ({ params }: Props) => {
           breadcrumbs,
         })}
       />
-      <Breadcrumb items={breadcrumbs} />
       <TagPageClient
         kaomojis={kaomojis}
         tagName={tagName}
