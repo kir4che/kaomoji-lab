@@ -1,8 +1,9 @@
 import { NextResponse } from 'next/server';
 
+import { SITE_URL } from '@/lib/seo';
 import { readIndexFile } from '@/services/dataService';
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://kaomojilab.vercel.app';
+const siteUrl = SITE_URL;
 const normalizedSiteUrl = siteUrl.replace(/\/$/, '');
 
 const escapeXml = (unsafe: string): string =>

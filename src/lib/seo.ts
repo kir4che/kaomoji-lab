@@ -2,9 +2,10 @@ import type { Metadata } from 'next';
 
 import type { KaomojiItem } from '@/types/Kaomoji';
 
-export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL || 'https://kaomojilab.vercel.app'
-).replace(/\/$/, '');
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.kaomojilab.com').replace(
+  /\/$/,
+  ''
+);
 
 export const SITE_URL_OBJ = new URL(`${SITE_URL}/`);
 export const OG_IMAGE_URL = `${SITE_URL}/images/og-image.png`;
